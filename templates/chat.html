@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Medics in Tech AI</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0f1419; color: #e6e6e6; display: flex; height: 100vh;
+    }
+    aside {
+      width: 260px; background: #141a21; border-right: 1px solid #232c36;
+      display: flex; flex-direction: column; flex-shrink: 0;
+    }
+    .brand { padding: 18px; border-bottom: 1px solid #232c36; }
+    .brand h2 { font-size: 15px; }
+    .brand span { font-size: 12px; color: #8b96a3; }
+    .new {
+      margin: 14px; padding: 10px; background: #4a9eff; border: none;
+      border-radius: 8px; color: #fff; font-size: 14px; cursor: pointer;
+    }
+    #history { flex: 1; overflow-y: auto; padding: 0 10px; }
+    .item {
+      padding: 10px 12px; margin-bottom: 4px; border-radius: 6px;
+      font-size: 13px; color: #b8c1cc; cursor: pointer;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .item:hover { background: #1e2630; }
+    .foot { padding: 14px; border-top: 1px solid #232c36; font-size: 13px; }
+    .foot a { color: #8b96a3; text-decoration: none; }
+
+    main { flex: 1; display: flex; flex-direction: column; }
+    #chat { flex: 1; overflow-y: auto; padding: 30px 20px; }
+    .inner { max-width: 720px; margin: 0 auto; }
+    .welcome { text-align: center; color: #8b96a3; margin-top: 60px; }
+    .welcome h1 { font-size: 24px; color: #e6e6e6; margin-bottom: 10px; }
+
+    .msg { margin-bottom: 26px; }
+    .q {
+      background: #1e2630; padding: 12px 16px; border-radius: 10px;
+      display: inline-block; max-width: 85%;
+    }
+    .a { padding: 14px 0; line-height: 1.65; }
+    .a h1, .a h2, .a h3 { font-size: 17px; margin: 14px 0 8px; }
+    .a p { margin-bottom: 10px; }
+    .a ul, .a ol { margin: 0 0 10px 22px; }
+    .a li { margin-bottom: 5px; }
+    .a code { background: #1e2630; padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+
+    .sources { margin-top: 14px; padding-top: 14px; border-top: 1px solid #232c36; }
+    .sources p { font-size: 13px; color: #8b96a3; margin-bottom: 8px; }
+    .sources a {
+      display: block; font-size: 13px; color: #4a9eff;
+      text-decoration: none; padding: 4px 0;
+    }
+    .sources a:hover { text-decoration: underline; }
+    .time { color: #8b96a3; }
+
+    footer { border-top: 1px solid #232c36; padding: 16px 20px; }
+    .box { max-width: 720px; margin: 0 auto; display: flex; gap: 10px; }
+    #input {
+      flex: 1; padding: 12px 16px; background: #1a2027;
+      border: 1px solid #2a333d; border-radius: 10px; color: #e6e6e6; font-size: 15px;
+    }
+    #input:focus { outline: none; border-color: #4a9eff; }
+    #send {
+      padding: 12px 22px; background: #4a9eff; border: none;
+      border-radius: 10px; color: #fff; font-size: 15px; cursor: pointer;
+    }
+    #send:disabled { background: #2a3540; cursor: not-allowed; }
+    .thinking { color: #8b96a3; font-style: italic; padding: 14px 0; }
+  </style>
+</head>
+<body>
+  <aside>
+    <div class="brand">
+      <h2>Medics in Tech AI</h2>
+      <span>23 episodes</span>
+    </div>
+    <button class="new" onclick="newChat()">+ New chat</button>
+    <div id="history"></div>
+    <div class="foot">
+      {{ username }} &middot; <a href="/logout">Log out</a>
+    </div>
+  </aside>
+
+  <main>
+    <div id="chat">
+      <div class="inner" id="inner">
+        <div class="welcome" id="welcome">
+          <h1>Ask about the episodes</h1>
+          <p>Digital health, health tech in Africa, moving from medicine into tech.</p>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <div class="box">
+        <input id="input" placeholder="Ask a question, or just say hi..." autofocus>
+        <button id="send" onclick="send()">Send</button>
+      </div>
+    </footer>
+  </main>
+
+<script>
+const chat = document.getElementById('chat');
+const inner = document.getElementById('inner');
+const input = document.getElementById('input');
+const sendBtn = document.getElementById('send');
+
+input.addEventListener('keydown', e => {
+  if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); }
+});
+
+function scroll() { chat.scrollTop = chat.scrollHeight; }
+
+function clearWelcome() {
+  const welcome = document.getElementById('welcome');
+  if (welcome) welcome.remove();
+}
+
+async function send() {
+  const question = input.value.trim();
+  if (!question) return;
+
+  clearWelcome();
+  input.value = '';
+  sendBtn.disabled = true;
+
+  const block = document.createElement('div');
+  block.className = 'msg';
+  block.innerHTML = `<div class="q"></div><div class="thinking">Thinking...</div>`;
+  block.querySelector('.q').textContent = question;
+  inner.appendChild(block);
+  scroll();
+
+  try {
+    const response = await fetch('/api/query', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({question})
+    });
+    const data = await response.json();
+
+    let html = `<div class="a">${data.answer || 'Something went wrong.'}</div>`;
+
+    if (data.sources && data.sources.length) {
+      html += '<div class="sources"><p>Watch these moments on YouTube:</p>';
+      for (const source of data.sources) {
+        const link = document.createElement('a');
+        link.href = source.link;
+        link.target = '_blank';
+        link.rel = 'noopener';
+        link.innerHTML = `${escapeHtml(source.title)} <span class="time">at ${source.timestamp}</span>`;
+        html += link.outerHTML;
+      }
+      html += '</div>';
+    }
+
+    block.querySelector('.thinking').outerHTML = html;
+  } catch (error) {
+    block.querySelector('.thinking').outerHTML = '<div class="a">Connection failed.</div>';
+  }
+
+  sendBtn.disabled = false;
+  input.focus();
+  scroll();
+  loadHistory();
+}
+
+function escapeHtml(text) {
+  const div = document.createElement('div');
+  div.textContent = text;
+  return div.innerHTML;
+}
+
+async function newChat() {
+  await fetch('/new_chat', {method: 'POST'});
+  inner.innerHTML = `<div class="welcome" id="welcome">
+    <h1>Ask about the episodes</h1>
+    <p>Digital health, health tech in Africa, moving from medicine into tech.</p>
+  </div>`;
+  input.focus();
+}
+
+async function loadHistory() {
+  const response = await fetch('/get_history');
+  const conversations = await response.json();
+  const box = document.getElementById('history');
+  box.innerHTML = '';
+  for (const conversation of conversations) {
+    const item = document.createElement('div');
+    item.className = 'item';
+    item.textContent = conversation.title;
+    item.onclick = () => loadConversation(conversation.id);
+    box.appendChild(item);
+  }
+}
+
+async function loadConversation(id) {
+  const response = await fetch('/conversation/' + id);
+  const messages = await response.json();
+  inner.innerHTML = '';
+  for (const message of messages) {
+    const block = document.createElement('div');
+    block.className = 'msg';
+    block.innerHTML = `<div class="q"></div><div class="a">${message.answer}</div>`;
+    block.querySelector('.q').textContent = message.question;
+    inner.appendChild(block);
+  }
+  scroll();
+}
+
+loadHistory();
+</script>
+</body>
+</html>

@@ -1,0 +1,1547 @@
+[
+  {
+    "text": "hello everyone uh Welcome to our episode",
+    "start": 0.52,
+    "duration": 4.84
+  },
+  {
+    "text": "today on medics in Tech podcast my name",
+    "start": 2.96,
+    "duration": 5.04
+  },
+  {
+    "text": "is Gabriel o I'm your regular host and",
+    "start": 5.36,
+    "duration": 5.44
+  },
+  {
+    "text": "on today's edition I'm with Marco who",
+    "start": 8.0,
+    "duration": 6.84
+  },
+  {
+    "text": "met in Poland a few months ago and I was",
+    "start": 10.8,
+    "duration": 6.2
+  },
+  {
+    "text": "quite fascinated by some of the projects",
+    "start": 14.84,
+    "duration": 5.28
+  },
+  {
+    "text": "he's doing in Earth Tech space uh he's",
+    "start": 17.0,
+    "duration": 5.0
+  },
+  {
+    "text": "uh not from Nigeria although you've had",
+    "start": 20.12,
+    "duration": 3.48
+  },
+  {
+    "text": "a lot of speakers from Nigeria but he's",
+    "start": 22.0,
+    "duration": 3.52
+  },
+  {
+    "text": "not from Nigeria so we'll be giving us",
+    "start": 23.6,
+    "duration": 4.28
+  },
+  {
+    "text": "some insight from what uh he's doing",
+    "start": 25.52,
+    "duration": 5.76
+  },
+  {
+    "text": "today and um why are we doing this",
+    "start": 27.88,
+    "duration": 6.12
+  },
+  {
+    "text": "podcast we want to introduce people to",
+    "start": 31.28,
+    "duration": 4.44
+  },
+  {
+    "text": "the various Health take opportunities",
+    "start": 34.0,
+    "duration": 3.52
+  },
+  {
+    "text": "that are out there and how they can",
+    "start": 35.72,
+    "duration": 4.2
+  },
+  {
+    "text": "actually mainstream and change their",
+    "start": 37.52,
+    "duration": 5.48
+  },
+  {
+    "text": "career path to or maybe just add any",
+    "start": 39.92,
+    "duration": 4.88
+  },
+  {
+    "text": "opportunity to whatever they are doing",
+    "start": 43.0,
+    "duration": 5.6
+  },
+  {
+    "text": "so uh Mich can you Amy yeah yeah sure so",
+    "start": 44.8,
+    "duration": 6.16
+  },
+  {
+    "text": "I am a clinical psychologist and uh I",
+    "start": 48.6,
+    "duration": 4.64
+  },
+  {
+    "text": "have two degrees in Psychology so a",
+    "start": 50.96,
+    "duration": 5.44
+  },
+  {
+    "text": "Bachelors and a master's degree um but",
+    "start": 53.24,
+    "duration": 5.2
+  },
+  {
+    "text": "at the moment I am a PhD student in",
+    "start": 56.4,
+    "duration": 3.88
+  },
+  {
+    "text": "computer science at the University of",
+    "start": 58.44,
+    "duration": 5.84
+  },
+  {
+    "text": "katania in Italy and my main fields or",
+    "start": 60.28,
+    "duration": 6.72
+  },
+  {
+    "text": "strands of research are actually both",
+    "start": 64.28,
+    "duration": 5.04
+  },
+  {
+    "text": "psychology and the tech side the",
+    "start": 67.0,
+    "duration": 5.88
+  },
+  {
+    "text": "computer science side uh my main field",
+    "start": 69.32,
+    "duration": 5.6
+  },
+  {
+    "text": "of research at the moment is the",
+    "start": 72.88,
+    "duration": 4.84
+  },
+  {
+    "text": "development of AI algorithms for the",
+    "start": 74.92,
+    "duration": 5.12
+  },
+  {
+    "text": "detection of smoking um smoking",
+    "start": 77.72,
+    "duration": 7.0
+  },
+  {
+    "text": "movements in um people who smoke so uh",
+    "start": 80.04,
+    "duration": 7.24
+  },
+  {
+    "text": "we are merging both the substant use",
+    "start": 84.72,
+    "duration": 4.76
+  },
+  {
+    "text": "disorder and addiction disorders in",
+    "start": 87.28,
+    "duration": 5.56
+  },
+  {
+    "text": "general with uh technology so it's just",
+    "start": 89.48,
+    "duration": 5.4
+  },
+  {
+    "text": "all like this this just one of the",
+    "start": 92.84,
+    "duration": 4.04
+  },
+  {
+    "text": "strengths okay thank you so much and",
+    "start": 94.88,
+    "duration": 4.4
+  },
+  {
+    "text": "then uh can you kind of give us a a",
+    "start": 96.88,
+    "duration": 3.88
+  },
+  {
+    "text": "description of what you were doing",
+    "start": 99.28,
+    "duration": 3.24
+  },
+  {
+    "text": "before this project like what were you",
+    "start": 100.76,
+    "duration": 4.0
+  },
+  {
+    "text": "doing uh as a clinical psychologist",
+    "start": 102.52,
+    "duration": 4.04
+  },
+  {
+    "text": "before you come into this field into",
+    "start": 104.76,
+    "duration": 5.16
+  },
+  {
+    "text": "this PhD",
+    "start": 106.56,
+    "duration": 3.36
+  },
+  {
+    "text": "project before the",
+    "start": 110.6,
+    "duration": 4.4
+  },
+  {
+    "text": "PHD computer yes what were you doing",
+    "start": 112.56,
+    "duration": 3.14
+  },
+  {
+    "text": "what were you",
+    "start": 115.0,
+    "duration": 2.84
+  },
+  {
+    "text": "[Music]",
+    "start": 115.7,
+    "duration": 5.22
+  },
+  {
+    "text": "doing okay so my work a psychologist",
+    "start": 117.84,
+    "duration": 5.64
+  },
+  {
+    "text": "involves you know um working with",
+    "start": 120.92,
+    "duration": 5.84
+  },
+  {
+    "text": "patients and uh I have an expertise uh",
+    "start": 123.48,
+    "duration": 5.88
+  },
+  {
+    "text": "in using uh some technologies and",
+    "start": 126.76,
+    "duration": 5.08
+  },
+  {
+    "text": "digital Technologies like the virtual",
+    "start": 129.36,
+    "duration": 5.44
+  },
+  {
+    "text": "reality or um some smartphone",
+    "start": 131.84,
+    "duration": 5.68
+  },
+  {
+    "text": "applications specifically designed for",
+    "start": 134.8,
+    "duration": 6.16
+  },
+  {
+    "text": "uh our tasks our tasks so uh for example",
+    "start": 137.52,
+    "duration": 5.84
+  },
+  {
+    "text": "if we are working on substance use",
+    "start": 140.96,
+    "duration": 4.8
+  },
+  {
+    "text": "disorder uh there are specific uh",
+    "start": 143.36,
+    "duration": 4.88
+  },
+  {
+    "text": "smartphone applications designed for",
+    "start": 145.76,
+    "duration": 6.28
+  },
+  {
+    "text": "monitoring all the uh B parameters for",
+    "start": 148.24,
+    "duration": 8.2
+  },
+  {
+    "text": "um the smoke so uh you know uh BPM also",
+    "start": 152.04,
+    "duration": 7.12
+  },
+  {
+    "text": "the Eda so the electrothermal activity",
+    "start": 156.44,
+    "duration": 7.04
+  },
+  {
+    "text": "which is related to uh activity about",
+    "start": 159.16,
+    "duration": 7.8
+  },
+  {
+    "text": "the the skin and the electricity on it",
+    "start": 163.48,
+    "duration": 7.28
+  },
+  {
+    "text": "so uh if we have an emotion uh involving",
+    "start": 166.96,
+    "duration": 7.08
+  },
+  {
+    "text": "an action so we can track it uh and",
+    "start": 170.76,
+    "duration": 6.36
+  },
+  {
+    "text": "specifically when the people who smoke",
+    "start": 174.04,
+    "duration": 5.04
+  },
+  {
+    "text": "uh for example you know simulate the",
+    "start": 177.12,
+    "duration": 3.64
+  },
+  {
+    "text": "action of smoking",
+    "start": 179.08,
+    "duration": 5.44
+  },
+  {
+    "text": "uh they could actually um perform like a",
+    "start": 180.76,
+    "duration": 6.56
+  },
+  {
+    "text": "simulation to the physiological",
+    "start": 184.52,
+    "duration": 5.92
+  },
+  {
+    "text": "parameters so uh it's it's like for them",
+    "start": 187.32,
+    "duration": 6.08
+  },
+  {
+    "text": "it's like it's like they are smoking but",
+    "start": 190.44,
+    "duration": 6.4
+  },
+  {
+    "text": "uh in actually they are not so this is",
+    "start": 193.4,
+    "duration": 4.8
+  },
+  {
+    "text": "very interesting because we have the",
+    "start": 196.84,
+    "duration": 3.6
+  },
+  {
+    "text": "placebo effect really strong in this",
+    "start": 198.2,
+    "duration": 5.84
+  },
+  {
+    "text": "case and we even worked on uh on that uh",
+    "start": 200.44,
+    "duration": 5.44
+  },
+  {
+    "text": "I also worked on the clinical validation",
+    "start": 204.04,
+    "duration": 5.6
+  },
+  {
+    "text": "of some applications and uh specifically",
+    "start": 205.88,
+    "duration": 6.28
+  },
+  {
+    "text": "the design for smoking detection and uh",
+    "start": 209.64,
+    "duration": 6.72
+  },
+  {
+    "text": "so my main expertise is the addiction uh",
+    "start": 212.16,
+    "duration": 6.24
+  },
+  {
+    "text": "gambling addiction so both Behavior",
+    "start": 216.36,
+    "duration": 5.16
+  },
+  {
+    "text": "addictions and substance addictions",
+    "start": 218.4,
+    "duration": 5.52
+  },
+  {
+    "text": "these these are my main Fields as a",
+    "start": 221.52,
+    "duration": 4.8
+  },
+  {
+    "text": "psychologist clinical psychologist why",
+    "start": 223.92,
+    "duration": 4.04
+  },
+  {
+    "text": "why are you in this field because that's",
+    "start": 226.32,
+    "duration": 4.96
+  },
+  {
+    "text": "quite fascinating uh to um to pick an",
+    "start": 227.96,
+    "duration": 6.92
+  },
+  {
+    "text": "interest so can you give me an why why",
+    "start": 231.28,
+    "duration": 6.96
+  },
+  {
+    "text": "this area of of reseearch and interest",
+    "start": 234.88,
+    "duration": 5.4
+  },
+  {
+    "text": "yeah sure um",
+    "start": 238.24,
+    "duration": 6.12
+  },
+  {
+    "text": "I always um you know I'm I'm a gamer and",
+    "start": 240.28,
+    "duration": 6.64
+  },
+  {
+    "text": "I always liked uh video games and",
+    "start": 244.36,
+    "duration": 6.88
+  },
+  {
+    "text": "technology and specifically um gamingch",
+    "start": 246.92,
+    "duration": 6.24
+  },
+  {
+    "text": "gaming addiction and video games",
+    "start": 251.24,
+    "duration": 5.08
+  },
+  {
+    "text": "addiction New Media addiction and when I",
+    "start": 253.16,
+    "duration": 7.04
+  },
+  {
+    "text": "was attending my Master's Degree um I've",
+    "start": 256.32,
+    "duration": 6.48
+  },
+  {
+    "text": "met my uh Professor which is Professor",
+    "start": 260.2,
+    "duration": 4.84
+  },
+  {
+    "text": "pasal caponetto an expert in addiction",
+    "start": 262.8,
+    "duration": 6.48
+  },
+  {
+    "text": "field and with him uh we worked uh to",
+    "start": 265.04,
+    "duration": 7.28
+  },
+  {
+    "text": "you know write a thesis about addiction",
+    "start": 269.28,
+    "duration": 5.4
+  },
+  {
+    "text": "and firstly it was about uh gaming",
+    "start": 272.32,
+    "duration": 5.04
+  },
+  {
+    "text": "addiction then we shifted away from that",
+    "start": 274.68,
+    "duration": 6.92
+  },
+  {
+    "text": "and we moved on the addiction from um",
+    "start": 277.36,
+    "duration": 7.88
+  },
+  {
+    "text": "from tobacco and cigarettes and um so we",
+    "start": 281.6,
+    "duration": 7.4
+  },
+  {
+    "text": "like uh but I still needed to uh keep",
+    "start": 285.24,
+    "duration": 6.96
+  },
+  {
+    "text": "the technological part in this so uh we",
+    "start": 289.0,
+    "duration": 5.92
+  },
+  {
+    "text": "found a way to work about smartphone",
+    "start": 292.2,
+    "duration": 5.44
+  },
+  {
+    "text": "applications uh in this way we merged",
+    "start": 294.92,
+    "duration": 5.24
+  },
+  {
+    "text": "both psych psychological parts and the",
+    "start": 297.64,
+    "duration": 5.36
+  },
+  {
+    "text": "technological part specifically in ml",
+    "start": 300.16,
+    "duration": 5.8
+  },
+  {
+    "text": "field which is the mobile F field which",
+    "start": 303.0,
+    "duration": 4.96
+  },
+  {
+    "text": "involves smartphone",
+    "start": 305.96,
+    "duration": 4.24
+  },
+  {
+    "text": "applications okay thank you so much and",
+    "start": 307.96,
+    "duration": 3.68
+  },
+  {
+    "text": "uh I feel like you're doing a lot of",
+    "start": 310.2,
+    "duration": 5.2
+  },
+  {
+    "text": "data science right yes okay good so can",
+    "start": 311.64,
+    "duration": 8.36
+  },
+  {
+    "text": "you describe um you know your your",
+    "start": 315.4,
+    "duration": 7.92
+  },
+  {
+    "text": "opinion of how data science has grown",
+    "start": 320.0,
+    "duration": 6.24
+  },
+  {
+    "text": "over the last few years like um you know",
+    "start": 323.32,
+    "duration": 6.0
+  },
+  {
+    "text": "how will you describe the the change",
+    "start": 326.24,
+    "duration": 5.92
+  },
+  {
+    "text": "that we you know in how data science",
+    "start": 329.32,
+    "duration": 5.4
+  },
+  {
+    "text": "impact research especially in healthare",
+    "start": 332.16,
+    "duration": 5.6
+  },
+  {
+    "text": "over the last few",
+    "start": 334.72,
+    "duration": 3.04
+  },
+  {
+    "text": "years did you get my",
+    "start": 338.04,
+    "duration": 5.68
+  },
+  {
+    "text": "question uh you know yes yes um data",
+    "start": 340.24,
+    "duration": 5.6
+  },
+  {
+    "text": "science is not my main field of research",
+    "start": 343.72,
+    "duration": 4.16
+  },
+  {
+    "text": "but I have some colleagues which work on",
+    "start": 345.84,
+    "duration": 4.72
+  },
+  {
+    "text": "the uh which work uh on this and which",
+    "start": 347.88,
+    "duration": 5.96
+  },
+  {
+    "text": "are actually data scientists so um I",
+    "start": 350.56,
+    "duration": 7.32
+  },
+  {
+    "text": "think you know um data science is like",
+    "start": 353.84,
+    "duration": 7.88
+  },
+  {
+    "text": "um a part of the the healthcare it and",
+    "start": 357.88,
+    "duration": 6.2
+  },
+  {
+    "text": "is actually very important alongside",
+    "start": 361.72,
+    "duration": 5.4
+  },
+  {
+    "text": "with cyber security and uh I think a",
+    "start": 364.08,
+    "duration": 5.6
+  },
+  {
+    "text": "good professional should be prepared for",
+    "start": 367.12,
+    "duration": 5.36
+  },
+  {
+    "text": "both of this and the role of the",
+    "start": 369.68,
+    "duration": 5.48
+  },
+  {
+    "text": "healthcare Professionals in the in this",
+    "start": 372.48,
+    "duration": 6.52
+  },
+  {
+    "text": "field is actually growing really fast as",
+    "start": 375.16,
+    "duration": 6.52
+  },
+  {
+    "text": "alongside technology so a good",
+    "start": 379.0,
+    "duration": 4.32
+  },
+  {
+    "text": "professional should be prepared in both",
+    "start": 381.68,
+    "duration": 5.48
+  },
+  {
+    "text": "of the SAG so uh the preminent role of",
+    "start": 383.32,
+    "duration": 5.88
+  },
+  {
+    "text": "healthcare Professionals in it will be",
+    "start": 387.16,
+    "duration": 4.44
+  },
+  {
+    "text": "more more important and a good data",
+    "start": 389.2,
+    "duration": 5.8
+  },
+  {
+    "text": "scientist should be able to read and um",
+    "start": 391.6,
+    "duration": 6.6
+  },
+  {
+    "text": "and understand what you know um clinical",
+    "start": 395.0,
+    "duration": 6.44
+  },
+  {
+    "text": "data say and elaborate them in a good",
+    "start": 398.2,
+    "duration": 7.0
+  },
+  {
+    "text": "way in a proper way and I think in this",
+    "start": 401.44,
+    "duration": 7.4
+  },
+  {
+    "text": "um with his eyes we should know that uh",
+    "start": 405.2,
+    "duration": 6.4
+  },
+  {
+    "text": "it's more important to work as a group",
+    "start": 408.84,
+    "duration": 5.2
+  },
+  {
+    "text": "so you know merge more de different",
+    "start": 411.6,
+    "duration": 4.52
+  },
+  {
+    "text": "professionals more experts in different",
+    "start": 414.04,
+    "duration": 5.8
+  },
+  {
+    "text": "fields because this makes the the work",
+    "start": 416.12,
+    "duration": 6.0
+  },
+  {
+    "text": "better for everyone so this is my",
+    "start": 419.84,
+    "duration": 3.48
+  },
+  {
+    "text": "question I said what would be your",
+    "start": 422.12,
+    "duration": 4.2
+  },
+  {
+    "text": "advice uh what would be your advice to",
+    "start": 423.32,
+    "duration": 5.4
+  },
+  {
+    "text": "people who are trying to do the kind of",
+    "start": 426.32,
+    "duration": 3.72
+  },
+  {
+    "text": "project that you do like how will you",
+    "start": 428.72,
+    "duration": 2.76
+  },
+  {
+    "text": "tell them you know what will you tell",
+    "start": 430.04,
+    "duration": 3.04
+  },
+  {
+    "text": "them rather to do so that they can do",
+    "start": 431.48,
+    "duration": 3.96
+  },
+  {
+    "text": "this kind of project like skill set the",
+    "start": 433.08,
+    "duration": 4.56
+  },
+  {
+    "text": "competency to do the kind of things that",
+    "start": 435.44,
+    "duration": 3.52
+  },
+  {
+    "text": "you're doing",
+    "start": 437.64,
+    "duration": 4.2
+  },
+  {
+    "text": "[Music]",
+    "start": 438.96,
+    "duration": 5.8
+  },
+  {
+    "text": "M I think the first thing is that you",
+    "start": 441.84,
+    "duration": 4.64
+  },
+  {
+    "text": "have uh you need to have passion for",
+    "start": 444.76,
+    "duration": 4.28
+  },
+  {
+    "text": "these things because uh this is an art",
+    "start": 446.48,
+    "duration": 4.64
+  },
+  {
+    "text": "field and working with patients with",
+    "start": 449.04,
+    "duration": 4.56
+  },
+  {
+    "text": "addiction is actually really hard but uh",
+    "start": 451.12,
+    "duration": 4.44
+  },
+  {
+    "text": "it gives you rewards when you achieve",
+    "start": 453.6,
+    "duration": 4.36
+  },
+  {
+    "text": "some uh some objectives some",
+    "start": 455.56,
+    "duration": 6.92
+  },
+  {
+    "text": "achievements and um you need to prepare",
+    "start": 457.96,
+    "duration": 7.52
+  },
+  {
+    "text": "uh the best way as you can uh you you",
+    "start": 462.48,
+    "duration": 5.72
+  },
+  {
+    "text": "need to study of course you need to have",
+    "start": 465.48,
+    "duration": 6.04
+  },
+  {
+    "text": "um good education on these fields and on",
+    "start": 468.2,
+    "duration": 6.2
+  },
+  {
+    "text": "these areas uh and you should focus on",
+    "start": 471.52,
+    "duration": 4.68
+  },
+  {
+    "text": "what you like the most so if you like",
+    "start": 474.4,
+    "duration": 4.0
+  },
+  {
+    "text": "addiction you like the addiction side",
+    "start": 476.2,
+    "duration": 4.08
+  },
+  {
+    "text": "the addiction field you like the text",
+    "start": 478.4,
+    "duration": 5.16
+  },
+  {
+    "text": "sides uh and you want to merge these",
+    "start": 480.28,
+    "duration": 6.04
+  },
+  {
+    "text": "fields then you need to study puff so",
+    "start": 483.56,
+    "duration": 4.88
+  },
+  {
+    "text": "you need to have a good psychological",
+    "start": 486.32,
+    "duration": 5.36
+  },
+  {
+    "text": "preparation and education so you need to",
+    "start": 488.44,
+    "duration": 6.12
+  },
+  {
+    "text": "uh attend and get uh the needed uh",
+    "start": 491.68,
+    "duration": 5.68
+  },
+  {
+    "text": "degrees in this and or study by yourself",
+    "start": 494.56,
+    "duration": 6.32
+  },
+  {
+    "text": "but always you know it's better to have",
+    "start": 497.36,
+    "duration": 5.44
+  },
+  {
+    "text": "uh an official documentation and",
+    "start": 500.88,
+    "duration": 4.8
+  },
+  {
+    "text": "certification of your knowledge and uh",
+    "start": 502.8,
+    "duration": 5.92
+  },
+  {
+    "text": "further you need you need to um know",
+    "start": 505.68,
+    "duration": 5.32
+  },
+  {
+    "text": "better also the technological part the",
+    "start": 508.72,
+    "duration": 4.96
+  },
+  {
+    "text": "digital Health uh part the intervention",
+    "start": 511.0,
+    "duration": 4.4
+  },
+  {
+    "text": "the latest intervention so you could",
+    "start": 513.68,
+    "duration": 4.76
+  },
+  {
+    "text": "even you know uh work as a reviewer for",
+    "start": 515.4,
+    "duration": 4.88
+  },
+  {
+    "text": "some journals for some important",
+    "start": 518.44,
+    "duration": 4.4
+  },
+  {
+    "text": "journals in these areas and this should",
+    "start": 520.28,
+    "duration": 6.52
+  },
+  {
+    "text": "be um good to you know make you stay up",
+    "start": 522.84,
+    "duration": 7.36
+  },
+  {
+    "text": "up to dat in this uh this area of",
+    "start": 526.8,
+    "duration": 5.64
+  },
+  {
+    "text": "research okay thank you so much uh so we",
+    "start": 530.2,
+    "duration": 3.64
+  },
+  {
+    "text": "are coming to an end very soon it will",
+    "start": 532.44,
+    "duration": 3.28
+  },
+  {
+    "text": "be very quick uh I don't want us to take",
+    "start": 533.84,
+    "duration": 4.44
+  },
+  {
+    "text": "so much time so uh what are the future",
+    "start": 535.72,
+    "duration": 4.32
+  },
+  {
+    "text": "projects it's okay what are the future",
+    "start": 538.28,
+    "duration": 3.4
+  },
+  {
+    "text": "projects that you you working on that",
+    "start": 540.04,
+    "duration": 3.8
+  },
+  {
+    "text": "you want to share like your expectation",
+    "start": 541.68,
+    "duration": 5.08
+  },
+  {
+    "text": "of the field of uh psychology you know",
+    "start": 543.84,
+    "duration": 5.44
+  },
+  {
+    "text": "Tech and health care and you know what",
+    "start": 546.76,
+    "duration": 4.84
+  },
+  {
+    "text": "probably your plans for the future and",
+    "start": 549.28,
+    "duration": 3.92
+  },
+  {
+    "text": "the kind of research you want to do the",
+    "start": 551.6,
+    "duration": 3.6
+  },
+  {
+    "text": "kind of advocacy you want to do so that",
+    "start": 553.2,
+    "duration": 4.24
+  },
+  {
+    "text": "you can kind of learn from your uh from",
+    "start": 555.2,
+    "duration": 4.28
+  },
+  {
+    "text": "your plan who knows we can work together",
+    "start": 557.44,
+    "duration": 3.48
+  },
+  {
+    "text": "and people who are listening we want to",
+    "start": 559.48,
+    "duration": 4.16
+  },
+  {
+    "text": "work together with",
+    "start": 560.92,
+    "duration": 2.72
+  },
+  {
+    "text": "you yeah yeah why why not uh my future",
+    "start": 563.68,
+    "duration": 6.2
+  },
+  {
+    "text": "plan is actually to um develop this uh",
+    "start": 566.76,
+    "duration": 6.36
+  },
+  {
+    "text": "famous AI algorithms for the detection",
+    "start": 569.88,
+    "duration": 6.24
+  },
+  {
+    "text": "of smoking movements which is uh which",
+    "start": 573.12,
+    "duration": 5.2
+  },
+  {
+    "text": "is really hard because we need to uh",
+    "start": 576.12,
+    "duration": 5.8
+  },
+  {
+    "text": "perform a good protocol uh a good data",
+    "start": 578.32,
+    "duration": 7.44
+  },
+  {
+    "text": "sheet with good movements to uh to give",
+    "start": 581.92,
+    "duration": 6.6
+  },
+  {
+    "text": "to the participants of the of the study",
+    "start": 585.76,
+    "duration": 5.76
+  },
+  {
+    "text": "of the intervention collect all the data",
+    "start": 588.52,
+    "duration": 4.64
+  },
+  {
+    "text": "uh through the some clinical",
+    "start": 591.52,
+    "duration": 3.08
+  },
+  {
+    "text": "SmartWatches clinical developed",
+    "start": 593.16,
+    "duration": 4.72
+  },
+  {
+    "text": "SmartWatches for these specific aims",
+    "start": 594.6,
+    "duration": 5.4
+  },
+  {
+    "text": "we're like uh we're using empatic and",
+    "start": 597.88,
+    "duration": 4.8
+  },
+  {
+    "text": "Brace plus as the main device but we're",
+    "start": 600.0,
+    "duration": 5.36
+  },
+  {
+    "text": "also using other devices to uh uh you",
+    "start": 602.68,
+    "duration": 6.08
+  },
+  {
+    "text": "know uh make better accuracy of the of",
+    "start": 605.36,
+    "duration": 4.68
+  },
+  {
+    "text": "of the data",
+    "start": 608.76,
+    "duration": 3.96
+  },
+  {
+    "text": "collection then we need to uh data",
+    "start": 610.04,
+    "duration": 4.92
+  },
+  {
+    "text": "analysis on this so we we will need a",
+    "start": 612.72,
+    "duration": 4.4
+  },
+  {
+    "text": "good data scientists because obviously",
+    "start": 614.96,
+    "duration": 4.8
+  },
+  {
+    "text": "we need to uh perform data analysis on",
+    "start": 617.12,
+    "duration": 5.96
+  },
+  {
+    "text": "clinical aspects and data and uh in this",
+    "start": 619.76,
+    "duration": 5.8
+  },
+  {
+    "text": "case also it's is important to have a",
+    "start": 623.08,
+    "duration": 5.6
+  },
+  {
+    "text": "good uh dishomogeneous group with both",
+    "start": 625.56,
+    "duration": 5.96
+  },
+  {
+    "text": "medics uh psychologist and computer",
+    "start": 628.68,
+    "duration": 5.2
+  },
+  {
+    "text": "science experts and the final goal will",
+    "start": 631.52,
+    "duration": 5.24
+  },
+  {
+    "text": "be to develop these AI algorithms to uh",
+    "start": 633.88,
+    "duration": 6.28
+  },
+  {
+    "text": "be able to uh interrupt the automatic",
+    "start": 636.76,
+    "duration": 6.16
+  },
+  {
+    "text": "behaviors of people who smoke when are",
+    "start": 640.16,
+    "duration": 4.6
+  },
+  {
+    "text": "when they are starting to smoke and in",
+    "start": 642.92,
+    "duration": 4.16
+  },
+  {
+    "text": "this in this case uh I think they will",
+    "start": 644.76,
+    "duration": 5.44
+  },
+  {
+    "text": "be really useful in the addiction side",
+    "start": 647.08,
+    "duration": 6.24
+  },
+  {
+    "text": "of uh cigarette",
+    "start": 650.2,
+    "duration": 3.12
+  },
+  {
+    "text": "smoking so thank you let's hope for the",
+    "start": 654.0,
+    "duration": 6.08
+  },
+  {
+    "text": "better we think it will be really nice",
+    "start": 656.48,
+    "duration": 6.16
+  },
+  {
+    "text": "yeah thank you so now so that we can",
+    "start": 660.08,
+    "duration": 4.56
+  },
+  {
+    "text": "wrap up now so what are the kind of",
+    "start": 662.64,
+    "duration": 4.2
+  },
+  {
+    "text": "tools that you recommend websites that",
+    "start": 664.64,
+    "duration": 4.76
+  },
+  {
+    "text": "people can learn from and then probably",
+    "start": 666.84,
+    "duration": 5.28
+  },
+  {
+    "text": "courses YouTube videos channels whatever",
+    "start": 669.4,
+    "duration": 5.88
+  },
+  {
+    "text": "resources you think people can use to",
+    "start": 672.12,
+    "duration": 5.24
+  },
+  {
+    "text": "kind of do this kind of projects like",
+    "start": 675.28,
+    "duration": 3.63
+  },
+  {
+    "text": "what would you",
+    "start": 677.36,
+    "duration": 4.04
+  },
+  {
+    "text": "[Music]",
+    "start": 678.91,
+    "duration": 4.57
+  },
+  {
+    "text": "recommend the YouTube videos that I",
+    "start": 681.4,
+    "duration": 4.8
+  },
+  {
+    "text": "recommend to uh deepen this not just",
+    "start": 683.48,
+    "duration": 5.4
+  },
+  {
+    "text": "YouTube not just not not just YouTube",
+    "start": 686.2,
+    "duration": 5.32
+  },
+  {
+    "text": "but not just this project yeah but I",
+    "start": 688.88,
+    "duration": 4.0
+  },
+  {
+    "text": "mean someone that want to come into this",
+    "start": 691.52,
+    "duration": 3.2
+  },
+  {
+    "text": "kind of field right what would you",
+    "start": 692.88,
+    "duration": 4.48
+  },
+  {
+    "text": "recommend for the person to do like um",
+    "start": 694.72,
+    "duration": 4.72
+  },
+  {
+    "text": "YouTube channels some courses some",
+    "start": 697.36,
+    "duration": 4.08
+  },
+  {
+    "text": "online courses some",
+    "start": 699.44,
+    "duration": 4.92
+  },
+  {
+    "text": "certifications you know uh maybe degree",
+    "start": 701.44,
+    "duration": 6.08
+  },
+  {
+    "text": "programs some",
+    "start": 704.36,
+    "duration": 3.16
+  },
+  {
+    "text": "recommendations yes follow some courses",
+    "start": 707.64,
+    "duration": 5.16
+  },
+  {
+    "text": "from specific courses which gives the",
+    "start": 710.52,
+    "duration": 5.04
+  },
+  {
+    "text": "knowledge and expertise in these fields",
+    "start": 712.8,
+    "duration": 5.64
+  },
+  {
+    "text": "and also always if you have dobs you",
+    "start": 715.56,
+    "duration": 5.28
+  },
+  {
+    "text": "know uh it's it's better if you talk to",
+    "start": 718.44,
+    "duration": 5.04
+  },
+  {
+    "text": "experts uh which may give you uh some",
+    "start": 720.84,
+    "duration": 4.6
+  },
+  {
+    "text": "advice in this field maybe your local",
+    "start": 723.48,
+    "duration": 5.32
+  },
+  {
+    "text": "expert um would be nice to to have a",
+    "start": 725.44,
+    "duration": 5.72
+  },
+  {
+    "text": "conversation with them uh but it's",
+    "start": 728.8,
+    "duration": 4.72
+  },
+  {
+    "text": "important to study in whatever way you",
+    "start": 731.16,
+    "duration": 5.2
+  },
+  {
+    "text": "can uh which will be courses online",
+    "start": 733.52,
+    "duration": 5.8
+  },
+  {
+    "text": "courses also in presence courses which",
+    "start": 736.36,
+    "duration": 5.32
+  },
+  {
+    "text": "uh after Co you know it's uh it's",
+    "start": 739.32,
+    "duration": 5.28
+  },
+  {
+    "text": "becoming um more frequent to do this",
+    "start": 741.68,
+    "duration": 5.52
+  },
+  {
+    "text": "kind of stuff attend conferences of",
+    "start": 744.6,
+    "duration": 5.36
+  },
+  {
+    "text": "experts about this fields and uh in",
+    "start": 747.2,
+    "duration": 4.8
+  },
+  {
+    "text": "general be uh really passionate about",
+    "start": 749.96,
+    "duration": 5.08
+  },
+  {
+    "text": "this and and find whatever event about",
+    "start": 752.0,
+    "duration": 6.0
+  },
+  {
+    "text": "these fields as you can and attend them",
+    "start": 755.04,
+    "duration": 5.6
+  },
+  {
+    "text": "so yeah that's it okay thank you thank",
+    "start": 758.0,
+    "duration": 4.6
+  },
+  {
+    "text": "you thank you so how can anyone that",
+    "start": 760.64,
+    "duration": 3.52
+  },
+  {
+    "text": "want to probably work with you or",
+    "start": 762.6,
+    "duration": 3.48
+  },
+  {
+    "text": "connect with you reach out to you uh can",
+    "start": 764.16,
+    "duration": 4.28
+  },
+  {
+    "text": "you give us like maybe your LinkedIn or",
+    "start": 766.08,
+    "duration": 4.52
+  },
+  {
+    "text": "how can someone connect with you and",
+    "start": 768.44,
+    "duration": 4.08
+  },
+  {
+    "text": "reach out to you if they want to do",
+    "start": 770.6,
+    "duration": 4.8
+  },
+  {
+    "text": "anything uh with",
+    "start": 772.52,
+    "duration": 7.8
+  },
+  {
+    "text": "you yes um you can find me on LinkedIn",
+    "start": 775.4,
+    "duration": 7.32
+  },
+  {
+    "text": "so uh my name is Mir Kazu I don't know",
+    "start": 780.32,
+    "duration": 4.12
+  },
+  {
+    "text": "if Gabriel",
+    "start": 782.72,
+    "duration": 5.52
+  },
+  {
+    "text": "maybe so kind to live link okay thank",
+    "start": 784.44,
+    "duration": 7.24
+  },
+  {
+    "text": "you and uh that's it yeah you can find",
+    "start": 788.24,
+    "duration": 5.84
+  },
+  {
+    "text": "me there if you uh need to ask me",
+    "start": 791.68,
+    "duration": 3.92
+  },
+  {
+    "text": "anything or want to ask me anything you",
+    "start": 794.08,
+    "duration": 4.32
+  },
+  {
+    "text": "can DM me it's okay we answer with no",
+    "start": 795.6,
+    "duration": 3.96
+  },
+  {
+    "text": "problems all right thank you very much",
+    "start": 798.4,
+    "duration": 2.48
+  },
+  {
+    "text": "I'll still be reaching out to you in",
+    "start": 799.56,
+    "duration": 3.36
+  },
+  {
+    "text": "future uh but for now I want us to just",
+    "start": 800.88,
+    "duration": 3.64
+  },
+  {
+    "text": "do a quick one to really just have an",
+    "start": 802.92,
+    "duration": 3.12
+  },
+  {
+    "text": "introduction into what you're working on",
+    "start": 804.52,
+    "duration": 3.04
+  },
+  {
+    "text": "so thank you very much for your time and",
+    "start": 806.04,
+    "duration": 4.04
+  },
+  {
+    "text": "that'll be all thank you for joining and",
+    "start": 807.56,
+    "duration": 4.16
+  },
+  {
+    "text": "I really appreciate you for this time",
+    "start": 810.08,
+    "duration": 3.6
+  },
+  {
+    "text": "thank you so much and I hope to see you",
+    "start": 811.72,
+    "duration": 4.72
+  },
+  {
+    "text": "next time",
+    "start": 813.68,
+    "duration": 2.76
+  }
+]

@@ -1,0 +1,125 @@
+Hello, welcome to our episode today. My name is Gabriel and on behalf of everyone at Medics in Tech, I welcome you to today's episode. And as we always do, we always intervene guests discussing about intersection of health and technology. What are the new technologies and what skills are necessary and as a professional you get to know how to transition into health tech either by gaining new skills or getting some internships and maybe taking a new degree things like that. So learning from professionals who have a background in healthcare or who are working in healthcare due to the skills they have at the moment.
+
+So yes today we have an awesome person in the studio we connected on LinkedIn. His name is Oiji Rafael and I'll read his bio now and after that we're going to have him answer some of our questions on the show today. Rafael is a dynamic med and product manager. He's driven by passion to work on impactful projects and products and then he has been involved in various tangible projects that have been in from design thinking engineering and marketing aspect of product management. So he's committed to sustainable development goals three and 17.
+
+He's a founder of earthlead initiative and an organization dedicated to training and mentoring young healthcare professionals and leadership and entrepreneurship through strategic partnerships with stakeholders in healthcare finance and technology sector. He advocates for positive change and quality healthcare delivery. So he has been in various roles with Pete Africa, Innovate Health Africa and then he's also a doctor. So MBBS from Amadillo University and then yeah he's involved in communications as well. You can see that you're involved with health insights chronicle.
+
+So lots of things to explore, a lot of things to discuss. Product management talking about communications as well your MBBS degree why techn just a lot of things to discuss. So it's all good to have you man. Okay. Okay.
+
+Yeah. So let's even start from your undergrad like why coming into products after an MBS degree. Okay. Thank you very much. Thank you Mr.
+
+G for having me this afternoon. It's quite hot here. So thank you very much. So first off I'm still in med school. Oh, med school.
+
+Yes, I'm still in med school. I'm in my 500 level. I'll be done next year. So, I'm still med school. So, so let me I can still answer the question you asked.
+
+Okay. So why did I like leave the conventional path of okay everybody wants to become goes for the residency program and become a consultant that so for me I it's just about more like an inner knowing that I wanted something more like I wanted something more than the conventional and I said conventional when I mean that when you're done with med school you go for your internship you got accept then you're back for your residency program then you become a consultant blah but for me I wanted something more and u when I discovered that tech is becoming something that is coming into healthcare especially in Africa like the space is increasing why not just explore this area so that's why I started giving my time the resources I have to explore that area. So that's the reason why I move into that. Okay.
+
+So let's focus on how did you get the skills like were you into curses like how did you build the skill set and competency? Yeah. Okay. So everything started 2023. I wanted to learn just I have said I wanted to learn.
+
+So when I looked at resources and I was like how can I learn now? What skill do I have to offer because I don't just want to just be a consumer of all these u skills all these technological advancements I want to contribute also to this field so I asked how can I contribute and I was told to learn some skills so when I was able to look at the skills I got it grow into two we have the soft skill and the hard tech skill now the soft tech skills and the hard tech skills so the hard tech skills are this engineering the coding and the likes. So, and I discovered that I don't have that time to give into learning those coding and everything. So, I hopped in for the soft case that program manager, product manager, project manager and for me I got in love with product manager, management role. So, I picked out pick up skills.
+
+I went to Twitter. I could remember that night I went to Twitter. I search bar. I searched for different I just searched for product management courses and I was able to get some material some resources that's I started jumping on boot camps going to YouTube to learning going to Corsera you me like for six seven eight month I was soaking myself every night at least 45 minutes taking courses when I view that expertise that knowledge so I started pushing out myself on LinkedIn on Twitter And then when I was still on Twitter, but now I'm not on Twitter, they're on Instagram. So that's why I've come this far with that.
+
+Okay. That's very nice. And for me to I'm currently working on my Python skills. So I know how you have to always be engrossed with what you are learning. That's to be aggressive for learning.
+
+And then you have to Yeah. And also you have to be using it. You have to be using the skill. If not, you get to just forget some of the things you learn. Okay.
+
+So working on products you get to work with a lot of people. So how do you manage those work relationships you know what kind of tools do you use to manage products just to kind of understand your job you know. Okay. So working with product and working with people because I know oh you just have the word products are also people even solutions it may not just it may not be more like physical product or something apps like that even solutions building programs different things also part of the product you're also giving up so for me being able to work with people has been something that I have a learning and I'm still currently learning because people are dynamic. You get it?
+
+People a lot of things happened and we are not static beings. We are not you're not robots that when you your a will always okay your 1 + one will always give you two at the end of the equation. But for human beings a lot of things can happen. So one of the things that have helped me in collaboration in working with team is communication and which I believe is very vital because you cannot communicate you cannot relate or you cannot collaborate with an individual if you've not built up a communication link. So for me, I try as much as I can to make sure that I have good communication, good relationship with people that I'm working with.
+
+However, there's a place of being conscious or yeah, be careful of not stepping over the line and what I mean is that we it's a work relationship and you have to be very careful in overstepping bar boundaries. So in all one of the ways I've been able to build collaboration with deep hood build collaboration with team is communication effective communication. So you have some tools do you have some tools like maybe technical tools or something that you use or just any recommendation. Okay. Okay.
+
+So your work sorry your work most likely are remote right? Remote. Yeah. So what are the those? So for me h I use basically three tools but now it's majorly two tools.
+
+Now I first off I use Slack and Slack is for communication with team members and keeping it at a professional level. Some of I communicated on Slack. I can still communicate with them on WhatsApp. But there's a there's a place of being corporate or be professional or be official in your communication because if I see your message on Slack and you could have communicated with me on WhatsApp, I'll take it more seriously. You get my point.
+
+So if you drop a message for me on Slack, I'll pick it up fast. Though I'm very bad with WhatsApp. I'm very bad with data. Message can be my DM for days before I pick it up. So, so I use Slack.
+
+I use Google Meets. I use that very well in having meetings with team members. Google Meet and Zoom. And before I was using Asana. Yeah.
+
+Asana project management. Yeah. Yeah. Yeah, the project management tool like that. But when I discovered that my team members were not flowing with it as I wanted to be playing so I just have to just drop it.
+
+Okay, let's just have something simple because they were like as too complex a lot of things progress and so I have to drop that to Slack. Yeah. Yes. It's a bit technical. Even it took me some time before I'm very I watch videos on how to man like maneuver my way around.
+
+So I use Slack and I use meet and sometimes I use WhatsApp just for solid quick checkins and everything like that. Okay. Thank you.
+
+So let's talk about I mean you write as well. I see you have some chronicles and all that. So can you share more about that? How did you get into that and how do you how are you able to manage that as well alongside every other thing you do? Okay.
+
+So, Earth Health Chronicle, Health Insight Chronicle started, I think we were, me and my friend were going for a visitation and I was like, guy, do any newsletter or any publication that is into health, leadership and entrepreneurship? I was like, he has not found any. So, I got back, I did my research. I found out that okay, it's just little there and there. So I said let me take this all as a challenge or let me take as a project now.
+
+So it was last year February. So I started writing. So just I've said it just comes from the place of highlighting and talking about leadership and entrepreneurship in healthcare because I discovered that this topic is not something that you'd be taught in the four walls of medical school or in the four walls of any healthcare curriculum right so I discovered that okay why can't we like can't why can't I just have a platform that I'll just talk not something lengthy just something brief at least it will serve as a place of informing health care professionals about these areas and how it impact healthcare so that's how I started the newsletter and thus far I think this year I checked the subscribers I found that we are now 1 something subscribers so it's been a journey I write it bi-weekly though I've not been consistent daily because I have a lot to do But that's just a brief about it. Just a platform, a chronicles about leadership, entrepreneurship in healthcare. That makes sense.
+
+That makes sense. Okay. So now let's talk about I mean you're a student.
+
+So let's talk about studentship like being a student and combining all these things. So what would be your recommendation to a fellow student or a student that is just enrolling? What would your advice to the person on getting the best out of university? You know being a student 10 years ago, 15 years ago is different from now. For example, nowadays, there's a lot of So, in terms of new realities and everything we have now, you can get more opportunities, more remote gigs a lot of things.
+
+Yeah. So, what would be some of your recommendations to people just coming into Okay. Okay. What was on my mind was that don't try this at home but I just think but seriously it's a very trying and very taxing project if you want to combine school especially not just any form of degree now medicine or any healthcare professional as an undergraduate student you combine with other things is a very demanding place to be. But for me my advice to anyone that want to pick up something like this is first know what you want.
+
+Know what you want because we are in the age that everything is flashing now. Everything is appealing to the eyes. Everybody want to jump on blockchain. Everybody want to become a dev. Everybody want to become a product designer.
+
+You get it so much because in the rec sense of it you can be any of these things and still make your money and still make your impact but if you don't know what you want you'll be carried away by everything so first off know what you want okay I want to become a product designer okay what resource did I need what resources did I need and when I talk about resource I mean your impute another external impute you have to put in also so what do I need I want to become a product designer. Okay. Do I have to go for a boot camp? Do I have to learn about this? Do I have to seek out for mentorship?
+
+So know the resources that you need. And the second thing is that be ready to pay the price because it comes with a price. It's not easy. I must say there are times that I have to stay overnight to just make sure I complete the models of the course that I'm currently on. You get so it comes with a price and which will eventually at the end of all it will worth the price and embrace the power of mentorship.
+
+It's something that I've I've really helped me in the past five months. I was able to lock in with mentors and these people have been able to guide me even when it comes to my academics. Okay, Rafael, you are focusing more on your career on your extracurricular activities. Drop it and focus it focus more on your school. Do you get the point now?
+
+And the fifth thing is that build in the open space. I cannot emphasize this enough. See it may be you may not understand it you may because just I've said that a lot of things have a lot of flashes are moving out there. So you may make a post you may make a content and it is just one like and that like is just only you. Do you get the point?
+
+It may just be you but in the open a lot of people are seeing it. A lot of people are just looking at it and like they just want to see your track record with things, how you able to build up. Are you who you say you are? Do you have the skills and everything like that and continuous learning. Do not be stagnant.
+
+Do not be do not don't say because you took a course on product design for six months or three months you think you are the almighty of product design. No, keep learning every day. Keep learning every day. So let me just recap what I've said now. Know what you want.
+
+Count the cost. Be willing to pay the price. Embrace the power of mentorship. Build in the open and continuous learning. So for anyone that want to pick up this path that I'm currently in, this is my advice for them.
+
+Okay. Thank you so much. Thank you so much for that. Quite practical.
+
+So let's talk about the macro level now. So what are the opportunities out there that you feel like if a student can give at least one? No, 1 hour is much. So I can give her this 35 to 40 minutes per day for 5 days a week too. What are the opportunities out there that they can communic combine that 45 minutes per day for 5 days and then over the maybe six months that they can tap into to increase their chances of success making money influence and I mean just high status you know what do you think?
+
+Okay. Okay.
+
+Thank you for that. So for anybody that just want to just build something that want to learn something and you want to create an impact in the space that you are in I'll start up from my own space you for example if you want to build in the health tech space and if it's not even only in the tech space we have fintech we have government tech we have logistics there are different spaces that you can use because now if you're learning a skill. Now I would advise anybody to just put for look for skills that is connected with tech you get because that is the future and the future is not in the five in the next five or 10 years future is now we have the future now. So first of look for okay whatever thing you are doing how does it interconnect with tech how does it play along with tech you can okay you can say you want to be a fashion designer good one but where is the techy part of it I don't know if that is sounding somehow but just look for a way that okay you're not just doing the conventional you're not just doing the comfort the normal thing that everybody is not So for okay for someone that wants to go into techno I'll start off with how I made my own analysis and how I got to where I am today. The stepbystep analysis.
+
+First off look at the text skills. There are different test skills that we have right and thank god you said you also into Python and the likes. Okay we have art text skills and we have the soft test skills. So for example, as a medical student or as someone that is having maybe a five 9 to 5 job and is a very lengthy job, you have a lot to do. I may or may not advise I may not advise you to go into something tech like a core tech because it takes a lot from you.
+
+It takes a lot of mental work, a lot of you giving a lot to it, commitment. Yeah. Yes. You can't say you want to be you want to learn how to code and giving 30 minutes to eat every day. I don't know if that works.
+
+Do you get the point? So no know okay what's what did I want to learn? What is my currency? Because I know that they say there's money in tech but my brother whatever job you are happy please keep it first and keep looking for the other job. Don't leave it and say because they say there's money stick then you now you go and tell your manager I'm dropping my letter to resign.
+
+No, don't do that. Let's be wise. So pick up the skills that you'll be able to work with. If is product management no now product management role or product design role even design in itself it's a little is a little bit hectic. Yes.
+
+Just look okay product you want to become a content creator you want to be a video editor you want to be a social media manager no 30 minutes every day for me when I started with 30 minutes 45 minutes every night 12 to 12:45 anything I'm doing around that time I switch it up I move to my cera and I start watching YouTube you videos I have my book I my writings keep writing them I keep I write everything whatever I'm learning now that's one within in the space of 30 3 months to 6 months you can be accumulating those knowledge and not just accumulating the knowledge alone while accumulating knowledge be reaching out to people for example when I started as a product manager on LinkedIn I made sure every day though I was not consistent as a point I reach out to add nothing less than five people. I send them a personal invite. Good afternoon. Good day. I because everybody has different type.
+
+I say good day. My name is Rafael a 500 then I was in a 400 level medical student with this is what I write to them with interest in healthcare leadership and entrepreneurship. I am currently upskilling into product management. I would like to connect with you. Do you have a past 50 minutes time to interact with me?
+
+Thank you. I'll send it to them. It's not all that reply but a number will send me back. Rafael, we see what you are doing. Well done.
+
+Do you get the point? So, I was creating an environment around me. Whatever knowledge I was getting then whether I it's it's I know it right or I don't even know what I'm doing there. I'll go and write everything, pick it as a post, go and send on LinkedIn. Do you get I was joining different communities joining different comm different communities.
+
+So for me that's how I was able to build my expertise and which is something I would advise anybody also to do. So just know what you want, know the price it will cost, give out the time, 30, 45 minutes every night be learning and with time you see yourself growing in the space. Okay, thank you so much. I think the last question will be about how you able to balance your work life balance. I don't know if you prepared for that question because this quite this seems to be quite a lot of things to combine.
+
+I don't know how you able to balance how you able to balance work with I mean as a student to student what are your practical steps on how to balance okay so work life balance okay I don't believe in balance that is just it balance is you have to work towards it there's nothing like you have to just want to be intentional about your balance so for me when it's time to work I work and when it's time to do things with life, I also do things with life. I ever not that I just leave everything to just work, I'll burn out. So, one of the things I do is that I relax when it comes to relaxation. I make sure that I have I watch movies. I watch movies to relax.
+
+And I try to engage in sport but it's like it's not working for me. I don't play football but I'm trying to learn bad meeting which I've been learning since for the past eight years but it's not working out for me maybe because I've not given it enough time. So but when it comes to work life balance for me now it's more of work academic than life because these are just the three major areas of my life. So and I believe in the God factor very important and for me all these I've been able to navigate around it through the help of God through the help of friends through the help of family and also mentorship which is something that in the five last five months has really been exponentially does it has given an exponential how would I put it source or element to my growth all mentorship. So that's what I can see around work life balance for me.
+
+Nice. Nice. I think that would be all except if you have any other thing to add. Do you have any other thing to add? I Okay.
+
+Or any projects you're working on, how people can connect with you? I mean just taking it further from here. Okay. Okay. So I think just I just to talk about some of the mistakes that I've made and I'll I'll just highlight it to people.
+
+First off is the power of confidence. The power of confidence. It's very important. And if you have the skill, if you have what it takes, just shoot for it. Shoot for it.
+
+And the worst that can happen is a no. And the worst that can happen is just a no. And you've learned from that experience. You've also learned one way of overcoming that. So that's first confidence.
+
+And number two is execution and taking steps. It's good to have ideas. It's good to have so much that you want to do. But people will know about it when you put it into action. People know about it when you're actually doing something along that line.
+
+So for me I've learned so much about execution because it's coming from a place of not taking things serious not just writing ideas. I won't say I'm not taking it I not take it serious. I took it serious but the comp the execution component of innovation was not something that I was well scooled home innovation is more than just having those bubbles of ideas right it's even putting it work and that is where a lot of people like have a lot of issues with it so execution confidence because this confidence I'll hammer it because I got a role recently an organization and it's it's a road that I did not even prepare to get because I just saw the I went to the company what's it called page on LinkedIn and I saw that they put up a role for director of operations and I just casually sent my resume to them. I wasn't even expecting much because the company in the UK and I was like okay let me just try it and I got a mail from them and two weeks the I think a week the way was the mail was in my box and I do not know anything about it too so I went I was just checking my mail on the Monday and I saw I got the mail from these people and they it was even a second mail they sent that did you get our message like our mail we have been waiting like we are waiting for a response. So I have to send another mail.
+
+I'm sorry. I just checked my mail to see this now. So they were like, okay, no problem. Are you willing to drop on an interview? So I was like, is this how it is?
+
+So that's drop on interview from one step from one phase of interview to another pace like two phase of interview and finally I got the job. So it's it's it's just like just going for it. And when I got the job and I was like going out through I discovered I was even the only okay we're just two Africans on the team on the old team and I was like wow this is something I wasn't even expecting. So it's all about just having the confidence going for it executing it because that day could have been okay I'll apply I apply and the offer will go. So confidence execution and place of God.
+
+So I think that's just my advice for anybody that just trying to launch out their career. Okay. Thank you very much. Thank you so much. I enjoyed our conversation and even for me as well, I learned a lot of things to add to what I'm doing.
+
+So it's impressive. Well done. Well done. Well done. Thank you very much.
+
+Nice meeting you. Yeah, nice to meet you as well. So until next time, I remain Gabriel for the Medics and Tech. Bye for now. Bye.

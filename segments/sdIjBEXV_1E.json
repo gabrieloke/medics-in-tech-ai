@@ -1,0 +1,3402 @@
+[
+  {
+    "text": "Hello, welcome to our episode today. My",
+    "start": 13.28,
+    "duration": 4.32
+  },
+  {
+    "text": "name is Gabriel and on behalf of",
+    "start": 15.6,
+    "duration": 3.76
+  },
+  {
+    "text": "everyone at Medicine Tech, I welcome you",
+    "start": 17.6,
+    "duration": 4.96
+  },
+  {
+    "text": "to today's episode. And as we always do,",
+    "start": 19.36,
+    "duration": 5.44
+  },
+  {
+    "text": "we always um intervene guests uh",
+    "start": 22.56,
+    "duration": 5.2
+  },
+  {
+    "text": "discussing uh about intersection of",
+    "start": 24.8,
+    "duration": 4.88
+  },
+  {
+    "text": "health and technology. What are the new",
+    "start": 27.76,
+    "duration": 4.72
+  },
+  {
+    "text": "technologies and uh what skills are",
+    "start": 29.68,
+    "duration": 5.04
+  },
+  {
+    "text": "necessary and uh as a professional you",
+    "start": 32.48,
+    "duration": 5.52
+  },
+  {
+    "text": "get to know how to transition into",
+    "start": 34.72,
+    "duration": 6.0
+  },
+  {
+    "text": "health tech either by gaining new skills",
+    "start": 38.0,
+    "duration": 7.2
+  },
+  {
+    "text": "or um you know getting some internships",
+    "start": 40.72,
+    "duration": 6.8
+  },
+  {
+    "text": "you know and maybe taking a new degree",
+    "start": 45.2,
+    "duration": 3.68
+  },
+  {
+    "text": "things like that. So learning from",
+    "start": 47.52,
+    "duration": 3.84
+  },
+  {
+    "text": "professionals who have a background in",
+    "start": 48.88,
+    "duration": 4.8
+  },
+  {
+    "text": "healthcare or who are working in",
+    "start": 51.36,
+    "duration": 6.0
+  },
+  {
+    "text": "healthare due to the skills they have at",
+    "start": 53.68,
+    "duration": 6.32
+  },
+  {
+    "text": "the moment. So yes uh today we have an",
+    "start": 57.36,
+    "duration": 4.72
+  },
+  {
+    "text": "awesome person in in the studio we",
+    "start": 60.0,
+    "duration": 4.16
+  },
+  {
+    "text": "connected on LinkedIn. His name is Oiji",
+    "start": 62.08,
+    "duration": 4.8
+  },
+  {
+    "text": "Rafael and I'll read his bio now and",
+    "start": 64.16,
+    "duration": 5.2
+  },
+  {
+    "text": "after that we're going to you know have",
+    "start": 66.88,
+    "duration": 4.24
+  },
+  {
+    "text": "him answer some of our questions on the",
+    "start": 69.36,
+    "duration": 4.64
+  },
+  {
+    "text": "show today. Rafael is a dynamic med and",
+    "start": 71.12,
+    "duration": 6.72
+  },
+  {
+    "text": "um product manager. He's driven um by",
+    "start": 74.0,
+    "duration": 6.72
+  },
+  {
+    "text": "passion to work on impactful projects",
+    "start": 77.84,
+    "duration": 5.44
+  },
+  {
+    "text": "and products and then he has been",
+    "start": 80.72,
+    "duration": 4.88
+  },
+  {
+    "text": "involved in various tangible projects uh",
+    "start": 83.28,
+    "duration": 5.04
+  },
+  {
+    "text": "that have been in uh you know from",
+    "start": 85.6,
+    "duration": 4.64
+  },
+  {
+    "text": "design thinking engineering and",
+    "start": 88.32,
+    "duration": 4.24
+  },
+  {
+    "text": "marketing aspect of product uh",
+    "start": 90.24,
+    "duration": 4.48
+  },
+  {
+    "text": "management. So he's committed to",
+    "start": 92.56,
+    "duration": 4.16
+  },
+  {
+    "text": "sustainable development goals three and",
+    "start": 94.72,
+    "duration": 4.4
+  },
+  {
+    "text": "17. He's a founder of earthlead",
+    "start": 96.72,
+    "duration": 4.64
+  },
+  {
+    "text": "initiative and an organization dedicated",
+    "start": 99.12,
+    "duration": 4.48
+  },
+  {
+    "text": "to training and mentoring young",
+    "start": 101.36,
+    "duration": 3.6
+  },
+  {
+    "text": "healthare professionals and leadership",
+    "start": 103.6,
+    "duration": 3.2
+  },
+  {
+    "text": "and entrepreneurship",
+    "start": 104.96,
+    "duration": 3.28
+  },
+  {
+    "text": "through strategic partnerships with",
+    "start": 106.8,
+    "duration": 3.28
+  },
+  {
+    "text": "stakeholders in healthcare finance and",
+    "start": 108.24,
+    "duration": 4.16
+  },
+  {
+    "text": "technology sector. He advocates for",
+    "start": 110.08,
+    "duration": 4.16
+  },
+  {
+    "text": "positive change and quality healthcare",
+    "start": 112.4,
+    "duration": 4.0
+  },
+  {
+    "text": "delivery. So he has been in various",
+    "start": 114.24,
+    "duration": 4.64
+  },
+  {
+    "text": "roles with Pete Africa, Innovate Health",
+    "start": 116.4,
+    "duration": 6.8
+  },
+  {
+    "text": "Africa and then he's also um a doctor.",
+    "start": 118.88,
+    "duration": 7.36
+  },
+  {
+    "text": "So MBBS from Amadillo University",
+    "start": 123.2,
+    "duration": 5.84
+  },
+  {
+    "text": "and then yeah he's involved in",
+    "start": 126.24,
+    "duration": 4.72
+  },
+  {
+    "text": "communications as well. You can see that",
+    "start": 129.04,
+    "duration": 4.08
+  },
+  {
+    "text": "you're involved with health insights",
+    "start": 130.96,
+    "duration": 4.16
+  },
+  {
+    "text": "chronicle. So lots of things to explore,",
+    "start": 133.12,
+    "duration": 3.44
+  },
+  {
+    "text": "a lot of things to discuss. Product",
+    "start": 135.12,
+    "duration": 3.36
+  },
+  {
+    "text": "management talking about communications",
+    "start": 136.56,
+    "duration": 5.6
+  },
+  {
+    "text": "as well your MBBS degree why techn you",
+    "start": 138.48,
+    "duration": 5.6
+  },
+  {
+    "text": "know just a lot of things to discuss. So",
+    "start": 142.16,
+    "duration": 3.68
+  },
+  {
+    "text": "it's all good to have you man. Okay.",
+    "start": 144.08,
+    "duration": 4.48
+  },
+  {
+    "text": "Okay. Yeah. So let let's even start from",
+    "start": 145.84,
+    "duration": 8.96
+  },
+  {
+    "text": "um your your um undergrad like um why",
+    "start": 148.56,
+    "duration": 10.32
+  },
+  {
+    "text": "why coming into products after an MBS",
+    "start": 154.8,
+    "duration": 6.32
+  },
+  {
+    "text": "degree. Okay. Thank you very much. Thank",
+    "start": 158.88,
+    "duration": 5.68
+  },
+  {
+    "text": "you Mr. G for having me this afternoon.",
+    "start": 161.12,
+    "duration": 8.16
+  },
+  {
+    "text": "It's quite hot here. So thank you very",
+    "start": 164.56,
+    "duration": 7.44
+  },
+  {
+    "text": "much. So um first off I'm still in med",
+    "start": 169.28,
+    "duration": 5.68
+  },
+  {
+    "text": "school. Oh, med school.",
+    "start": 172.0,
+    "duration": 5.36
+  },
+  {
+    "text": "Yes, I'm still in med school. I'm in my",
+    "start": 174.96,
+    "duration": 5.44
+  },
+  {
+    "text": "500 level. I'll be done next year. So,",
+    "start": 177.36,
+    "duration": 5.44
+  },
+  {
+    "text": "I'm still med school. So, so let me I",
+    "start": 180.4,
+    "duration": 4.32
+  },
+  {
+    "text": "can still answer the question you asked.",
+    "start": 182.8,
+    "duration": 5.2
+  },
+  {
+    "text": "Okay. So um why did I like leave the",
+    "start": 184.72,
+    "duration": 6.96
+  },
+  {
+    "text": "conventional path of okay everybody",
+    "start": 188.0,
+    "duration": 5.84
+  },
+  {
+    "text": "wants to become goes for the residency",
+    "start": 191.68,
+    "duration": 5.6
+  },
+  {
+    "text": "program and become a consultant that so",
+    "start": 193.84,
+    "duration": 7.2
+  },
+  {
+    "text": "for me I I it's just about",
+    "start": 197.28,
+    "duration": 8.32
+  },
+  {
+    "text": "um more like an inner um knowing that I",
+    "start": 201.04,
+    "duration": 6.48
+  },
+  {
+    "text": "wanted something more like I wanted",
+    "start": 205.6,
+    "duration": 4.48
+  },
+  {
+    "text": "something more than the conventional and",
+    "start": 207.52,
+    "duration": 4.56
+  },
+  {
+    "text": "I said conventional when I mean that",
+    "start": 210.08,
+    "duration": 3.84
+  },
+  {
+    "text": "when you're done with med school you go",
+    "start": 212.08,
+    "duration": 4.64
+  },
+  {
+    "text": "for your um internship you got accept",
+    "start": 213.92,
+    "duration": 4.56
+  },
+  {
+    "text": "then you're back for your residency",
+    "start": 216.72,
+    "duration": 4.4
+  },
+  {
+    "text": "program then you become a consultant",
+    "start": 218.48,
+    "duration": 4.64
+  },
+  {
+    "text": "blah blah blah but for me I wanted",
+    "start": 221.12,
+    "duration": 4.56
+  },
+  {
+    "text": "something more and u when I discovered",
+    "start": 223.12,
+    "duration": 5.44
+  },
+  {
+    "text": "that tech is becoming something that is",
+    "start": 225.68,
+    "duration": 6.24
+  },
+  {
+    "text": "coming into um healthcare especially in",
+    "start": 228.56,
+    "duration": 6.8
+  },
+  {
+    "text": "Africa like the space is increasing why",
+    "start": 231.92,
+    "duration": 6.88
+  },
+  {
+    "text": "not why not just explore this area uh so",
+    "start": 235.36,
+    "duration": 7.92
+  },
+  {
+    "text": "that's why I I started giving my my time",
+    "start": 238.8,
+    "duration": 7.28
+  },
+  {
+    "text": "the resources I have to explore that",
+    "start": 243.28,
+    "duration": 6.08
+  },
+  {
+    "text": "area. So that's the reason why I I move",
+    "start": 246.08,
+    "duration": 5.36
+  },
+  {
+    "text": "into that. Okay. So uh let's focus on",
+    "start": 249.36,
+    "duration": 4.08
+  },
+  {
+    "text": "how did you get the skills like were you",
+    "start": 251.44,
+    "duration": 5.12
+  },
+  {
+    "text": "into curses like how did you build the",
+    "start": 253.44,
+    "duration": 6.48
+  },
+  {
+    "text": "skill set and competency? Yeah.",
+    "start": 256.56,
+    "duration": 7.28
+  },
+  {
+    "text": "Okay. So everything started 2023. Um I",
+    "start": 259.92,
+    "duration": 5.52
+  },
+  {
+    "text": "wanted to learn just I have said I",
+    "start": 263.84,
+    "duration": 4.08
+  },
+  {
+    "text": "wanted to learn. So when I looked at",
+    "start": 265.44,
+    "duration": 6.4
+  },
+  {
+    "text": "resources and I was like how can I um",
+    "start": 267.92,
+    "duration": 6.16
+  },
+  {
+    "text": "learn now? what skill do I have to offer",
+    "start": 271.84,
+    "duration": 4.0
+  },
+  {
+    "text": "because I don't just want to just be a",
+    "start": 274.08,
+    "duration": 4.8
+  },
+  {
+    "text": "consumer of all these u skills all these",
+    "start": 275.84,
+    "duration": 5.04
+  },
+  {
+    "text": "technological advancements I want to",
+    "start": 278.88,
+    "duration": 4.8
+  },
+  {
+    "text": "contribute also to this field so um I",
+    "start": 280.88,
+    "duration": 4.8
+  },
+  {
+    "text": "asked how can I contribute and I was",
+    "start": 283.68,
+    "duration": 4.48
+  },
+  {
+    "text": "told to learn some skills so when I when",
+    "start": 285.68,
+    "duration": 4.96
+  },
+  {
+    "text": "I was able to look at the skills um I",
+    "start": 288.16,
+    "duration": 4.48
+  },
+  {
+    "text": "got it grow into two we have the soft",
+    "start": 290.64,
+    "duration": 4.48
+  },
+  {
+    "text": "skill and the hard tech skill now the",
+    "start": 292.64,
+    "duration": 4.64
+  },
+  {
+    "text": "soft tech skills and the hard tech",
+    "start": 295.12,
+    "duration": 4.32
+  },
+  {
+    "text": "skills so the hard tech skills are this",
+    "start": 297.28,
+    "duration": 3.76
+  },
+  {
+    "text": "engineering",
+    "start": 299.44,
+    "duration": 4.96
+  },
+  {
+    "text": "the the coding and the likes. So, and I",
+    "start": 301.04,
+    "duration": 5.04
+  },
+  {
+    "text": "discovered that I don't have that time",
+    "start": 304.4,
+    "duration": 4.4
+  },
+  {
+    "text": "to give into learning those coding and",
+    "start": 306.08,
+    "duration": 4.56
+  },
+  {
+    "text": "everything. So, I hopped in for the soft",
+    "start": 308.8,
+    "duration": 3.92
+  },
+  {
+    "text": "case that program manager, product",
+    "start": 310.64,
+    "duration": 5.52
+  },
+  {
+    "text": "manager, project manager and for me I",
+    "start": 312.72,
+    "duration": 6.24
+  },
+  {
+    "text": "got I got in love with product manager,",
+    "start": 316.16,
+    "duration": 5.92
+  },
+  {
+    "text": "management role. So, I picked out pick",
+    "start": 318.96,
+    "duration": 5.12
+  },
+  {
+    "text": "up skills. I went to Twitter. I could",
+    "start": 322.08,
+    "duration": 4.64
+  },
+  {
+    "text": "remember that night I went to Twitter. I",
+    "start": 324.08,
+    "duration": 5.2
+  },
+  {
+    "text": "search um search bar. I searched for",
+    "start": 326.72,
+    "duration": 4.72
+  },
+  {
+    "text": "different I just searched for product",
+    "start": 329.28,
+    "duration": 4.56
+  },
+  {
+    "text": "management courses and I was able to get",
+    "start": 331.44,
+    "duration": 5.12
+  },
+  {
+    "text": "some some material some resources that's",
+    "start": 333.84,
+    "duration": 6.08
+  },
+  {
+    "text": "I started jumping on boot camps going to",
+    "start": 336.56,
+    "duration": 7.68
+  },
+  {
+    "text": "YouTube to learning going to Corsera",
+    "start": 339.92,
+    "duration": 7.36
+  },
+  {
+    "text": "you me like for six seven eight month I",
+    "start": 344.24,
+    "duration": 6.08
+  },
+  {
+    "text": "was soaking myself every night at least",
+    "start": 347.28,
+    "duration": 6.16
+  },
+  {
+    "text": "45 minutes taking courses taking courses",
+    "start": 350.32,
+    "duration": 4.56
+  },
+  {
+    "text": "when I view that expertise that",
+    "start": 353.44,
+    "duration": 2.72
+  },
+  {
+    "text": "knowledge so I started pushing out",
+    "start": 354.88,
+    "duration": 3.52
+  },
+  {
+    "text": "myself on LinkedIn on Twitter",
+    "start": 356.16,
+    "duration": 3.52
+  },
+  {
+    "text": "And then when I was still on Twitter,",
+    "start": 358.4,
+    "duration": 3.04
+  },
+  {
+    "text": "but now I'm not on Twitter, they're on",
+    "start": 359.68,
+    "duration": 4.48
+  },
+  {
+    "text": "Instagram. So that's why I I've come",
+    "start": 361.44,
+    "duration": 5.84
+  },
+  {
+    "text": "this far with that. Okay. Um that's very",
+    "start": 364.16,
+    "duration": 5.2
+  },
+  {
+    "text": "nice. And uh for me to I'm currently",
+    "start": 367.28,
+    "duration": 3.76
+  },
+  {
+    "text": "working on my Python skills. So I know",
+    "start": 369.36,
+    "duration": 5.36
+  },
+  {
+    "text": "how you have to always be engrossed with",
+    "start": 371.04,
+    "duration": 4.88
+  },
+  {
+    "text": "what you are learning. That's to be",
+    "start": 374.72,
+    "duration": 3.28
+  },
+  {
+    "text": "aggressive for learning. And then you",
+    "start": 375.92,
+    "duration": 4.72
+  },
+  {
+    "text": "have to Yeah. And also you have to be",
+    "start": 378.0,
+    "duration": 3.76
+  },
+  {
+    "text": "using it. You have to be using the",
+    "start": 380.64,
+    "duration": 2.64
+  },
+  {
+    "text": "skill. If not, you get to just forget",
+    "start": 381.76,
+    "duration": 3.68
+  },
+  {
+    "text": "some of the things you learn. Okay. So",
+    "start": 383.28,
+    "duration": 4.72
+  },
+  {
+    "text": "working on products you you get to work",
+    "start": 385.44,
+    "duration": 4.56
+  },
+  {
+    "text": "with a lot of people. So how do you how",
+    "start": 388.0,
+    "duration": 4.8
+  },
+  {
+    "text": "do you manage those um work",
+    "start": 390.0,
+    "duration": 4.08
+  },
+  {
+    "text": "relationships you know what kind of",
+    "start": 392.8,
+    "duration": 3.92
+  },
+  {
+    "text": "tools do you use to manage products just",
+    "start": 394.08,
+    "duration": 6.88
+  },
+  {
+    "text": "to kind of understand your your job you",
+    "start": 396.72,
+    "duration": 8.16
+  },
+  {
+    "text": "know. Okay. So um working with um",
+    "start": 400.96,
+    "duration": 6.32
+  },
+  {
+    "text": "product and working with people because",
+    "start": 404.88,
+    "duration": 5.12
+  },
+  {
+    "text": "I I I know oh you just have the word",
+    "start": 407.28,
+    "duration": 6.48
+  },
+  {
+    "text": "products are also people even solutions",
+    "start": 410.0,
+    "duration": 7.04
+  },
+  {
+    "text": "it may not just it may not be more like",
+    "start": 413.76,
+    "duration": 7.36
+  },
+  {
+    "text": "um physical product or something um apps",
+    "start": 417.04,
+    "duration": 6.56
+  },
+  {
+    "text": "like that even solutions building",
+    "start": 421.12,
+    "duration": 4.56
+  },
+  {
+    "text": "programs different things also part of",
+    "start": 423.6,
+    "duration": 4.32
+  },
+  {
+    "text": "the product you're also giving up so for",
+    "start": 425.68,
+    "duration": 5.2
+  },
+  {
+    "text": "me being able to work with people um has",
+    "start": 427.92,
+    "duration": 5.52
+  },
+  {
+    "text": "been something that Um I have a learning",
+    "start": 430.88,
+    "duration": 5.76
+  },
+  {
+    "text": "and I'm still currently learning because",
+    "start": 433.44,
+    "duration": 5.52
+  },
+  {
+    "text": "um people are dynamic. You get it?",
+    "start": 436.64,
+    "duration": 4.72
+  },
+  {
+    "text": "People people a lot of things happened",
+    "start": 438.96,
+    "duration": 5.36
+  },
+  {
+    "text": "and we are not static beings. We are not",
+    "start": 441.36,
+    "duration": 6.56
+  },
+  {
+    "text": "you're not robots that when you your a",
+    "start": 444.32,
+    "duration": 5.76
+  },
+  {
+    "text": "will always okay your 1 + one will",
+    "start": 447.92,
+    "duration": 3.76
+  },
+  {
+    "text": "always give you two at the end of the",
+    "start": 450.08,
+    "duration": 4.0
+  },
+  {
+    "text": "equation. But for human beings a lot of",
+    "start": 451.68,
+    "duration": 4.56
+  },
+  {
+    "text": "things can happen. So one of the things",
+    "start": 454.08,
+    "duration": 5.76
+  },
+  {
+    "text": "that have helped me in collaboration in",
+    "start": 456.24,
+    "duration": 7.04
+  },
+  {
+    "text": "um in working with team is communication",
+    "start": 459.84,
+    "duration": 6.24
+  },
+  {
+    "text": "and which I believe is very very vital",
+    "start": 463.28,
+    "duration": 6.64
+  },
+  {
+    "text": "because um you cannot um communicate you",
+    "start": 466.08,
+    "duration": 5.92
+  },
+  {
+    "text": "cannot relate or you cannot collaborate",
+    "start": 469.92,
+    "duration": 4.16
+  },
+  {
+    "text": "with an individual if you've not built",
+    "start": 472.0,
+    "duration": 4.8
+  },
+  {
+    "text": "up a communication link.",
+    "start": 474.08,
+    "duration": 6.32
+  },
+  {
+    "text": "So for me, I try as much as I can to to",
+    "start": 476.8,
+    "duration": 4.88
+  },
+  {
+    "text": "make sure that I have good",
+    "start": 480.4,
+    "duration": 3.92
+  },
+  {
+    "text": "communication, good relationship with",
+    "start": 481.68,
+    "duration": 5.92
+  },
+  {
+    "text": "people that I'm working with. However,",
+    "start": 484.32,
+    "duration": 6.0
+  },
+  {
+    "text": "there's a place of being conscious or or",
+    "start": 487.6,
+    "duration": 6.56
+  },
+  {
+    "text": "yeah, be careful of not um stepping over",
+    "start": 490.32,
+    "duration": 6.16
+  },
+  {
+    "text": "the line and what I mean is that you",
+    "start": 494.16,
+    "duration": 5.36
+  },
+  {
+    "text": "know we it's a work relationship and you",
+    "start": 496.48,
+    "duration": 4.48
+  },
+  {
+    "text": "have to be very very careful in",
+    "start": 499.52,
+    "duration": 4.8
+  },
+  {
+    "text": "overstepping bar um boundaries. So in",
+    "start": 500.96,
+    "duration": 6.88
+  },
+  {
+    "text": "all one of the ways I've been able to to",
+    "start": 504.32,
+    "duration": 5.52
+  },
+  {
+    "text": "build collaboration with deep hood build",
+    "start": 507.84,
+    "duration": 4.72
+  },
+  {
+    "text": "collaboration with team is communication",
+    "start": 509.84,
+    "duration": 5.28
+  },
+  {
+    "text": "effective communication. So you have",
+    "start": 512.56,
+    "duration": 4.88
+  },
+  {
+    "text": "some tools do you have some some tools",
+    "start": 515.12,
+    "duration": 4.08
+  },
+  {
+    "text": "like maybe technical tools or something",
+    "start": 517.44,
+    "duration": 4.24
+  },
+  {
+    "text": "that you use or just any recommendation.",
+    "start": 519.2,
+    "duration": 6.24
+  },
+  {
+    "text": "Okay. Okay. So um your work sorry your",
+    "start": 521.68,
+    "duration": 5.28
+  },
+  {
+    "text": "work most likely are remote right?",
+    "start": 525.44,
+    "duration": 4.48
+  },
+  {
+    "text": "Remote. Yeah. So what are the you know",
+    "start": 526.96,
+    "duration": 7.68
+  },
+  {
+    "text": "those? So so for me h I I use basically",
+    "start": 529.92,
+    "duration": 7.52
+  },
+  {
+    "text": "three tools but now it's majorly two",
+    "start": 534.64,
+    "duration": 6.16
+  },
+  {
+    "text": "tools. Now I first off I use Slack and",
+    "start": 537.44,
+    "duration": 5.6
+  },
+  {
+    "text": "Slack is um for communication with team",
+    "start": 540.8,
+    "duration": 4.64
+  },
+  {
+    "text": "members and um keeping it at a",
+    "start": 543.04,
+    "duration": 4.4
+  },
+  {
+    "text": "professional level. Some of I",
+    "start": 545.44,
+    "duration": 3.6
+  },
+  {
+    "text": "communicated on Slack. I can still",
+    "start": 547.44,
+    "duration": 4.88
+  },
+  {
+    "text": "communicate with them on WhatsApp. But",
+    "start": 549.04,
+    "duration": 6.0
+  },
+  {
+    "text": "um there's a there's a place of being uh",
+    "start": 552.32,
+    "duration": 5.04
+  },
+  {
+    "text": "corporate or be professional or be",
+    "start": 555.04,
+    "duration": 4.72
+  },
+  {
+    "text": "official in your communication because",
+    "start": 557.36,
+    "duration": 4.4
+  },
+  {
+    "text": "if I see your message on Slack and you",
+    "start": 559.76,
+    "duration": 3.6
+  },
+  {
+    "text": "could have communicated with me on",
+    "start": 561.76,
+    "duration": 5.2
+  },
+  {
+    "text": "WhatsApp, I'll take it more seriously.",
+    "start": 563.36,
+    "duration": 5.84
+  },
+  {
+    "text": "You get my point. So if you if you drop",
+    "start": 566.96,
+    "duration": 5.12
+  },
+  {
+    "text": "a message for me on Slack, I I'll pick",
+    "start": 569.2,
+    "duration": 5.44
+  },
+  {
+    "text": "it up fast. Though I'm very bad with",
+    "start": 572.08,
+    "duration": 4.4
+  },
+  {
+    "text": "WhatsApp. I'm very bad with data.",
+    "start": 574.64,
+    "duration": 4.4
+  },
+  {
+    "text": "Message can be my DM for for for days",
+    "start": 576.48,
+    "duration": 5.92
+  },
+  {
+    "text": "before I pick it up. So, so I use Slack.",
+    "start": 579.04,
+    "duration": 6.4
+  },
+  {
+    "text": "I use um Google Meets. I use that very",
+    "start": 582.4,
+    "duration": 6.56
+  },
+  {
+    "text": "very well in in um having meetings with",
+    "start": 585.44,
+    "duration": 6.72
+  },
+  {
+    "text": "team members. Google Meet and Zoom. And",
+    "start": 588.96,
+    "duration": 7.04
+  },
+  {
+    "text": "before I was using um Asana.",
+    "start": 592.16,
+    "duration": 6.72
+  },
+  {
+    "text": "Yeah. Asana project management. Yeah.",
+    "start": 596.0,
+    "duration": 6.56
+  },
+  {
+    "text": "Yeah. Yeah, the project management tool",
+    "start": 598.88,
+    "duration": 6.0
+  },
+  {
+    "text": "like that. But when I discovered that my",
+    "start": 602.56,
+    "duration": 4.96
+  },
+  {
+    "text": "team members were not um were not",
+    "start": 604.88,
+    "duration": 4.8
+  },
+  {
+    "text": "flowing with it as I wanted to be",
+    "start": 607.52,
+    "duration": 3.92
+  },
+  {
+    "text": "playing so I just have to just drop it.",
+    "start": 609.68,
+    "duration": 4.08
+  },
+  {
+    "text": "Okay, let's just have something um",
+    "start": 611.44,
+    "duration": 4.4
+  },
+  {
+    "text": "simple because they were like as too",
+    "start": 613.76,
+    "duration": 5.76
+  },
+  {
+    "text": "complex a lot of things progress and so",
+    "start": 615.84,
+    "duration": 5.92
+  },
+  {
+    "text": "I have to drop that",
+    "start": 619.52,
+    "duration": 4.4
+  },
+  {
+    "text": "to Slack. Yeah. Yes. It's a bit",
+    "start": 621.76,
+    "duration": 4.08
+  },
+  {
+    "text": "technical. Even it took me some time",
+    "start": 623.92,
+    "duration": 4.16
+  },
+  {
+    "text": "before I'm very I watch videos on how to",
+    "start": 625.84,
+    "duration": 4.4
+  },
+  {
+    "text": "man like maneuver my way around. So I",
+    "start": 628.08,
+    "duration": 5.76
+  },
+  {
+    "text": "use Slack um and I use um meet and",
+    "start": 630.24,
+    "duration": 6.24
+  },
+  {
+    "text": "sometimes I use WhatsApp just for solid",
+    "start": 633.84,
+    "duration": 4.96
+  },
+  {
+    "text": "quick checkins and everything like that.",
+    "start": 636.48,
+    "duration": 4.08
+  },
+  {
+    "text": "Okay. Thank you. So let's talk about I",
+    "start": 638.8,
+    "duration": 3.68
+  },
+  {
+    "text": "mean you write as well. I see you have",
+    "start": 640.56,
+    "duration": 3.84
+  },
+  {
+    "text": "some chronicles and all that. So can you",
+    "start": 642.48,
+    "duration": 3.68
+  },
+  {
+    "text": "share more about that? Uh how did you",
+    "start": 644.4,
+    "duration": 3.84
+  },
+  {
+    "text": "get into that and how do you how are you",
+    "start": 646.16,
+    "duration": 4.64
+  },
+  {
+    "text": "able to manage that as well alongside",
+    "start": 648.24,
+    "duration": 5.12
+  },
+  {
+    "text": "every other thing you do?",
+    "start": 650.8,
+    "duration": 5.04
+  },
+  {
+    "text": "Okay. So, um, Earth Health Chronicle,",
+    "start": 653.36,
+    "duration": 5.04
+  },
+  {
+    "text": "Health Insight Chronicle started, I",
+    "start": 655.84,
+    "duration": 4.4
+  },
+  {
+    "text": "think we were, me and my friend were",
+    "start": 658.4,
+    "duration": 5.04
+  },
+  {
+    "text": "going for a visitation and I was like,",
+    "start": 660.24,
+    "duration": 6.4
+  },
+  {
+    "text": "guy, do you know any any newsletter or",
+    "start": 663.44,
+    "duration": 6.56
+  },
+  {
+    "text": "any publication that is into health,",
+    "start": 666.64,
+    "duration": 5.12
+  },
+  {
+    "text": "leadership and entrepreneurship? I was",
+    "start": 670.0,
+    "duration": 4.32
+  },
+  {
+    "text": "like, he has not found any. So, I got",
+    "start": 671.76,
+    "duration": 4.24
+  },
+  {
+    "text": "back, I did my research. I found out",
+    "start": 674.32,
+    "duration": 3.52
+  },
+  {
+    "text": "that okay, it's just little there and",
+    "start": 676.0,
+    "duration": 3.6
+  },
+  {
+    "text": "there. So I said let me take this all as",
+    "start": 677.84,
+    "duration": 4.16
+  },
+  {
+    "text": "a challenge or let me take as a project",
+    "start": 679.6,
+    "duration": 6.88
+  },
+  {
+    "text": "now. So it was last year February um",
+    "start": 682.0,
+    "duration": 7.04
+  },
+  {
+    "text": "last year last year February. So I",
+    "start": 686.48,
+    "duration": 6.8
+  },
+  {
+    "text": "started writing. So just I've said it",
+    "start": 689.04,
+    "duration": 5.76
+  },
+  {
+    "text": "just comes from the place of",
+    "start": 693.28,
+    "duration": 3.6
+  },
+  {
+    "text": "highlighting",
+    "start": 694.8,
+    "duration": 4.64
+  },
+  {
+    "text": "um and talking about leadership and",
+    "start": 696.88,
+    "duration": 4.8
+  },
+  {
+    "text": "entrepreneurship in healthcare because",
+    "start": 699.44,
+    "duration": 5.84
+  },
+  {
+    "text": "um I discovered that um um this topic is",
+    "start": 701.68,
+    "duration": 5.28
+  },
+  {
+    "text": "not something that you'd be taught in",
+    "start": 705.28,
+    "duration": 3.6
+  },
+  {
+    "text": "the four walls of medical school or in",
+    "start": 706.96,
+    "duration": 4.56
+  },
+  {
+    "text": "the four walls of any healthcare",
+    "start": 708.88,
+    "duration": 6.32
+  },
+  {
+    "text": "curriculum right so I I discovered that",
+    "start": 711.52,
+    "duration": 6.56
+  },
+  {
+    "text": "okay um why can't we like can't why",
+    "start": 715.2,
+    "duration": 4.88
+  },
+  {
+    "text": "can't I just have a platform that I'll",
+    "start": 718.08,
+    "duration": 4.48
+  },
+  {
+    "text": "just talk not something lengthy just",
+    "start": 720.08,
+    "duration": 5.12
+  },
+  {
+    "text": "something brief at least it will serve",
+    "start": 722.56,
+    "duration": 5.2
+  },
+  {
+    "text": "as a as a place of informing health care",
+    "start": 725.2,
+    "duration": 5.12
+  },
+  {
+    "text": "professionals about these areas and how",
+    "start": 727.76,
+    "duration": 5.36
+  },
+  {
+    "text": "it impact healthcare so that's how I",
+    "start": 730.32,
+    "duration": 5.52
+  },
+  {
+    "text": "started the newsletter and thus far I",
+    "start": 733.12,
+    "duration": 5.2
+  },
+  {
+    "text": "think this year uh I checked the",
+    "start": 735.84,
+    "duration": 6.08
+  },
+  {
+    "text": "subscribers I found that we are now 1",
+    "start": 738.32,
+    "duration": 6.32
+  },
+  {
+    "text": "something subscribers so it's been a",
+    "start": 741.92,
+    "duration": 5.44
+  },
+  {
+    "text": "journey um I write it bi-weekly though",
+    "start": 744.64,
+    "duration": 4.48
+  },
+  {
+    "text": "I've not been consistent daily because I",
+    "start": 747.36,
+    "duration": 4.88
+  },
+  {
+    "text": "have a lot to do But that's just a brief",
+    "start": 749.12,
+    "duration": 6.24
+  },
+  {
+    "text": "about it. Just a platform, a chronicles",
+    "start": 752.24,
+    "duration": 6.16
+  },
+  {
+    "text": "about leadership, entrepreneurship in",
+    "start": 755.36,
+    "duration": 5.36
+  },
+  {
+    "text": "healthcare.",
+    "start": 758.4,
+    "duration": 3.76
+  },
+  {
+    "text": "That makes sense. That makes sense.",
+    "start": 760.72,
+    "duration": 3.68
+  },
+  {
+    "text": "Okay. So now let's talk about um I mean",
+    "start": 762.16,
+    "duration": 4.48
+  },
+  {
+    "text": "you're a student. So let's talk about",
+    "start": 764.4,
+    "duration": 4.24
+  },
+  {
+    "text": "about studentship like being a student",
+    "start": 766.64,
+    "duration": 3.44
+  },
+  {
+    "text": "and combining all these things. So what",
+    "start": 768.64,
+    "duration": 4.08
+  },
+  {
+    "text": "would be your recommendation to a fellow",
+    "start": 770.08,
+    "duration": 5.52
+  },
+  {
+    "text": "student or a student that is just",
+    "start": 772.72,
+    "duration": 4.48
+  },
+  {
+    "text": "enrolling?",
+    "start": 775.6,
+    "duration": 4.0
+  },
+  {
+    "text": "What would your advice to the person on",
+    "start": 777.2,
+    "duration": 5.28
+  },
+  {
+    "text": "getting the best out of university? You",
+    "start": 779.6,
+    "duration": 4.48
+  },
+  {
+    "text": "know, you know, you know, being a",
+    "start": 782.48,
+    "duration": 3.6
+  },
+  {
+    "text": "student 10 years ago, 15 years ago is",
+    "start": 784.08,
+    "duration": 3.12
+  },
+  {
+    "text": "different from now. For example,",
+    "start": 786.08,
+    "duration": 3.52
+  },
+  {
+    "text": "nowadays, there's a lot of So, in terms",
+    "start": 787.2,
+    "duration": 4.32
+  },
+  {
+    "text": "of new realities and everything we have",
+    "start": 789.6,
+    "duration": 3.52
+  },
+  {
+    "text": "now, you can get more opportunities,",
+    "start": 791.52,
+    "duration": 3.2
+  },
+  {
+    "text": "more remote gigs, you know, a lot of",
+    "start": 793.12,
+    "duration": 4.96
+  },
+  {
+    "text": "things. Yeah. So, what would be some of",
+    "start": 794.72,
+    "duration": 6.72
+  },
+  {
+    "text": "your recommendations to people just",
+    "start": 798.08,
+    "duration": 6.0
+  },
+  {
+    "text": "coming into Okay. Okay. What what was on",
+    "start": 801.44,
+    "duration": 4.64
+  },
+  {
+    "text": "my mind was that don't try this at home",
+    "start": 804.08,
+    "duration": 5.52
+  },
+  {
+    "text": "but I just think but seriously it's a",
+    "start": 806.08,
+    "duration": 8.16
+  },
+  {
+    "text": "very trying and very taxing um project",
+    "start": 809.6,
+    "duration": 7.76
+  },
+  {
+    "text": "if you want to combine school especially",
+    "start": 814.24,
+    "duration": 7.12
+  },
+  {
+    "text": "not just any form of degree now medicine",
+    "start": 817.36,
+    "duration": 6.96
+  },
+  {
+    "text": "or any healthcare professional as an",
+    "start": 821.36,
+    "duration": 4.72
+  },
+  {
+    "text": "undergraduate student you combine with",
+    "start": 824.32,
+    "duration": 4.64
+  },
+  {
+    "text": "other things is a very demanding um",
+    "start": 826.08,
+    "duration": 5.76
+  },
+  {
+    "text": "place to be. But for me uh my advice to",
+    "start": 828.96,
+    "duration": 4.16
+  },
+  {
+    "text": "anyone that want to pick up something",
+    "start": 831.84,
+    "duration": 4.32
+  },
+  {
+    "text": "like this is first know what you want.",
+    "start": 833.12,
+    "duration": 6.0
+  },
+  {
+    "text": "Um know what you want because um we are",
+    "start": 836.16,
+    "duration": 5.44
+  },
+  {
+    "text": "in the age that everything is flashing",
+    "start": 839.12,
+    "duration": 5.68
+  },
+  {
+    "text": "now. Everything is appealing to the",
+    "start": 841.6,
+    "duration": 4.72
+  },
+  {
+    "text": "eyes. Everybody want to jump on",
+    "start": 844.8,
+    "duration": 3.76
+  },
+  {
+    "text": "blockchain. Everybody want to become a",
+    "start": 846.32,
+    "duration": 4.8
+  },
+  {
+    "text": "dev. Everybody want to become a product",
+    "start": 848.56,
+    "duration": 6.88
+  },
+  {
+    "text": "designer. you get it so much because um",
+    "start": 851.12,
+    "duration": 7.04
+  },
+  {
+    "text": "in the in the rec sense of it you can be",
+    "start": 855.44,
+    "duration": 4.32
+  },
+  {
+    "text": "any of these things and still make your",
+    "start": 858.16,
+    "duration": 3.68
+  },
+  {
+    "text": "money and still make your impact but if",
+    "start": 859.76,
+    "duration": 3.36
+  },
+  {
+    "text": "you don't know what you want you'll be",
+    "start": 861.84,
+    "duration": 3.68
+  },
+  {
+    "text": "carried away by everything everything so",
+    "start": 863.12,
+    "duration": 4.88
+  },
+  {
+    "text": "first off know what you want okay I want",
+    "start": 865.52,
+    "duration": 5.76
+  },
+  {
+    "text": "to become a product designer okay what",
+    "start": 868.0,
+    "duration": 5.68
+  },
+  {
+    "text": "what what resource did I need what",
+    "start": 871.28,
+    "duration": 4.16
+  },
+  {
+    "text": "resources did I need and when I talk",
+    "start": 873.68,
+    "duration": 3.76
+  },
+  {
+    "text": "about resource I mean your impute",
+    "start": 875.44,
+    "duration": 3.92
+  },
+  {
+    "text": "another external impute you have to put",
+    "start": 877.44,
+    "duration": 4.24
+  },
+  {
+    "text": "in also so what do I need I want to",
+    "start": 879.36,
+    "duration": 4.16
+  },
+  {
+    "text": "become a product designer. Okay. Do I",
+    "start": 881.68,
+    "duration": 4.0
+  },
+  {
+    "text": "have to go for a boot camp? Do I have to",
+    "start": 883.52,
+    "duration": 5.12
+  },
+  {
+    "text": "learn about this? Do I have to to seek",
+    "start": 885.68,
+    "duration": 4.96
+  },
+  {
+    "text": "out for mentorship? So know the",
+    "start": 888.64,
+    "duration": 4.48
+  },
+  {
+    "text": "resources that you need. And the second",
+    "start": 890.64,
+    "duration": 4.8
+  },
+  {
+    "text": "thing is that um be ready to pay the",
+    "start": 893.12,
+    "duration": 5.76
+  },
+  {
+    "text": "price because it comes with a price. Um",
+    "start": 895.44,
+    "duration": 5.92
+  },
+  {
+    "text": "it's not easy. I must say there are",
+    "start": 898.88,
+    "duration": 6.88
+  },
+  {
+    "text": "times that um I have to have to stay",
+    "start": 901.36,
+    "duration": 6.0
+  },
+  {
+    "text": "overnight",
+    "start": 905.76,
+    "duration": 4.08
+  },
+  {
+    "text": "to just make sure I I complete the",
+    "start": 907.36,
+    "duration": 4.24
+  },
+  {
+    "text": "models of the course that I'm currently",
+    "start": 909.84,
+    "duration": 5.92
+  },
+  {
+    "text": "on. You get so it comes with a price and",
+    "start": 911.6,
+    "duration": 6.48
+  },
+  {
+    "text": "which will eventually at the end of all",
+    "start": 915.76,
+    "duration": 4.96
+  },
+  {
+    "text": "it will worth the price and embrace the",
+    "start": 918.08,
+    "duration": 4.64
+  },
+  {
+    "text": "power of mentorship. Uh it's something",
+    "start": 920.72,
+    "duration": 4.96
+  },
+  {
+    "text": "that I've I've really um helped me in",
+    "start": 922.72,
+    "duration": 5.76
+  },
+  {
+    "text": "the past five months. I was able to to",
+    "start": 925.68,
+    "duration": 6.16
+  },
+  {
+    "text": "lock in with mentors and these people",
+    "start": 928.48,
+    "duration": 4.88
+  },
+  {
+    "text": "have been able to guide me even when it",
+    "start": 931.84,
+    "duration": 3.92
+  },
+  {
+    "text": "comes to my academics. Okay, Rafael, you",
+    "start": 933.36,
+    "duration": 4.8
+  },
+  {
+    "text": "are focusing more on your career on your",
+    "start": 935.76,
+    "duration": 4.56
+  },
+  {
+    "text": "extracurricular activities. Drop it and",
+    "start": 938.16,
+    "duration": 4.08
+  },
+  {
+    "text": "focus it focus more on your on your",
+    "start": 940.32,
+    "duration": 4.08
+  },
+  {
+    "text": "school. Do you get the point now? And",
+    "start": 942.24,
+    "duration": 5.04
+  },
+  {
+    "text": "the fifth thing is is that build in the",
+    "start": 944.4,
+    "duration": 5.68
+  },
+  {
+    "text": "open in the open space. I cannot",
+    "start": 947.28,
+    "duration": 5.28
+  },
+  {
+    "text": "emphasize this enough.",
+    "start": 950.08,
+    "duration": 6.4
+  },
+  {
+    "text": "See um it may be you may not you may not",
+    "start": 952.56,
+    "duration": 6.8
+  },
+  {
+    "text": "understand it you may because just I've",
+    "start": 956.48,
+    "duration": 4.64
+  },
+  {
+    "text": "said that a lot of things have a lot of",
+    "start": 959.36,
+    "duration": 3.52
+  },
+  {
+    "text": "flashes are moving out there. So you may",
+    "start": 961.12,
+    "duration": 4.24
+  },
+  {
+    "text": "make a post you may make a content and",
+    "start": 962.88,
+    "duration": 4.24
+  },
+  {
+    "text": "it is just one like and that like is",
+    "start": 965.36,
+    "duration": 4.48
+  },
+  {
+    "text": "just only you.",
+    "start": 967.12,
+    "duration": 5.84
+  },
+  {
+    "text": "Do you get the point? It may just be you",
+    "start": 969.84,
+    "duration": 6.24
+  },
+  {
+    "text": "but in the open a lot of people are",
+    "start": 972.96,
+    "duration": 5.52
+  },
+  {
+    "text": "seeing it. A lot of people are just",
+    "start": 976.08,
+    "duration": 4.56
+  },
+  {
+    "text": "looking at it and like they just want to",
+    "start": 978.48,
+    "duration": 4.48
+  },
+  {
+    "text": "see your track record with things, how",
+    "start": 980.64,
+    "duration": 4.56
+  },
+  {
+    "text": "you able to build up. Are you are you",
+    "start": 982.96,
+    "duration": 4.24
+  },
+  {
+    "text": "are you who you say you are? Do you have",
+    "start": 985.2,
+    "duration": 5.84
+  },
+  {
+    "text": "the skills and everything like that and",
+    "start": 987.2,
+    "duration": 6.72
+  },
+  {
+    "text": "um continuous learning. Do not be",
+    "start": 991.04,
+    "duration": 6.32
+  },
+  {
+    "text": "stagnant. Do not be do not uh don't say",
+    "start": 993.92,
+    "duration": 6.24
+  },
+  {
+    "text": "because you you you took a course on",
+    "start": 997.36,
+    "duration": 5.52
+  },
+  {
+    "text": "product design for six months or three",
+    "start": 1000.16,
+    "duration": 5.92
+  },
+  {
+    "text": "months you think you are the almighty of",
+    "start": 1002.88,
+    "duration": 5.84
+  },
+  {
+    "text": "product design. No, keep learning every",
+    "start": 1006.08,
+    "duration": 4.88
+  },
+  {
+    "text": "day. Keep learning every day. So let me",
+    "start": 1008.72,
+    "duration": 3.84
+  },
+  {
+    "text": "just recap what I've said now. Know what",
+    "start": 1010.96,
+    "duration": 5.2
+  },
+  {
+    "text": "you want. Count the cost. Be willing to",
+    "start": 1012.56,
+    "duration": 5.84
+  },
+  {
+    "text": "pay the price. Embrace the power of",
+    "start": 1016.16,
+    "duration": 4.56
+  },
+  {
+    "text": "mentorship. Build in the open and",
+    "start": 1018.4,
+    "duration": 4.32
+  },
+  {
+    "text": "continuous learning. So for anyone that",
+    "start": 1020.72,
+    "duration": 4.16
+  },
+  {
+    "text": "want to pick up this path that I'm",
+    "start": 1022.72,
+    "duration": 4.0
+  },
+  {
+    "text": "currently in, this is my advice for",
+    "start": 1024.88,
+    "duration": 3.92
+  },
+  {
+    "text": "them. Okay. Thank you so much. Thank you",
+    "start": 1026.72,
+    "duration": 5.2
+  },
+  {
+    "text": "so much for that. Um quite practical. So",
+    "start": 1028.8,
+    "duration": 5.04
+  },
+  {
+    "text": "let's talk about the macro level now. So",
+    "start": 1031.92,
+    "duration": 5.28
+  },
+  {
+    "text": "what are the opportunities out there",
+    "start": 1033.84,
+    "duration": 5.92
+  },
+  {
+    "text": "that you feel like",
+    "start": 1037.2,
+    "duration": 4.16
+  },
+  {
+    "text": "if",
+    "start": 1039.76,
+    "duration": 5.6
+  },
+  {
+    "text": "a student can give at least one? No, 1",
+    "start": 1041.36,
+    "duration": 7.12
+  },
+  {
+    "text": "hour is much. So I can give her this 35",
+    "start": 1045.36,
+    "duration": 6.16
+  },
+  {
+    "text": "to 40 minutes per day for 5 days a week",
+    "start": 1048.48,
+    "duration": 4.24
+  },
+  {
+    "text": "too. What are the opportunities out",
+    "start": 1051.52,
+    "duration": 3.44
+  },
+  {
+    "text": "there that they can communic combine",
+    "start": 1052.72,
+    "duration": 5.44
+  },
+  {
+    "text": "that 45 minutes per day for 5 days and",
+    "start": 1054.96,
+    "duration": 5.6
+  },
+  {
+    "text": "then over the maybe six months that they",
+    "start": 1058.16,
+    "duration": 4.8
+  },
+  {
+    "text": "can tap into to increase their chances",
+    "start": 1060.56,
+    "duration": 6.56
+  },
+  {
+    "text": "of success making money influence and I",
+    "start": 1062.96,
+    "duration": 7.36
+  },
+  {
+    "text": "mean just high status you know what do",
+    "start": 1067.12,
+    "duration": 4.88
+  },
+  {
+    "text": "you think?",
+    "start": 1070.32,
+    "duration": 5.52
+  },
+  {
+    "text": "Okay. Okay. Thank you for that. So um so",
+    "start": 1072.0,
+    "duration": 6.0
+  },
+  {
+    "text": "for anybody that just want to just build",
+    "start": 1075.84,
+    "duration": 3.84
+  },
+  {
+    "text": "something that want to learn something",
+    "start": 1078.0,
+    "duration": 4.0
+  },
+  {
+    "text": "and you want to create an impact in the",
+    "start": 1079.68,
+    "duration": 5.76
+  },
+  {
+    "text": "space that you are in um I'll start up",
+    "start": 1082.0,
+    "duration": 6.56
+  },
+  {
+    "text": "from my own space um",
+    "start": 1085.44,
+    "duration": 5.92
+  },
+  {
+    "text": "you for example if you want to build in",
+    "start": 1088.56,
+    "duration": 4.64
+  },
+  {
+    "text": "in the health tech space and if it's not",
+    "start": 1091.36,
+    "duration": 3.44
+  },
+  {
+    "text": "even only in the tech space we have",
+    "start": 1093.2,
+    "duration": 3.84
+  },
+  {
+    "text": "fintech we have government tech we have",
+    "start": 1094.8,
+    "duration": 5.76
+  },
+  {
+    "text": "logistics there are different spaces",
+    "start": 1097.04,
+    "duration": 5.92
+  },
+  {
+    "text": "that you can use because now if you're",
+    "start": 1100.56,
+    "duration": 4.64
+  },
+  {
+    "text": "learning a skill. Now I would advise",
+    "start": 1102.96,
+    "duration": 5.76
+  },
+  {
+    "text": "anybody to just put for look for skills",
+    "start": 1105.2,
+    "duration": 6.56
+  },
+  {
+    "text": "that is connected with tech you get",
+    "start": 1108.72,
+    "duration": 5.2
+  },
+  {
+    "text": "because that is the future and the",
+    "start": 1111.76,
+    "duration": 3.68
+  },
+  {
+    "text": "future is not in the five in the next",
+    "start": 1113.92,
+    "duration": 3.12
+  },
+  {
+    "text": "five or 10 years future is now we have",
+    "start": 1115.44,
+    "duration": 4.24
+  },
+  {
+    "text": "the future now. So first of look for",
+    "start": 1117.04,
+    "duration": 4.8
+  },
+  {
+    "text": "okay whatever thing you are doing how",
+    "start": 1119.68,
+    "duration": 6.08
+  },
+  {
+    "text": "does it um interconnect with tech how",
+    "start": 1121.84,
+    "duration": 6.32
+  },
+  {
+    "text": "does it um how does it play along with",
+    "start": 1125.76,
+    "duration": 4.48
+  },
+  {
+    "text": "tech you can okay you can say you want",
+    "start": 1128.16,
+    "duration": 5.28
+  },
+  {
+    "text": "to be a fashion designer good one but",
+    "start": 1130.24,
+    "duration": 6.08
+  },
+  {
+    "text": "where is the techy part of it",
+    "start": 1133.44,
+    "duration": 4.88
+  },
+  {
+    "text": "I don't know if that is sounding somehow",
+    "start": 1136.32,
+    "duration": 4.64
+  },
+  {
+    "text": "but just look for a way that okay you're",
+    "start": 1138.32,
+    "duration": 4.0
+  },
+  {
+    "text": "not just doing the conventional you're",
+    "start": 1140.96,
+    "duration": 4.08
+  },
+  {
+    "text": "not just doing the comfort the the",
+    "start": 1142.32,
+    "duration": 6.72
+  },
+  {
+    "text": "normal thing that everybody is not So um",
+    "start": 1145.04,
+    "duration": 5.44
+  },
+  {
+    "text": "for for okay for someone that wants to",
+    "start": 1149.04,
+    "duration": 3.28
+  },
+  {
+    "text": "go into techno",
+    "start": 1150.48,
+    "duration": 4.0
+  },
+  {
+    "text": "um I'll start off with how I made my own",
+    "start": 1152.32,
+    "duration": 4.4
+  },
+  {
+    "text": "analysis and how I got to where I am",
+    "start": 1154.48,
+    "duration": 5.6
+  },
+  {
+    "text": "today. The stepbystep analysis. First",
+    "start": 1156.72,
+    "duration": 6.56
+  },
+  {
+    "text": "off look at the text skills. There are",
+    "start": 1160.08,
+    "duration": 6.0
+  },
+  {
+    "text": "different test skills that we have right",
+    "start": 1163.28,
+    "duration": 4.96
+  },
+  {
+    "text": "and thank god you said you also into",
+    "start": 1166.08,
+    "duration": 4.64
+  },
+  {
+    "text": "Python and the likes. Okay we have art",
+    "start": 1168.24,
+    "duration": 4.88
+  },
+  {
+    "text": "text skills and we have the soft test",
+    "start": 1170.72,
+    "duration": 5.76
+  },
+  {
+    "text": "skills. So for example, as a medical",
+    "start": 1173.12,
+    "duration": 5.76
+  },
+  {
+    "text": "student or as someone that is having",
+    "start": 1176.48,
+    "duration": 4.96
+  },
+  {
+    "text": "maybe a five 9 to 5 job and is a very",
+    "start": 1178.88,
+    "duration": 6.16
+  },
+  {
+    "text": "very lengthy job, you have a lot to do.",
+    "start": 1181.44,
+    "duration": 6.24
+  },
+  {
+    "text": "I may or may not advise I may not advise",
+    "start": 1185.04,
+    "duration": 5.76
+  },
+  {
+    "text": "you to go into something tech like a",
+    "start": 1187.68,
+    "duration": 5.44
+  },
+  {
+    "text": "core tech because it takes a lot from",
+    "start": 1190.8,
+    "duration": 6.24
+  },
+  {
+    "text": "you. It takes a lot of um mental work, a",
+    "start": 1193.12,
+    "duration": 6.96
+  },
+  {
+    "text": "lot of you giving a lot to it,",
+    "start": 1197.04,
+    "duration": 5.44
+  },
+  {
+    "text": "commitment. Yeah. Yes. You you can't say",
+    "start": 1200.08,
+    "duration": 4.32
+  },
+  {
+    "text": "you want to be you want to learn how to",
+    "start": 1202.48,
+    "duration": 4.64
+  },
+  {
+    "text": "code and giving 30 minutes to eat every",
+    "start": 1204.4,
+    "duration": 5.04
+  },
+  {
+    "text": "day. I don't know if that works. Do you",
+    "start": 1207.12,
+    "duration": 6.0
+  },
+  {
+    "text": "get the point? So no know okay what's",
+    "start": 1209.44,
+    "duration": 6.32
+  },
+  {
+    "text": "what what did I want to learn? What is",
+    "start": 1213.12,
+    "duration": 4.64
+  },
+  {
+    "text": "my currency? Because I know that they",
+    "start": 1215.76,
+    "duration": 4.16
+  },
+  {
+    "text": "say there's money in tech but my brother",
+    "start": 1217.76,
+    "duration": 4.0
+  },
+  {
+    "text": "whatever job you are happy please keep",
+    "start": 1219.92,
+    "duration": 4.32
+  },
+  {
+    "text": "it first and keep looking for the other",
+    "start": 1221.76,
+    "duration": 4.32
+  },
+  {
+    "text": "job. Don't leave it and say because they",
+    "start": 1224.24,
+    "duration": 4.0
+  },
+  {
+    "text": "say there's money stick then you now you",
+    "start": 1226.08,
+    "duration": 5.28
+  },
+  {
+    "text": "go and tell your manager I'm dropping my",
+    "start": 1228.24,
+    "duration": 5.04
+  },
+  {
+    "text": "my letter to resign. No, don't do that.",
+    "start": 1231.36,
+    "duration": 5.44
+  },
+  {
+    "text": "Let's be wise. So pick up the the skills",
+    "start": 1233.28,
+    "duration": 5.04
+  },
+  {
+    "text": "that you know you'll be able to work",
+    "start": 1236.8,
+    "duration": 5.04
+  },
+  {
+    "text": "with. If is product management no now",
+    "start": 1238.32,
+    "duration": 5.44
+  },
+  {
+    "text": "product management role or product",
+    "start": 1241.84,
+    "duration": 4.4
+  },
+  {
+    "text": "design role even design in itself it's a",
+    "start": 1243.76,
+    "duration": 5.76
+  },
+  {
+    "text": "little is a little bit hectic. Yes. just",
+    "start": 1246.24,
+    "duration": 5.68
+  },
+  {
+    "text": "look okay product you want to become a a",
+    "start": 1249.52,
+    "duration": 4.64
+  },
+  {
+    "text": "content creator you want to be a video",
+    "start": 1251.92,
+    "duration": 5.84
+  },
+  {
+    "text": "editor you want to be a a um social",
+    "start": 1254.16,
+    "duration": 6.88
+  },
+  {
+    "text": "media manager no 30 minutes every day",
+    "start": 1257.76,
+    "duration": 5.28
+  },
+  {
+    "text": "for me when I started I started with 30",
+    "start": 1261.04,
+    "duration": 5.44
+  },
+  {
+    "text": "minutes 45 minutes every night 12 to",
+    "start": 1263.04,
+    "duration": 5.92
+  },
+  {
+    "text": "12:45",
+    "start": 1266.48,
+    "duration": 4.88
+  },
+  {
+    "text": "anything I'm doing around that time I",
+    "start": 1268.96,
+    "duration": 5.76
+  },
+  {
+    "text": "switch it up I move to my cera and I",
+    "start": 1271.36,
+    "duration": 6.0
+  },
+  {
+    "text": "start watching YouTube um you um videos",
+    "start": 1274.72,
+    "duration": 5.84
+  },
+  {
+    "text": "I have my book I my writings keep",
+    "start": 1277.36,
+    "duration": 5.6
+  },
+  {
+    "text": "writing them I keep I write everything",
+    "start": 1280.56,
+    "duration": 5.2
+  },
+  {
+    "text": "whatever I'm learning now that's one",
+    "start": 1282.96,
+    "duration": 6.56
+  },
+  {
+    "text": "within in the space of 30 um 3 months to",
+    "start": 1285.76,
+    "duration": 6.8
+  },
+  {
+    "text": "6 months you can be accumulating those",
+    "start": 1289.52,
+    "duration": 5.12
+  },
+  {
+    "text": "knowledge and not just accumulating the",
+    "start": 1292.56,
+    "duration": 4.24
+  },
+  {
+    "text": "knowledge alone while accumulating",
+    "start": 1294.64,
+    "duration": 4.56
+  },
+  {
+    "text": "knowledge be reaching out to people for",
+    "start": 1296.8,
+    "duration": 4.8
+  },
+  {
+    "text": "example when I when I started um as a",
+    "start": 1299.2,
+    "duration": 4.72
+  },
+  {
+    "text": "product manager on LinkedIn I made sure",
+    "start": 1301.6,
+    "duration": 4.88
+  },
+  {
+    "text": "every day though I was not consistent as",
+    "start": 1303.92,
+    "duration": 5.2
+  },
+  {
+    "text": "a point I reach out to add nothing less",
+    "start": 1306.48,
+    "duration": 5.28
+  },
+  {
+    "text": "than five people. I send them a personal",
+    "start": 1309.12,
+    "duration": 5.84
+  },
+  {
+    "text": "invite. Good afternoon. Good day. I",
+    "start": 1311.76,
+    "duration": 4.88
+  },
+  {
+    "text": "because everybody has different type. I",
+    "start": 1314.96,
+    "duration": 4.72
+  },
+  {
+    "text": "say good day. My name is Rafael a 500",
+    "start": 1316.64,
+    "duration": 5.12
+  },
+  {
+    "text": "then I was in a 400 level medical",
+    "start": 1319.68,
+    "duration": 4.32
+  },
+  {
+    "text": "student with this is what I write to",
+    "start": 1321.76,
+    "duration": 4.08
+  },
+  {
+    "text": "them with interest in healthcare",
+    "start": 1324.0,
+    "duration": 3.92
+  },
+  {
+    "text": "leadership and entrepreneurship. I am",
+    "start": 1325.84,
+    "duration": 4.0
+  },
+  {
+    "text": "currently upskilling into product",
+    "start": 1327.92,
+    "duration": 4.16
+  },
+  {
+    "text": "management. I would like to connect with",
+    "start": 1329.84,
+    "duration": 5.36
+  },
+  {
+    "text": "you. Do you have a past 50 minutes time",
+    "start": 1332.08,
+    "duration": 5.76
+  },
+  {
+    "text": "to interact with me? Thank you. I'll",
+    "start": 1335.2,
+    "duration": 4.96
+  },
+  {
+    "text": "send it to them. It's not all that reply",
+    "start": 1337.84,
+    "duration": 5.44
+  },
+  {
+    "text": "but a number will send me back. Rafael,",
+    "start": 1340.16,
+    "duration": 5.52
+  },
+  {
+    "text": "we see what you are doing. Well done. Do",
+    "start": 1343.28,
+    "duration": 4.48
+  },
+  {
+    "text": "you get the point? So, I was creating an",
+    "start": 1345.68,
+    "duration": 3.92
+  },
+  {
+    "text": "environment around me. Whatever",
+    "start": 1347.76,
+    "duration": 4.48
+  },
+  {
+    "text": "knowledge I was getting then whether I",
+    "start": 1349.6,
+    "duration": 5.92
+  },
+  {
+    "text": "it's it's um I I know it right or I I",
+    "start": 1352.24,
+    "duration": 4.72
+  },
+  {
+    "text": "don't even know what I'm doing there.",
+    "start": 1355.52,
+    "duration": 3.84
+  },
+  {
+    "text": "I'll go and write everything, pick it as",
+    "start": 1356.96,
+    "duration": 5.12
+  },
+  {
+    "text": "a post, go and send on LinkedIn. Do you",
+    "start": 1359.36,
+    "duration": 4.72
+  },
+  {
+    "text": "get I was joining different communities",
+    "start": 1362.08,
+    "duration": 3.36
+  },
+  {
+    "text": "joining different comm different",
+    "start": 1364.08,
+    "duration": 4.16
+  },
+  {
+    "text": "communities. So for for me that's how I",
+    "start": 1365.44,
+    "duration": 5.36
+  },
+  {
+    "text": "was able to build my expertise and which",
+    "start": 1368.24,
+    "duration": 4.48
+  },
+  {
+    "text": "is something I would advise anybody also",
+    "start": 1370.8,
+    "duration": 5.04
+  },
+  {
+    "text": "to do. So just know what you want, know",
+    "start": 1372.72,
+    "duration": 5.28
+  },
+  {
+    "text": "the price it will cost, give out the",
+    "start": 1375.84,
+    "duration": 4.8
+  },
+  {
+    "text": "time, 30, 45 minutes every night be",
+    "start": 1378.0,
+    "duration": 4.16
+  },
+  {
+    "text": "learning",
+    "start": 1380.64,
+    "duration": 3.2
+  },
+  {
+    "text": "and with time you you see yourself",
+    "start": 1382.16,
+    "duration": 4.32
+  },
+  {
+    "text": "growing in the space. Okay, thank you so",
+    "start": 1383.84,
+    "duration": 4.32
+  },
+  {
+    "text": "much. I think the last question will be",
+    "start": 1386.48,
+    "duration": 4.24
+  },
+  {
+    "text": "about um how you able to balance your",
+    "start": 1388.16,
+    "duration": 4.4
+  },
+  {
+    "text": "work work life balance. I don't know if",
+    "start": 1390.72,
+    "duration": 3.52
+  },
+  {
+    "text": "you prepared for that question because",
+    "start": 1392.56,
+    "duration": 4.08
+  },
+  {
+    "text": "this quite this seems to be quite a lot",
+    "start": 1394.24,
+    "duration": 4.24
+  },
+  {
+    "text": "of things to combine. I don't know how",
+    "start": 1396.64,
+    "duration": 4.4
+  },
+  {
+    "text": "you able to balance um how you able to",
+    "start": 1398.48,
+    "duration": 5.04
+  },
+  {
+    "text": "balance work with I mean as a student to",
+    "start": 1401.04,
+    "duration": 4.56
+  },
+  {
+    "text": "student",
+    "start": 1403.52,
+    "duration": 5.6
+  },
+  {
+    "text": "what are your practical steps on how to",
+    "start": 1405.6,
+    "duration": 8.0
+  },
+  {
+    "text": "balance okay so work work life balance",
+    "start": 1409.12,
+    "duration": 8.48
+  },
+  {
+    "text": "okay I don't believe in balance",
+    "start": 1413.6,
+    "duration": 7.36
+  },
+  {
+    "text": "that is just it um balance is you have",
+    "start": 1417.6,
+    "duration": 4.8
+  },
+  {
+    "text": "to work towards it there's nothing like",
+    "start": 1420.96,
+    "duration": 3.12
+  },
+  {
+    "text": "you have to just want to be intentional",
+    "start": 1422.4,
+    "duration": 4.0
+  },
+  {
+    "text": "about your balance so for me when it's",
+    "start": 1424.08,
+    "duration": 5.52
+  },
+  {
+    "text": "time to work I work and when it's time",
+    "start": 1426.4,
+    "duration": 6.08
+  },
+  {
+    "text": "to to to do things with life, I also do",
+    "start": 1429.6,
+    "duration": 5.12
+  },
+  {
+    "text": "things with life. I ever not that I just",
+    "start": 1432.48,
+    "duration": 4.48
+  },
+  {
+    "text": "leave everything to just work, I'll burn",
+    "start": 1434.72,
+    "duration": 4.64
+  },
+  {
+    "text": "out. So, one of the things I do is that",
+    "start": 1436.96,
+    "duration": 7.28
+  },
+  {
+    "text": "um I I I relax when it comes to",
+    "start": 1439.36,
+    "duration": 6.48
+  },
+  {
+    "text": "relaxation.",
+    "start": 1444.24,
+    "duration": 3.76
+  },
+  {
+    "text": "I make sure that I have I watch movies.",
+    "start": 1445.84,
+    "duration": 6.08
+  },
+  {
+    "text": "I watch movies to relax. And uh I try to",
+    "start": 1448.0,
+    "duration": 6.08
+  },
+  {
+    "text": "engage in sport but it's like it's not",
+    "start": 1451.92,
+    "duration": 5.2
+  },
+  {
+    "text": "working for me. Um I don't play football",
+    "start": 1454.08,
+    "duration": 5.36
+  },
+  {
+    "text": "but I'm trying to learn bad meeting",
+    "start": 1457.12,
+    "duration": 4.0
+  },
+  {
+    "text": "which I've been learning since for the",
+    "start": 1459.44,
+    "duration": 2.88
+  },
+  {
+    "text": "past eight years but it's not working",
+    "start": 1461.12,
+    "duration": 2.8
+  },
+  {
+    "text": "out for me maybe because I've not given",
+    "start": 1462.32,
+    "duration": 4.08
+  },
+  {
+    "text": "it enough time. So but but when it comes",
+    "start": 1463.92,
+    "duration": 4.88
+  },
+  {
+    "text": "to work life balance for me now it's",
+    "start": 1466.4,
+    "duration": 6.08
+  },
+  {
+    "text": "more of work academic than life because",
+    "start": 1468.8,
+    "duration": 5.68
+  },
+  {
+    "text": "these are just the three major areas of",
+    "start": 1472.48,
+    "duration": 4.72
+  },
+  {
+    "text": "my life. So um and I believe in the God",
+    "start": 1474.48,
+    "duration": 5.76
+  },
+  {
+    "text": "factor very very very important and for",
+    "start": 1477.2,
+    "duration": 6.48
+  },
+  {
+    "text": "me all these I've been able to um",
+    "start": 1480.24,
+    "duration": 5.28
+  },
+  {
+    "text": "navigate around it through the help of",
+    "start": 1483.68,
+    "duration": 4.4
+  },
+  {
+    "text": "God through the help of friends through",
+    "start": 1485.52,
+    "duration": 5.12
+  },
+  {
+    "text": "the help of family um and also",
+    "start": 1488.08,
+    "duration": 5.2
+  },
+  {
+    "text": "mentorship which is something that um in",
+    "start": 1490.64,
+    "duration": 5.6
+  },
+  {
+    "text": "the five last five months has really",
+    "start": 1493.28,
+    "duration": 5.12
+  },
+  {
+    "text": "been exponentially",
+    "start": 1496.24,
+    "duration": 5.04
+  },
+  {
+    "text": "um does it has given an exponential how",
+    "start": 1498.4,
+    "duration": 5.6
+  },
+  {
+    "text": "would I put it source or element to my",
+    "start": 1501.28,
+    "duration": 6.32
+  },
+  {
+    "text": "growth all mentorship. So that's what I",
+    "start": 1504.0,
+    "duration": 7.44
+  },
+  {
+    "text": "can see around work life balance for me.",
+    "start": 1507.6,
+    "duration": 6.48
+  },
+  {
+    "text": "Nice. Nice. I think that would be all",
+    "start": 1511.44,
+    "duration": 3.84
+  },
+  {
+    "text": "except if you have any other thing to",
+    "start": 1514.08,
+    "duration": 4.48
+  },
+  {
+    "text": "add. Do you have any other thing to add?",
+    "start": 1515.28,
+    "duration": 8.24
+  },
+  {
+    "text": "Um I I uh Okay. Or any projects you're",
+    "start": 1518.56,
+    "duration": 6.64
+  },
+  {
+    "text": "working on, how people can connect with",
+    "start": 1523.52,
+    "duration": 3.44
+  },
+  {
+    "text": "you? I mean just taking it further from",
+    "start": 1525.2,
+    "duration": 5.84
+  },
+  {
+    "text": "here. Okay. Okay. So I think um just",
+    "start": 1526.96,
+    "duration": 6.16
+  },
+  {
+    "text": "just I just just to talk about some of",
+    "start": 1531.04,
+    "duration": 6.4
+  },
+  {
+    "text": "the mistakes that I've made and I I'll",
+    "start": 1533.12,
+    "duration": 7.6
+  },
+  {
+    "text": "I'll just um highlight it to people.",
+    "start": 1537.44,
+    "duration": 7.04
+  },
+  {
+    "text": "First off is um the power of confidence.",
+    "start": 1540.72,
+    "duration": 6.56
+  },
+  {
+    "text": "The power of confidence. It's very very",
+    "start": 1544.48,
+    "duration": 4.96
+  },
+  {
+    "text": "important. And",
+    "start": 1547.28,
+    "duration": 5.76
+  },
+  {
+    "text": "if you if you if you have the skill, if",
+    "start": 1549.44,
+    "duration": 5.44
+  },
+  {
+    "text": "you have what it takes, just shoot for",
+    "start": 1553.04,
+    "duration": 6.16
+  },
+  {
+    "text": "it. Shoot for it. And um the worst that",
+    "start": 1554.88,
+    "duration": 7.76
+  },
+  {
+    "text": "can happen is a no. And um the worst",
+    "start": 1559.2,
+    "duration": 6.24
+  },
+  {
+    "text": "that can happen is just a no. And you",
+    "start": 1562.64,
+    "duration": 5.04
+  },
+  {
+    "text": "you've learned from that experience.",
+    "start": 1565.44,
+    "duration": 5.44
+  },
+  {
+    "text": "You've also learned one way of of um",
+    "start": 1567.68,
+    "duration": 5.04
+  },
+  {
+    "text": "overcoming that. So that's first",
+    "start": 1570.88,
+    "duration": 3.76
+  },
+  {
+    "text": "confidence. And number two is execution",
+    "start": 1572.72,
+    "duration": 5.36
+  },
+  {
+    "text": "and taking steps. Um it's good to have",
+    "start": 1574.64,
+    "duration": 6.72
+  },
+  {
+    "text": "ideas. It's good to to have so much that",
+    "start": 1578.08,
+    "duration": 6.16
+  },
+  {
+    "text": "you want to do. But um people will know",
+    "start": 1581.36,
+    "duration": 4.8
+  },
+  {
+    "text": "about it when you put it into action.",
+    "start": 1584.24,
+    "duration": 4.08
+  },
+  {
+    "text": "people know about it when you're",
+    "start": 1586.16,
+    "duration": 4.72
+  },
+  {
+    "text": "actually um doing something along that",
+    "start": 1588.32,
+    "duration": 6.72
+  },
+  {
+    "text": "line. So for me um I've learned so much",
+    "start": 1590.88,
+    "duration": 6.48
+  },
+  {
+    "text": "about execution because it's coming from",
+    "start": 1595.04,
+    "duration": 5.52
+  },
+  {
+    "text": "a place of not taking things serious not",
+    "start": 1597.36,
+    "duration": 5.28
+  },
+  {
+    "text": "just writing ideas. I won't say I'm not",
+    "start": 1600.56,
+    "duration": 3.76
+  },
+  {
+    "text": "taking it I not take it serious. I took",
+    "start": 1602.64,
+    "duration": 4.56
+  },
+  {
+    "text": "it serious but uh the comp the execution",
+    "start": 1604.32,
+    "duration": 5.68
+  },
+  {
+    "text": "component of innovation was not",
+    "start": 1607.2,
+    "duration": 5.44
+  },
+  {
+    "text": "something that I was well scooled home",
+    "start": 1610.0,
+    "duration": 4.64
+  },
+  {
+    "text": "you know innovation is more than just",
+    "start": 1612.64,
+    "duration": 4.88
+  },
+  {
+    "text": "having those bubbles of ideas right it's",
+    "start": 1614.64,
+    "duration": 5.04
+  },
+  {
+    "text": "even putting it work and that is where a",
+    "start": 1617.52,
+    "duration": 4.32
+  },
+  {
+    "text": "lot of people",
+    "start": 1619.68,
+    "duration": 5.36
+  },
+  {
+    "text": "like um um have a lot of issues with it",
+    "start": 1621.84,
+    "duration": 5.44
+  },
+  {
+    "text": "so execution",
+    "start": 1625.04,
+    "duration": 5.04
+  },
+  {
+    "text": "confidence because this confidence I'll",
+    "start": 1627.28,
+    "duration": 6.88
+  },
+  {
+    "text": "hammer it because I got a role recently",
+    "start": 1630.08,
+    "duration": 7.84
+  },
+  {
+    "text": "an organization and it's it's a road",
+    "start": 1634.16,
+    "duration": 6.48
+  },
+  {
+    "text": "that I did not even prepare to get",
+    "start": 1637.92,
+    "duration": 6.0
+  },
+  {
+    "text": "because um I just saw the I I went to",
+    "start": 1640.64,
+    "duration": 6.8
+  },
+  {
+    "text": "the company um what's it called um page",
+    "start": 1643.92,
+    "duration": 6.0
+  },
+  {
+    "text": "on LinkedIn and I saw that they put up a",
+    "start": 1647.44,
+    "duration": 6.4
+  },
+  {
+    "text": "role for director of operations and I",
+    "start": 1649.92,
+    "duration": 7.92
+  },
+  {
+    "text": "just casually sent my resume to them. I",
+    "start": 1653.84,
+    "duration": 6.8
+  },
+  {
+    "text": "wasn't even expecting much because the",
+    "start": 1657.84,
+    "duration": 4.8
+  },
+  {
+    "text": "company in the UK and I was like okay",
+    "start": 1660.64,
+    "duration": 4.88
+  },
+  {
+    "text": "let me just try it and I got a mail from",
+    "start": 1662.64,
+    "duration": 6.16
+  },
+  {
+    "text": "them and two weeks the I think a week",
+    "start": 1665.52,
+    "duration": 6.72
+  },
+  {
+    "text": "the way was the mail was in my box and I",
+    "start": 1668.8,
+    "duration": 5.12
+  },
+  {
+    "text": "do not know anything about it too so I",
+    "start": 1672.24,
+    "duration": 3.2
+  },
+  {
+    "text": "went I was just checking my mail on the",
+    "start": 1673.92,
+    "duration": 4.8
+  },
+  {
+    "text": "Monday and I saw I got the mail from",
+    "start": 1675.44,
+    "duration": 5.68
+  },
+  {
+    "text": "these people and they it was even a",
+    "start": 1678.72,
+    "duration": 4.96
+  },
+  {
+    "text": "second mail they sent that did you get",
+    "start": 1681.12,
+    "duration": 5.28
+  },
+  {
+    "text": "our message like our mail we have been",
+    "start": 1683.68,
+    "duration": 4.0
+  },
+  {
+    "text": "waiting like we are waiting waiting for",
+    "start": 1686.4,
+    "duration": 2.96
+  },
+  {
+    "text": "a response. So I have to send another",
+    "start": 1687.68,
+    "duration": 4.56
+  },
+  {
+    "text": "mail. I'm sorry. I just checked my mail",
+    "start": 1689.36,
+    "duration": 4.4
+  },
+  {
+    "text": "to see this now. So they were like,",
+    "start": 1692.24,
+    "duration": 3.28
+  },
+  {
+    "text": "okay, no problem. Are you willing to",
+    "start": 1693.76,
+    "duration": 4.16
+  },
+  {
+    "text": "drop on an interview? So I was like, is",
+    "start": 1695.52,
+    "duration": 4.4
+  },
+  {
+    "text": "this how it is? So that's drop on",
+    "start": 1697.92,
+    "duration": 4.24
+  },
+  {
+    "text": "interview from one step from one phase",
+    "start": 1699.92,
+    "duration": 4.32
+  },
+  {
+    "text": "of interview to another pace like two",
+    "start": 1702.16,
+    "duration": 4.72
+  },
+  {
+    "text": "phase of interview and finally I got the",
+    "start": 1704.24,
+    "duration": 5.28
+  },
+  {
+    "text": "job. So it's it's it's just like just",
+    "start": 1706.88,
+    "duration": 4.72
+  },
+  {
+    "text": "going for it. And when I got the job and",
+    "start": 1709.52,
+    "duration": 3.84
+  },
+  {
+    "text": "I was like going out through I",
+    "start": 1711.6,
+    "duration": 3.44
+  },
+  {
+    "text": "discovered I was even the only okay",
+    "start": 1713.36,
+    "duration": 3.68
+  },
+  {
+    "text": "we're just two Africans on the team on",
+    "start": 1715.04,
+    "duration": 4.0
+  },
+  {
+    "text": "the old team and I was like wow this is",
+    "start": 1717.04,
+    "duration": 3.76
+  },
+  {
+    "text": "something I wasn't even expecting. So",
+    "start": 1719.04,
+    "duration": 3.44
+  },
+  {
+    "text": "it's all about just having the",
+    "start": 1720.8,
+    "duration": 4.72
+  },
+  {
+    "text": "confidence going for it executing it",
+    "start": 1722.48,
+    "duration": 4.48
+  },
+  {
+    "text": "because that day could have been okay",
+    "start": 1725.52,
+    "duration": 5.52
+  },
+  {
+    "text": "I'll apply I apply I apply apply and the",
+    "start": 1726.96,
+    "duration": 6.88
+  },
+  {
+    "text": "offer will go. So confidence",
+    "start": 1731.04,
+    "duration": 5.92
+  },
+  {
+    "text": "execution and place of God. So I think",
+    "start": 1733.84,
+    "duration": 4.88
+  },
+  {
+    "text": "that's just my advice for anybody that",
+    "start": 1736.96,
+    "duration": 3.92
+  },
+  {
+    "text": "just trying to launch out their career.",
+    "start": 1738.72,
+    "duration": 4.4
+  },
+  {
+    "text": "Okay. Thank you very much. Thank you so",
+    "start": 1740.88,
+    "duration": 4.0
+  },
+  {
+    "text": "much. I I enjoyed our conversation and",
+    "start": 1743.12,
+    "duration": 4.4
+  },
+  {
+    "text": "even for me as well, I learned a lot uh",
+    "start": 1744.88,
+    "duration": 4.32
+  },
+  {
+    "text": "you know a lot of things to add to what",
+    "start": 1747.52,
+    "duration": 4.16
+  },
+  {
+    "text": "I'm doing. So it's impressive. Well",
+    "start": 1749.2,
+    "duration": 4.8
+  },
+  {
+    "text": "done. Well done. Well done. Thank you",
+    "start": 1751.68,
+    "duration": 3.84
+  },
+  {
+    "text": "very much. Nice meeting you. Yeah, nice",
+    "start": 1754.0,
+    "duration": 3.52
+  },
+  {
+    "text": "to meet you as well. So until next time,",
+    "start": 1755.52,
+    "duration": 4.0
+  },
+  {
+    "text": "I remain Gabriel for the Medics and",
+    "start": 1757.52,
+    "duration": 7.08
+  },
+  {
+    "text": "Tech. Bye for now. Bye.",
+    "start": 1759.52,
+    "duration": 5.08
+  }
+]

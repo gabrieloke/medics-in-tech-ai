@@ -1,0 +1,3477 @@
+[
+  {
+    "text": "[Music]",
+    "start": 2.56,
+    "duration": 6.15
+  },
+  {
+    "text": "Hello there. Welcome to our episode",
+    "start": 13.52,
+    "duration": 4.4
+  },
+  {
+    "text": "today on the Medics Tech podcast. With",
+    "start": 15.12,
+    "duration": 4.16
+  },
+  {
+    "text": "me today, I have a friend and a",
+    "start": 17.92,
+    "duration": 4.12
+  },
+  {
+    "text": "colleague in global health, Fan Yu from",
+    "start": 19.28,
+    "duration": 6.32
+  },
+  {
+    "text": "Tanzania. I will be talking about um the",
+    "start": 22.04,
+    "duration": 5.64
+  },
+  {
+    "text": "intersection of health and technology,",
+    "start": 25.6,
+    "duration": 4.16
+  },
+  {
+    "text": "his work in Tanzania, things he has done",
+    "start": 27.68,
+    "duration": 4.24
+  },
+  {
+    "text": "across the continent, his various",
+    "start": 29.76,
+    "duration": 4.16
+  },
+  {
+    "text": "programs and his work experience as well",
+    "start": 31.92,
+    "duration": 5.68
+  },
+  {
+    "text": "as the intersect um digital health. So",
+    "start": 33.92,
+    "duration": 7.04
+  },
+  {
+    "text": "our first go with is B. So fan is a",
+    "start": 37.6,
+    "duration": 5.12
+  },
+  {
+    "text": "pharmacist and he has more than 10 years",
+    "start": 40.96,
+    "duration": 4.88
+  },
+  {
+    "text": "of work experience uh with uh public,",
+    "start": 42.72,
+    "duration": 6.16
+  },
+  {
+    "text": "private and uh and nonprofit sector in",
+    "start": 45.84,
+    "duration": 5.96
+  },
+  {
+    "text": "Tanzania. His expertise",
+    "start": 48.88,
+    "duration": 5.52
+  },
+  {
+    "text": "encompasses health commodity logistics,",
+    "start": 51.8,
+    "duration": 5.0
+  },
+  {
+    "text": "pharmaceutical supply chains and public",
+    "start": 54.4,
+    "duration": 5.2
+  },
+  {
+    "text": "private partnerships supporting projects",
+    "start": 56.8,
+    "duration": 7.2
+  },
+  {
+    "text": "funded by USAD, PEFA, BMGF and yeah, a",
+    "start": 59.6,
+    "duration": 7.04
+  },
+  {
+    "text": "lot of experience and yeah that that's",
+    "start": 64.0,
+    "duration": 3.84
+  },
+  {
+    "text": "very very impressive and I think you",
+    "start": 66.64,
+    "duration": 2.4
+  },
+  {
+    "text": "have so much experience in digital",
+    "start": 67.84,
+    "duration": 4.0
+  },
+  {
+    "text": "health. You have some work you do in uh",
+    "start": 69.04,
+    "duration": 4.8
+  },
+  {
+    "text": "podcasting as well which you do in",
+    "start": 71.84,
+    "duration": 3.52
+  },
+  {
+    "text": "partnership with some organ with an",
+    "start": 73.84,
+    "duration": 4.28
+  },
+  {
+    "text": "organization. So yeah quite a lot to",
+    "start": 75.36,
+    "duration": 6.0
+  },
+  {
+    "text": "discuss this episode. Fan you've worked",
+    "start": 78.12,
+    "duration": 7.0
+  },
+  {
+    "text": "extensively with uh various uh programs",
+    "start": 81.36,
+    "duration": 5.8
+  },
+  {
+    "text": "uh public private partnerships and",
+    "start": 85.12,
+    "duration": 5.6
+  },
+  {
+    "text": "healthcare. Your experience how can you",
+    "start": 87.16,
+    "duration": 5.88
+  },
+  {
+    "text": "uh describe the tech companies to work",
+    "start": 90.72,
+    "duration": 3.84
+  },
+  {
+    "text": "with uh you know how you've been able to",
+    "start": 93.04,
+    "duration": 3.12
+  },
+  {
+    "text": "effectively collaborate with them as",
+    "start": 94.56,
+    "duration": 4.32
+  },
+  {
+    "text": "well and uh the intersection of",
+    "start": 96.16,
+    "duration": 5.92
+  },
+  {
+    "text": "government and uh NGO involvement uh for",
+    "start": 98.88,
+    "duration": 7.72
+  },
+  {
+    "text": "healthcare programming in Tanzania.",
+    "start": 102.08,
+    "duration": 4.52
+  },
+  {
+    "text": "Firstly, thanks a lot Gabriel and the",
+    "start": 106.96,
+    "duration": 5.04
+  },
+  {
+    "text": "medics in tech team for having me for uh",
+    "start": 109.2,
+    "duration": 4.72
+  },
+  {
+    "text": "you know this particular podcast",
+    "start": 112.0,
+    "duration": 4.08
+  },
+  {
+    "text": "session. Digital health is definitely an",
+    "start": 113.92,
+    "duration": 4.72
+  },
+  {
+    "text": "area of passion and happy to talk about",
+    "start": 116.08,
+    "duration": 4.88
+  },
+  {
+    "text": "it uh you know whenever I can especially",
+    "start": 118.64,
+    "duration": 4.8
+  },
+  {
+    "text": "when it comes to its implications on the",
+    "start": 120.96,
+    "duration": 5.76
+  },
+  {
+    "text": "African continent. Uh so I think Gabriel",
+    "start": 123.44,
+    "duration": 5.68
+  },
+  {
+    "text": "when it comes to you know uh public",
+    "start": 126.72,
+    "duration": 4.08
+  },
+  {
+    "text": "private partnership for health whether",
+    "start": 129.12,
+    "duration": 4.32
+  },
+  {
+    "text": "it is in digital health or in any other",
+    "start": 130.8,
+    "duration": 5.04
+  },
+  {
+    "text": "area but I think maybe more so in",
+    "start": 133.44,
+    "duration": 4.4
+  },
+  {
+    "text": "digital health because it is something",
+    "start": 135.84,
+    "duration": 4.56
+  },
+  {
+    "text": "that is a new concept that needs to be",
+    "start": 137.84,
+    "duration": 5.6
+  },
+  {
+    "text": "you know like developed etc. I I think",
+    "start": 140.4,
+    "duration": 4.88
+  },
+  {
+    "text": "there are you know there are many things",
+    "start": 143.44,
+    "duration": 4.16
+  },
+  {
+    "text": "to keep in mind especially if you want",
+    "start": 145.28,
+    "duration": 4.32
+  },
+  {
+    "text": "to create that public private",
+    "start": 147.6,
+    "duration": 4.88
+  },
+  {
+    "text": "partnership sort of environment. uh but",
+    "start": 149.6,
+    "duration": 5.68
+  },
+  {
+    "text": "I think the three sort of critical",
+    "start": 152.48,
+    "duration": 5.44
+  },
+  {
+    "text": "things that came to my mind were number",
+    "start": 155.28,
+    "duration": 5.84
+  },
+  {
+    "text": "one of course you know digital health is",
+    "start": 157.92,
+    "duration": 5.76
+  },
+  {
+    "text": "a means to an end right like it's not an",
+    "start": 161.12,
+    "duration": 5.76
+  },
+  {
+    "text": "end and usually with many of our public",
+    "start": 163.68,
+    "duration": 5.12
+  },
+  {
+    "text": "sector entities our governments they",
+    "start": 166.88,
+    "duration": 4.56
+  },
+  {
+    "text": "already have the end in mind there are a",
+    "start": 168.8,
+    "duration": 5.2
+  },
+  {
+    "text": "lot of you know government strategies",
+    "start": 171.44,
+    "duration": 6.08
+  },
+  {
+    "text": "priorities uh that are already set out",
+    "start": 174.0,
+    "duration": 6.88
+  },
+  {
+    "text": "and so it definitely helps if a digital",
+    "start": 177.52,
+    "duration": 6.16
+  },
+  {
+    "text": "health source of startup organization",
+    "start": 180.88,
+    "duration": 5.92
+  },
+  {
+    "text": "etc. aligns with those priorities and",
+    "start": 183.68,
+    "duration": 6.0
+  },
+  {
+    "text": "strategies. I think it becomes much more",
+    "start": 186.8,
+    "duration": 5.52
+  },
+  {
+    "text": "collaborative in that way rather than",
+    "start": 189.68,
+    "duration": 4.96
+  },
+  {
+    "text": "you know doing things that may not",
+    "start": 192.32,
+    "duration": 5.04
+  },
+  {
+    "text": "necessarily align with the government's",
+    "start": 194.64,
+    "duration": 5.68
+  },
+  {
+    "text": "priorities and strategies. Uh secondly,",
+    "start": 197.36,
+    "duration": 5.52
+  },
+  {
+    "text": "I think you know it is very important",
+    "start": 200.32,
+    "duration": 5.44
+  },
+  {
+    "text": "for uh these digital health tech",
+    "start": 202.88,
+    "duration": 5.92
+  },
+  {
+    "text": "companies etc to participate in",
+    "start": 205.76,
+    "duration": 5.6
+  },
+  {
+    "text": "discussions around the health sector. In",
+    "start": 208.8,
+    "duration": 4.8
+  },
+  {
+    "text": "my experience of doing work in public",
+    "start": 211.36,
+    "duration": 3.92
+  },
+  {
+    "text": "private partnership, one of the things",
+    "start": 213.6,
+    "duration": 4.0
+  },
+  {
+    "text": "that I've always noticed is that the",
+    "start": 215.28,
+    "duration": 5.2
+  },
+  {
+    "text": "private sector tends to get very easily",
+    "start": 217.6,
+    "duration": 6.48
+  },
+  {
+    "text": "frustrated or you know just feel like",
+    "start": 220.48,
+    "duration": 5.2
+  },
+  {
+    "text": "you know what's the point of me",
+    "start": 224.08,
+    "duration": 3.84
+  },
+  {
+    "text": "participating in these meetings in these",
+    "start": 225.68,
+    "duration": 5.28
+  },
+  {
+    "text": "discussions etc. But whenever they have",
+    "start": 227.92,
+    "duration": 5.2
+  },
+  {
+    "text": "participated I think I have seen a lot",
+    "start": 230.96,
+    "duration": 4.0
+  },
+  {
+    "text": "of value come out of it and that's what",
+    "start": 233.12,
+    "duration": 4.32
+  },
+  {
+    "text": "we are always telling these entities you",
+    "start": 234.96,
+    "duration": 5.28
+  },
+  {
+    "text": "know that participate in discussions in",
+    "start": 237.44,
+    "duration": 5.28
+  },
+  {
+    "text": "different technical working groups in",
+    "start": 240.24,
+    "duration": 4.72
+  },
+  {
+    "text": "different forums etc that are taking",
+    "start": 242.72,
+    "duration": 4.48
+  },
+  {
+    "text": "place so that you can learn what's",
+    "start": 244.96,
+    "duration": 4.48
+  },
+  {
+    "text": "happening in the country you are able to",
+    "start": 247.2,
+    "duration": 4.64
+  },
+  {
+    "text": "share best practices and basically build",
+    "start": 249.44,
+    "duration": 5.04
+  },
+  {
+    "text": "a case for whatever it is that you are",
+    "start": 251.84,
+    "duration": 4.24
+  },
+  {
+    "text": "trying to do whatever innovative",
+    "start": 254.48,
+    "duration": 3.28
+  },
+  {
+    "text": "approach that you are trying to bring",
+    "start": 256.08,
+    "duration": 3.52
+  },
+  {
+    "text": "it's very important to share share those",
+    "start": 257.76,
+    "duration": 4.16
+  },
+  {
+    "text": "uh practices in in those forums and then",
+    "start": 259.6,
+    "duration": 5.76
+  },
+  {
+    "text": "lastly I think there has to be a sort of",
+    "start": 261.92,
+    "duration": 6.96
+  },
+  {
+    "text": "conscious effort in using and building",
+    "start": 265.36,
+    "duration": 6.48
+  },
+  {
+    "text": "local talent in the country right I I",
+    "start": 268.88,
+    "duration": 4.88
+  },
+  {
+    "text": "think you know sometimes what we have",
+    "start": 271.84,
+    "duration": 4.72
+  },
+  {
+    "text": "seen uh happening with some of these you",
+    "start": 273.76,
+    "duration": 5.2
+  },
+  {
+    "text": "know uh digital health or tech uh",
+    "start": 276.56,
+    "duration": 5.2
+  },
+  {
+    "text": "organizations is that there's a lot of",
+    "start": 278.96,
+    "duration": 5.04
+  },
+  {
+    "text": "talent that may be brought from other",
+    "start": 281.76,
+    "duration": 5.6
+  },
+  {
+    "text": "countries etc uh while I understand why",
+    "start": 284.0,
+    "duration": 6.0
+  },
+  {
+    "text": "that happens you building capacity and",
+    "start": 287.36,
+    "duration": 5.04
+  },
+  {
+    "text": "all can take a lot of time and finding",
+    "start": 290.0,
+    "duration": 4.48
+  },
+  {
+    "text": "the right talent within our countries",
+    "start": 292.4,
+    "duration": 4.8
+  },
+  {
+    "text": "can also be a challenge many a times but",
+    "start": 294.48,
+    "duration": 5.36
+  },
+  {
+    "text": "I think there's again a lot of value in",
+    "start": 297.2,
+    "duration": 4.8
+  },
+  {
+    "text": "putting in the effort to build that",
+    "start": 299.84,
+    "duration": 5.04
+  },
+  {
+    "text": "talent and that then helps you also",
+    "start": 302.0,
+    "duration": 4.96
+  },
+  {
+    "text": "create better relationships with the",
+    "start": 304.88,
+    "duration": 4.96
+  },
+  {
+    "text": "local organizations with the government",
+    "start": 306.96,
+    "duration": 4.88
+  },
+  {
+    "text": "with the local entities because you are",
+    "start": 309.84,
+    "duration": 4.72
+  },
+  {
+    "text": "utilizing local talent that's very aware",
+    "start": 311.84,
+    "duration": 4.64
+  },
+  {
+    "text": "of the context in that particular",
+    "start": 314.56,
+    "duration": 4.32
+  },
+  {
+    "text": "country so yes I mean You you said a lot",
+    "start": 316.48,
+    "duration": 5.76
+  },
+  {
+    "text": "there but to to zoom in and um bring",
+    "start": 318.88,
+    "duration": 5.6
+  },
+  {
+    "text": "your experience to bear more let's",
+    "start": 322.24,
+    "duration": 3.84
+  },
+  {
+    "text": "discuss about the role of digital",
+    "start": 324.48,
+    "duration": 3.68
+  },
+  {
+    "text": "solutions in ensuring timely access to",
+    "start": 326.08,
+    "duration": 3.6
+  },
+  {
+    "text": "essential medicine so that we can pick a",
+    "start": 328.16,
+    "duration": 3.28
+  },
+  {
+    "text": "particular aspect and we talk about it.",
+    "start": 329.68,
+    "duration": 3.44
+  },
+  {
+    "text": "So in discussing availability of",
+    "start": 331.44,
+    "duration": 4.32
+  },
+  {
+    "text": "medicine in remote areas what role do",
+    "start": 333.12,
+    "duration": 4.88
+  },
+  {
+    "text": "you think digital solutions can play and",
+    "start": 335.76,
+    "duration": 3.76
+  },
+  {
+    "text": "how have you been involved in those kind",
+    "start": 338.0,
+    "duration": 4.4
+  },
+  {
+    "text": "of solutions and what would be your",
+    "start": 339.52,
+    "duration": 4.96
+  },
+  {
+    "text": "recommendation or the realities that",
+    "start": 342.4,
+    "duration": 4.08
+  },
+  {
+    "text": "you've seen just just speak about that.",
+    "start": 344.48,
+    "duration": 4.88
+  },
+  {
+    "text": "Uh so I I think you know Gabriel here we",
+    "start": 346.48,
+    "duration": 4.64
+  },
+  {
+    "text": "are talking more about how I guess",
+    "start": 349.36,
+    "duration": 3.68
+  },
+  {
+    "text": "digital health can be used to strengthen",
+    "start": 351.12,
+    "duration": 4.16
+  },
+  {
+    "text": "supply chains right where we are trying",
+    "start": 353.04,
+    "duration": 4.08
+  },
+  {
+    "text": "to ensure that the commodities are",
+    "start": 355.28,
+    "duration": 4.16
+  },
+  {
+    "text": "reaching those people who are at the",
+    "start": 357.12,
+    "duration": 4.48
+  },
+  {
+    "text": "last mile and and I think there's a lot",
+    "start": 359.44,
+    "duration": 4.32
+  },
+  {
+    "text": "of role of course that we have already",
+    "start": 361.6,
+    "duration": 4.32
+  },
+  {
+    "text": "seen in practice on the African",
+    "start": 363.76,
+    "duration": 4.08
+  },
+  {
+    "text": "continent you know being played by",
+    "start": 365.92,
+    "duration": 4.24
+  },
+  {
+    "text": "different uh digital uh health",
+    "start": 367.84,
+    "duration": 5.28
+  },
+  {
+    "text": "innovations etc in that space but I I",
+    "start": 370.16,
+    "duration": 5.36
+  },
+  {
+    "text": "think again number one there is",
+    "start": 373.12,
+    "duration": 4.8
+  },
+  {
+    "text": "supplyain And many aspects within the",
+    "start": 375.52,
+    "duration": 5.12
+  },
+  {
+    "text": "health sector require data for effective",
+    "start": 377.92,
+    "duration": 5.2
+  },
+  {
+    "text": "decision making for timely decision",
+    "start": 380.64,
+    "duration": 5.84
+  },
+  {
+    "text": "making for understanding needs for you",
+    "start": 383.12,
+    "duration": 5.84
+  },
+  {
+    "text": "know doing. So for example if there are",
+    "start": 386.48,
+    "duration": 4.32
+  },
+  {
+    "text": "health facilities that are near each",
+    "start": 388.96,
+    "duration": 4.4
+  },
+  {
+    "text": "other if one gets stocked out and we",
+    "start": 390.8,
+    "duration": 4.8
+  },
+  {
+    "text": "know and another one has enough stock",
+    "start": 393.36,
+    "duration": 4.24
+  },
+  {
+    "text": "how do we sort of you know facilitate",
+    "start": 395.6,
+    "duration": 4.32
+  },
+  {
+    "text": "that transfer of commodities between",
+    "start": 397.6,
+    "duration": 5.04
+  },
+  {
+    "text": "them. So data visibility is extremely",
+    "start": 399.92,
+    "duration": 5.04
+  },
+  {
+    "text": "important when it comes to supply chains",
+    "start": 402.64,
+    "duration": 4.8
+  },
+  {
+    "text": "and I think uh you know one of the best",
+    "start": 404.96,
+    "duration": 4.56
+  },
+  {
+    "text": "ways to do that if not the only one is",
+    "start": 407.44,
+    "duration": 4.4
+  },
+  {
+    "text": "through the digital health innovations",
+    "start": 409.52,
+    "duration": 4.4
+  },
+  {
+    "text": "like when we use technology when we use",
+    "start": 411.84,
+    "duration": 4.48
+  },
+  {
+    "text": "digital systems we have the kind of",
+    "start": 413.92,
+    "duration": 4.8
+  },
+  {
+    "text": "realtime data that can allow us to make",
+    "start": 416.32,
+    "duration": 4.8
+  },
+  {
+    "text": "those kinds of decisions especially at",
+    "start": 418.72,
+    "duration": 4.48
+  },
+  {
+    "text": "the last mile right because when you",
+    "start": 421.12,
+    "duration": 4.8
+  },
+  {
+    "text": "have these farreaching areas uh",
+    "start": 423.2,
+    "duration": 5.6
+  },
+  {
+    "text": "sometimes getting commodities centrally",
+    "start": 425.92,
+    "duration": 5.36
+  },
+  {
+    "text": "may be difficult but If you are able to",
+    "start": 428.8,
+    "duration": 6.24
+  },
+  {
+    "text": "understand what the uh situation is in",
+    "start": 431.28,
+    "duration": 6.24
+  },
+  {
+    "text": "that particular area using data, it",
+    "start": 435.04,
+    "duration": 4.64
+  },
+  {
+    "text": "becomes much more easier to facilitate",
+    "start": 437.52,
+    "duration": 4.72
+  },
+  {
+    "text": "things that can rescue situations as far",
+    "start": 439.68,
+    "duration": 4.8
+  },
+  {
+    "text": "as supply chain is concerned. Of course,",
+    "start": 442.24,
+    "duration": 4.0
+  },
+  {
+    "text": "you know, when it comes to digital",
+    "start": 444.48,
+    "duration": 4.08
+  },
+  {
+    "text": "growth and technologies, we are also",
+    "start": 446.24,
+    "duration": 5.52
+  },
+  {
+    "text": "seeing a lot of new ways of transport",
+    "start": 448.56,
+    "duration": 5.12
+  },
+  {
+    "text": "come up which is a big part of supply",
+    "start": 451.76,
+    "duration": 4.4
+  },
+  {
+    "text": "chain and access. And so we have seen",
+    "start": 453.68,
+    "duration": 4.4
+  },
+  {
+    "text": "for example in many African countries",
+    "start": 456.16,
+    "duration": 4.24
+  },
+  {
+    "text": "now I guess technologies like drones",
+    "start": 458.08,
+    "duration": 4.72
+  },
+  {
+    "text": "being used to supply medication right",
+    "start": 460.4,
+    "duration": 5.2
+  },
+  {
+    "text": "and so there are that helps with again",
+    "start": 462.8,
+    "duration": 4.96
+  },
+  {
+    "text": "reaching the last mile going to some of",
+    "start": 465.6,
+    "duration": 4.88
+  },
+  {
+    "text": "those hard to reach areas you know",
+    "start": 467.76,
+    "duration": 4.88
+  },
+  {
+    "text": "either because of their already",
+    "start": 470.48,
+    "duration": 4.88
+  },
+  {
+    "text": "geographic uh you know location where",
+    "start": 472.64,
+    "duration": 4.4
+  },
+  {
+    "text": "they are or because of things like",
+    "start": 475.36,
+    "duration": 3.76
+  },
+  {
+    "text": "climate change. We are seeing a lot of",
+    "start": 477.04,
+    "duration": 4.0
+  },
+  {
+    "text": "challenges right now with you know",
+    "start": 479.12,
+    "duration": 4.32
+  },
+  {
+    "text": "weather that we cannot sort of predict",
+    "start": 481.04,
+    "duration": 4.64
+  },
+  {
+    "text": "and all of that. uh you know floods that",
+    "start": 483.44,
+    "duration": 3.76
+  },
+  {
+    "text": "are taking place and that really",
+    "start": 485.68,
+    "duration": 4.16
+  },
+  {
+    "text": "disrupts supply chains. But having",
+    "start": 487.2,
+    "duration": 4.64
+  },
+  {
+    "text": "technologies like drones if you're able",
+    "start": 489.84,
+    "duration": 4.16
+  },
+  {
+    "text": "to adopt them would be able to again at",
+    "start": 491.84,
+    "duration": 4.56
+  },
+  {
+    "text": "least help us rescue the situation by",
+    "start": 494.0,
+    "duration": 5.04
+  },
+  {
+    "text": "sending some uh key commodities. And",
+    "start": 496.4,
+    "duration": 5.96
+  },
+  {
+    "text": "then of course supply chain is very",
+    "start": 499.04,
+    "duration": 5.12
+  },
+  {
+    "text": "processoriented. There are a lot of",
+    "start": 502.36,
+    "duration": 4.04
+  },
+  {
+    "text": "different processes. So for example, you",
+    "start": 504.16,
+    "duration": 5.04
+  },
+  {
+    "text": "need to quantify your needs and what uh",
+    "start": 506.4,
+    "duration": 5.04
+  },
+  {
+    "text": "you know amounts of commodities you",
+    "start": 509.2,
+    "duration": 5.6
+  },
+  {
+    "text": "need. uh we have evolved over the years.",
+    "start": 511.44,
+    "duration": 4.88
+  },
+  {
+    "text": "There was a time when these processes",
+    "start": 514.8,
+    "duration": 4.32
+  },
+  {
+    "text": "were very paper based. Then we went into",
+    "start": 516.32,
+    "duration": 4.64
+  },
+  {
+    "text": "you know logistics management",
+    "start": 519.12,
+    "duration": 3.92
+  },
+  {
+    "text": "information systems that are electronic,",
+    "start": 520.96,
+    "duration": 5.2
+  },
+  {
+    "text": "digital and online. Uh but what we are",
+    "start": 523.04,
+    "duration": 5.6
+  },
+  {
+    "text": "seeing now is that with emerging",
+    "start": 526.16,
+    "duration": 3.92
+  },
+  {
+    "text": "technologies like artificial",
+    "start": 528.64,
+    "duration": 4.16
+  },
+  {
+    "text": "intelligence we are able to optimize and",
+    "start": 530.08,
+    "duration": 4.88
+  },
+  {
+    "text": "make those processes even better. And",
+    "start": 532.8,
+    "duration": 4.0
+  },
+  {
+    "text": "there are startups. So for example in",
+    "start": 534.96,
+    "duration": 3.76
+  },
+  {
+    "text": "Tanzania we have one called AIA",
+    "start": 536.8,
+    "duration": 4.32
+  },
+  {
+    "text": "intelligence that's already doing that",
+    "start": 538.72,
+    "duration": 5.28
+  },
+  {
+    "text": "using uh technologies like artificial",
+    "start": 541.12,
+    "duration": 5.0
+  },
+  {
+    "text": "intelligence to improve the process of",
+    "start": 544.0,
+    "duration": 4.16
+  },
+  {
+    "text": "quantification so that we are better",
+    "start": 546.12,
+    "duration": 4.36
+  },
+  {
+    "text": "able to understand our needs. So there's",
+    "start": 548.16,
+    "duration": 4.16
+  },
+  {
+    "text": "a lot of different ways that digital",
+    "start": 550.48,
+    "duration": 4.2
+  },
+  {
+    "text": "health can come into play in",
+    "start": 552.32,
+    "duration": 5.12
+  },
+  {
+    "text": "increasing access especially at the last",
+    "start": 554.68,
+    "duration": 5.16
+  },
+  {
+    "text": "mile. Thank you so much for that. Um,",
+    "start": 557.44,
+    "duration": 4.56
+  },
+  {
+    "text": "another thing that that you said that I",
+    "start": 559.84,
+    "duration": 3.6
+  },
+  {
+    "text": "like is the fact that you mentioned",
+    "start": 562.0,
+    "duration": 2.96
+  },
+  {
+    "text": "things like drone. You mentioned some",
+    "start": 563.44,
+    "duration": 3.76
+  },
+  {
+    "text": "things like just uh being able to manage",
+    "start": 564.96,
+    "duration": 4.88
+  },
+  {
+    "text": "data. So they look small compared to",
+    "start": 567.2,
+    "duration": 4.64
+  },
+  {
+    "text": "maybe like AI that is like a new",
+    "start": 569.84,
+    "duration": 4.16
+  },
+  {
+    "text": "technology. But sometimes it's not how",
+    "start": 571.84,
+    "duration": 4.48
+  },
+  {
+    "text": "big the innovation is. It's just being",
+    "start": 574.0,
+    "duration": 4.24
+  },
+  {
+    "text": "able to solve problems. So I think I",
+    "start": 576.32,
+    "duration": 4.88
+  },
+  {
+    "text": "like the extensiveness of examples using",
+    "start": 578.24,
+    "duration": 6.16
+  },
+  {
+    "text": "in describing um that. Okay. So let's",
+    "start": 581.2,
+    "duration": 6.08
+  },
+  {
+    "text": "look into some key projects that happen",
+    "start": 584.4,
+    "duration": 5.28
+  },
+  {
+    "text": "across the continent. So we have and the",
+    "start": 587.28,
+    "duration": 3.76
+  },
+  {
+    "text": "ones that you've you've been part of",
+    "start": 589.68,
+    "duration": 3.92
+  },
+  {
+    "text": "like USCID project and some of these big",
+    "start": 591.04,
+    "duration": 4.16
+  },
+  {
+    "text": "projects but I know they're doing a lot",
+    "start": 593.6,
+    "duration": 3.6
+  },
+  {
+    "text": "a lot of funding a lot of support. I was",
+    "start": 595.2,
+    "duration": 4.48
+  },
+  {
+    "text": "in Rwanda as well for my MGHD and I know",
+    "start": 597.2,
+    "duration": 4.32
+  },
+  {
+    "text": "that there were a lot of support but",
+    "start": 599.68,
+    "duration": 5.12
+  },
+  {
+    "text": "over the years we've not really seen u",
+    "start": 601.52,
+    "duration": 6.4
+  },
+  {
+    "text": "um emergence of some of the investment",
+    "start": 604.8,
+    "duration": 4.8
+  },
+  {
+    "text": "some of these programs. So how would you",
+    "start": 607.92,
+    "duration": 3.52
+  },
+  {
+    "text": "describe the challenges on grand like",
+    "start": 609.6,
+    "duration": 3.92
+  },
+  {
+    "text": "why are these you know approaches not",
+    "start": 611.44,
+    "duration": 4.08
+  },
+  {
+    "text": "working so far? What do you think?",
+    "start": 613.52,
+    "duration": 3.28
+  },
+  {
+    "text": "because there are a lot of investment",
+    "start": 615.52,
+    "duration": 3.08
+  },
+  {
+    "text": "right and there are a lot of projects",
+    "start": 616.8,
+    "duration": 5.04
+  },
+  {
+    "text": "yes I mean there's a lot of investment",
+    "start": 618.6,
+    "duration": 5.48
+  },
+  {
+    "text": "yes and there's a lot of sort of",
+    "start": 621.84,
+    "duration": 4.96
+  },
+  {
+    "text": "discussion around innovation and digital",
+    "start": 624.08,
+    "duration": 5.12
+  },
+  {
+    "text": "health again and all of that but I think",
+    "start": 626.8,
+    "duration": 4.72
+  },
+  {
+    "text": "you know one of the challenges where by",
+    "start": 629.2,
+    "duration": 4.76
+  },
+  {
+    "text": "the way a lot of resource you know",
+    "start": 631.52,
+    "duration": 6.64
+  },
+  {
+    "text": "resources go in is the challenge around",
+    "start": 633.96,
+    "duration": 6.28
+  },
+  {
+    "text": "creating an enabling environment right",
+    "start": 638.16,
+    "duration": 4.4
+  },
+  {
+    "text": "which basically means do we have the",
+    "start": 640.24,
+    "duration": 4.72
+  },
+  {
+    "text": "right kind of policies in place do we",
+    "start": 642.56,
+    "duration": 4.48
+  },
+  {
+    "text": "have the right kinds of guidelines and",
+    "start": 644.96,
+    "duration": 5.28
+  },
+  {
+    "text": "all that in in place, right? Uh and that",
+    "start": 647.04,
+    "duration": 5.6
+  },
+  {
+    "text": "many a times takes a very long period of",
+    "start": 650.24,
+    "duration": 4.16
+  },
+  {
+    "text": "time. Like when you're talking about,",
+    "start": 652.64,
+    "duration": 3.44
+  },
+  {
+    "text": "you know, sometimes it feels like",
+    "start": 654.4,
+    "duration": 3.52
+  },
+  {
+    "text": "developing an innovation is probably",
+    "start": 656.08,
+    "duration": 4.56
+  },
+  {
+    "text": "quicker than doing the discussions",
+    "start": 657.92,
+    "duration": 4.8
+  },
+  {
+    "text": "around policy and enabling environment",
+    "start": 660.64,
+    "duration": 4.16
+  },
+  {
+    "text": "and all of that because those processes",
+    "start": 662.72,
+    "duration": 4.56
+  },
+  {
+    "text": "tend to be quite bureaucratic and you",
+    "start": 664.8,
+    "duration": 4.88
+  },
+  {
+    "text": "know a lot of time a lot of discussions",
+    "start": 667.28,
+    "duration": 4.88
+  },
+  {
+    "text": "go into that and so that is definitely",
+    "start": 669.68,
+    "duration": 5.6
+  },
+  {
+    "text": "something that has been a challenge. I I",
+    "start": 672.16,
+    "duration": 5.44
+  },
+  {
+    "text": "don't know if there's a way that we can",
+    "start": 675.28,
+    "duration": 4.56
+  },
+  {
+    "text": "make these processes a bit more robust,",
+    "start": 677.6,
+    "duration": 4.8
+  },
+  {
+    "text": "a bit more dynamic, especially when we",
+    "start": 679.84,
+    "duration": 4.56
+  },
+  {
+    "text": "live in the fourth industrial revolution",
+    "start": 682.4,
+    "duration": 4.0
+  },
+  {
+    "text": "right now where we are talking about,",
+    "start": 684.4,
+    "duration": 4.32
+  },
+  {
+    "text": "you know, logarithmic change. We are not",
+    "start": 686.4,
+    "duration": 4.08
+  },
+  {
+    "text": "exponential change rather not",
+    "start": 688.72,
+    "duration": 3.0
+  },
+  {
+    "text": "logarithmic",
+    "start": 690.48,
+    "duration": 3.88
+  },
+  {
+    "text": "anymore. I think technology is",
+    "start": 691.72,
+    "duration": 5.64
+  },
+  {
+    "text": "developing way quicker compared to how",
+    "start": 694.36,
+    "duration": 5.4
+  },
+  {
+    "text": "our policies can keep up. And that's",
+    "start": 697.36,
+    "duration": 4.16
+  },
+  {
+    "text": "definitely something that we need to",
+    "start": 699.76,
+    "duration": 3.84
+  },
+  {
+    "text": "think about collectively and see how we",
+    "start": 701.52,
+    "duration": 4.48
+  },
+  {
+    "text": "can solve that. Otherwise the policies",
+    "start": 703.6,
+    "duration": 5.44
+  },
+  {
+    "text": "will always be playing catchup to uh you",
+    "start": 706.0,
+    "duration": 5.28
+  },
+  {
+    "text": "know some of these innovations etc. And",
+    "start": 709.04,
+    "duration": 6.24
+  },
+  {
+    "text": "a lot of investments will be put into uh",
+    "start": 711.28,
+    "duration": 6.72
+  },
+  {
+    "text": "you know doing or developing use cases",
+    "start": 715.28,
+    "duration": 5.44
+  },
+  {
+    "text": "and developing prototypes and developing",
+    "start": 718.0,
+    "duration": 5.76
+  },
+  {
+    "text": "value propositions etc. But then which",
+    "start": 720.72,
+    "duration": 4.96
+  },
+  {
+    "text": "brings me to the next challenge is that",
+    "start": 723.76,
+    "duration": 3.6
+  },
+  {
+    "text": "aside from the enabling sort of",
+    "start": 725.68,
+    "duration": 3.52
+  },
+  {
+    "text": "environmental policies, the other",
+    "start": 727.36,
+    "duration": 4.32
+  },
+  {
+    "text": "challenge has been sort of financing for",
+    "start": 729.2,
+    "duration": 4.72
+  },
+  {
+    "text": "adoption and scale, right? Because a lot",
+    "start": 731.68,
+    "duration": 4.72
+  },
+  {
+    "text": "of these resources that we get are",
+    "start": 733.92,
+    "duration": 5.36
+  },
+  {
+    "text": "usually for building an idea, starting",
+    "start": 736.4,
+    "duration": 5.12
+  },
+  {
+    "text": "an idea, you know, like proving a",
+    "start": 739.28,
+    "duration": 5.84
+  },
+  {
+    "text": "concept, uh you know, uh showing a use",
+    "start": 741.52,
+    "duration": 6.16
+  },
+  {
+    "text": "case, etc. But then once that has been",
+    "start": 745.12,
+    "duration": 5.6
+  },
+  {
+    "text": "shown, how quickly is something being",
+    "start": 747.68,
+    "duration": 5.6
+  },
+  {
+    "text": "adopted and scaled at the country level,",
+    "start": 750.72,
+    "duration": 4.8
+  },
+  {
+    "text": "right? Uh because I know for example",
+    "start": 753.28,
+    "duration": 3.84
+  },
+  {
+    "text": "there are some innovations that have",
+    "start": 755.52,
+    "duration": 4.56
+  },
+  {
+    "text": "been piloted for like one or two years",
+    "start": 757.12,
+    "duration": 5.84
+  },
+  {
+    "text": "only for later on governments to be like",
+    "start": 760.08,
+    "duration": 4.8
+  },
+  {
+    "text": "no we don't think this is a really good",
+    "start": 762.96,
+    "duration": 4.16
+  },
+  {
+    "text": "idea. So you have all of these resources",
+    "start": 764.88,
+    "duration": 4.72
+  },
+  {
+    "text": "that go into again I understand that the",
+    "start": 767.12,
+    "duration": 4.4
+  },
+  {
+    "text": "health sector is very sensitive and we",
+    "start": 769.6,
+    "duration": 4.0
+  },
+  {
+    "text": "are always thinking about the well-being",
+    "start": 771.52,
+    "duration": 4.0
+  },
+  {
+    "text": "of the people. So I'm not saying",
+    "start": 773.6,
+    "duration": 4.48
+  },
+  {
+    "text": "necessarily every innovation needs to be",
+    "start": 775.52,
+    "duration": 5.6
+  },
+  {
+    "text": "adopted and scaled. By all means, no. We",
+    "start": 778.08,
+    "duration": 4.8
+  },
+  {
+    "text": "should be careful about what we are",
+    "start": 781.12,
+    "duration": 3.84
+  },
+  {
+    "text": "adopting, what we are scaling. But I do",
+    "start": 782.88,
+    "duration": 4.56
+  },
+  {
+    "text": "think at least in my experience and",
+    "start": 784.96,
+    "duration": 4.48
+  },
+  {
+    "text": "happy to hear from some of the viewers",
+    "start": 787.44,
+    "duration": 4.16
+  },
+  {
+    "text": "when this podcast comes out as well,",
+    "start": 789.44,
+    "duration": 5.12
+  },
+  {
+    "text": "what their experience has been. I I",
+    "start": 791.6,
+    "duration": 5.12
+  },
+  {
+    "text": "think there's a lot of promising",
+    "start": 794.56,
+    "duration": 3.84
+  },
+  {
+    "text": "innovations out there. where there's a",
+    "start": 796.72,
+    "duration": 3.92
+  },
+  {
+    "text": "lot of research that is being done that",
+    "start": 798.4,
+    "duration": 4.72
+  },
+  {
+    "text": "is not being adopted and scaled and and",
+    "start": 800.64,
+    "duration": 5.28
+  },
+  {
+    "text": "that uh becomes a challenge. Of course,",
+    "start": 803.12,
+    "duration": 5.44
+  },
+  {
+    "text": "the third thing I think is also which is",
+    "start": 805.92,
+    "duration": 5.52
+  },
+  {
+    "text": "somehow related to the first two is that",
+    "start": 808.56,
+    "duration": 5.36
+  },
+  {
+    "text": "there is just generally I think a lack",
+    "start": 811.44,
+    "duration": 6.08
+  },
+  {
+    "text": "of understanding uh about technologies",
+    "start": 813.92,
+    "duration": 5.68
+  },
+  {
+    "text": "right like especially again when we are",
+    "start": 817.52,
+    "duration": 5.52
+  },
+  {
+    "text": "talking about uh the per urban and rural",
+    "start": 819.6,
+    "duration": 6.32
+  },
+  {
+    "text": "areas of our countries etc. Do people",
+    "start": 823.04,
+    "duration": 4.8
+  },
+  {
+    "text": "understand these technologies? Do they",
+    "start": 825.92,
+    "duration": 4.0
+  },
+  {
+    "text": "know how to use them? Because you know",
+    "start": 827.84,
+    "duration": 5.28
+  },
+  {
+    "text": "the voice of the citizens is a big",
+    "start": 829.92,
+    "duration": 5.52
+  },
+  {
+    "text": "factor when it comes to policies when it",
+    "start": 833.12,
+    "duration": 4.88
+  },
+  {
+    "text": "comes to you know uh funding for example",
+    "start": 835.44,
+    "duration": 4.64
+  },
+  {
+    "text": "or financing especially from the public",
+    "start": 838.0,
+    "duration": 5.28
+  },
+  {
+    "text": "sector. But if that outcry is not coming",
+    "start": 840.08,
+    "duration": 4.88
+  },
+  {
+    "text": "from the citizens who don't even",
+    "start": 843.28,
+    "duration": 2.96
+  },
+  {
+    "text": "understand what some of these",
+    "start": 844.96,
+    "duration": 4.32
+  },
+  {
+    "text": "technologies are what how does that",
+    "start": 846.24,
+    "duration": 5.36
+  },
+  {
+    "text": "impact adoption and scale as well. So we",
+    "start": 849.28,
+    "duration": 4.88
+  },
+  {
+    "text": "need to think about you know I I think",
+    "start": 851.6,
+    "duration": 4.72
+  },
+  {
+    "text": "the interplay of these three things uh",
+    "start": 854.16,
+    "duration": 6.48
+  },
+  {
+    "text": "awareness across the levels uh how that",
+    "start": 856.32,
+    "duration": 7.12
+  },
+  {
+    "text": "influences policym and how that in turn",
+    "start": 860.64,
+    "duration": 5.28
+  },
+  {
+    "text": "influences financing because those three",
+    "start": 863.44,
+    "duration": 4.48
+  },
+  {
+    "text": "I think are very important when it comes",
+    "start": 865.92,
+    "duration": 4.8
+  },
+  {
+    "text": "to growth of this digital health space",
+    "start": 867.92,
+    "duration": 5.12
+  },
+  {
+    "text": "on the African continent. Okay. Thank",
+    "start": 870.72,
+    "duration": 4.4
+  },
+  {
+    "text": "you so much. I think we've dwelled a lot",
+    "start": 873.04,
+    "duration": 5.12
+  },
+  {
+    "text": "on some of the challenges and uh why",
+    "start": 875.12,
+    "duration": 4.48
+  },
+  {
+    "text": "this is not working why that is not",
+    "start": 878.16,
+    "duration": 2.88
+  },
+  {
+    "text": "working. What are the solutions",
+    "start": 879.6,
+    "duration": 2.56
+  },
+  {
+    "text": "currently or what are the things",
+    "start": 881.04,
+    "duration": 2.48
+  },
+  {
+    "text": "happening at the moment maybe from",
+    "start": 882.16,
+    "duration": 3.44
+  },
+  {
+    "text": "Tanzania or on the African continent",
+    "start": 883.52,
+    "duration": 4.4
+  },
+  {
+    "text": "digital I mean speaking of digital",
+    "start": 885.6,
+    "duration": 5.2
+  },
+  {
+    "text": "health you know what are the promising",
+    "start": 887.92,
+    "duration": 5.12
+  },
+  {
+    "text": "solutions that you think kind of excites",
+    "start": 890.8,
+    "duration": 4.08
+  },
+  {
+    "text": "you that when you look at the future of",
+    "start": 893.04,
+    "duration": 3.52
+  },
+  {
+    "text": "health in Africa you can say okay",
+    "start": 894.88,
+    "duration": 3.6
+  },
+  {
+    "text": "because this is happening or because",
+    "start": 896.56,
+    "duration": 4.32
+  },
+  {
+    "text": "this is work you know this is going to",
+    "start": 898.48,
+    "duration": 4.48
+  },
+  {
+    "text": "work I'm kind of excited for the future",
+    "start": 900.88,
+    "duration": 4.16
+  },
+  {
+    "text": "of health you know you know what are",
+    "start": 902.96,
+    "duration": 6.08
+  },
+  {
+    "text": "those things uh for you",
+    "start": 905.04,
+    "duration": 7.04
+  },
+  {
+    "text": "uh Well, I mean I I definitely think you",
+    "start": 909.04,
+    "duration": 4.96
+  },
+  {
+    "text": "know if we if we think about it just",
+    "start": 912.08,
+    "duration": 5.44
+  },
+  {
+    "text": "from the you know sort of space of you",
+    "start": 914.0,
+    "duration": 7.2
+  },
+  {
+    "text": "know prevention uh treatment management",
+    "start": 917.52,
+    "duration": 6.0
+  },
+  {
+    "text": "you know thinking about diseases and and",
+    "start": 921.2,
+    "duration": 4.08
+  },
+  {
+    "text": "how that happens. I think there's a lot",
+    "start": 923.52,
+    "duration": 3.68
+  },
+  {
+    "text": "of exciting things happening. So for",
+    "start": 925.28,
+    "duration": 4.56
+  },
+  {
+    "text": "example when we talk of prevention there",
+    "start": 927.2,
+    "duration": 4.88
+  },
+  {
+    "text": "are so many more innovative ways to",
+    "start": 929.84,
+    "duration": 4.32
+  },
+  {
+    "text": "share education right now right like",
+    "start": 932.08,
+    "duration": 4.24
+  },
+  {
+    "text": "when it comes to health education there",
+    "start": 934.16,
+    "duration": 4.56
+  },
+  {
+    "text": "are so many innovative ways such as you",
+    "start": 936.32,
+    "duration": 5.52
+  },
+  {
+    "text": "know AI chat bots for example or you",
+    "start": 938.72,
+    "duration": 5.12
+  },
+  {
+    "text": "know the kinds of alerts that we are",
+    "start": 941.84,
+    "duration": 4.96
+  },
+  {
+    "text": "getting on our mobile phones etc. uh",
+    "start": 943.84,
+    "duration": 5.76
+  },
+  {
+    "text": "there are new sort of devices that are",
+    "start": 946.8,
+    "duration": 5.92
+  },
+  {
+    "text": "coming up uh you know so for example",
+    "start": 949.6,
+    "duration": 6.32
+  },
+  {
+    "text": "again in Tanzania we have a a a startup",
+    "start": 952.72,
+    "duration": 8.0
+  },
+  {
+    "text": "called uh the tar kiosk that sort of you",
+    "start": 955.92,
+    "duration": 7.68
+  },
+  {
+    "text": "know focuses it it create it has this",
+    "start": 960.72,
+    "duration": 6.0
+  },
+  {
+    "text": "kiosk like technology that can be placed",
+    "start": 963.6,
+    "duration": 5.2
+  },
+  {
+    "text": "anywhere in the country and that can be",
+    "start": 966.72,
+    "duration": 5.28
+  },
+  {
+    "text": "used to do some preliminary testing for",
+    "start": 968.8,
+    "duration": 5.04
+  },
+  {
+    "text": "uh you know blood pressure and weight",
+    "start": 972.0,
+    "duration": 4.08
+  },
+  {
+    "text": "and BMI and all of that and give you",
+    "start": 973.84,
+    "duration": 4.8
+  },
+  {
+    "text": "some digital results as far as someone's",
+    "start": 976.08,
+    "duration": 5.68
+  },
+  {
+    "text": "health status at least from a uh NCD uh",
+    "start": 978.64,
+    "duration": 5.2
+  },
+  {
+    "text": "perspective is concerned. So you know we",
+    "start": 981.76,
+    "duration": 5.4
+  },
+  {
+    "text": "have a lot of these different uh ways of",
+    "start": 983.84,
+    "duration": 6.08
+  },
+  {
+    "text": "detecting uh and tracking our our",
+    "start": 987.16,
+    "duration": 4.52
+  },
+  {
+    "text": "disease conditions especially when it",
+    "start": 989.92,
+    "duration": 4.16
+  },
+  {
+    "text": "comes to NCDS you know we have mobile",
+    "start": 991.68,
+    "duration": 4.4
+  },
+  {
+    "text": "phones that can track we have all these",
+    "start": 994.08,
+    "duration": 4.56
+  },
+  {
+    "text": "gadgets you know Fitbits and all of that",
+    "start": 996.08,
+    "duration": 5.28
+  },
+  {
+    "text": "that are helping us to understand or",
+    "start": 998.64,
+    "duration": 5.04
+  },
+  {
+    "text": "track people better. I think that is",
+    "start": 1001.36,
+    "duration": 4.24
+  },
+  {
+    "text": "very exciting especially when it comes",
+    "start": 1003.68,
+    "duration": 4.4
+  },
+  {
+    "text": "to the NCD perspective that we don't",
+    "start": 1005.6,
+    "duration": 5.68
+  },
+  {
+    "text": "really you know talk about enough. So so",
+    "start": 1008.08,
+    "duration": 5.76
+  },
+  {
+    "text": "that is definitely one area that I think",
+    "start": 1011.28,
+    "duration": 6.24
+  },
+  {
+    "text": "is quite exciting for me. Uh secondly is",
+    "start": 1013.84,
+    "duration": 6.88
+  },
+  {
+    "text": "in terms of patient support system. So",
+    "start": 1017.52,
+    "duration": 5.44
+  },
+  {
+    "text": "now you know for example you know being",
+    "start": 1020.72,
+    "duration": 4.48
+  },
+  {
+    "text": "a pharmacist myself I know one of the",
+    "start": 1022.96,
+    "duration": 4.48
+  },
+  {
+    "text": "challenges in the past has always been",
+    "start": 1025.2,
+    "duration": 4.4
+  },
+  {
+    "text": "medication adherance right especially",
+    "start": 1027.44,
+    "duration": 3.84
+  },
+  {
+    "text": "when you're going through chronic",
+    "start": 1029.6,
+    "duration": 4.48
+  },
+  {
+    "text": "diseases again. Now by use of different",
+    "start": 1031.28,
+    "duration": 4.88
+  },
+  {
+    "text": "technologies you know we have mobile",
+    "start": 1034.08,
+    "duration": 4.88
+  },
+  {
+    "text": "apps that can remind people on how to",
+    "start": 1036.16,
+    "duration": 5.52
+  },
+  {
+    "text": "use their medication when to use them.",
+    "start": 1038.96,
+    "duration": 6.08
+  },
+  {
+    "text": "Uh you know we have uh again devices",
+    "start": 1041.68,
+    "duration": 5.52
+  },
+  {
+    "text": "that can be used to do that. We have",
+    "start": 1045.04,
+    "duration": 4.48
+  },
+  {
+    "text": "chat bots that can also do that and a",
+    "start": 1047.2,
+    "duration": 4.88
+  },
+  {
+    "text": "lot of sort of work going into that.",
+    "start": 1049.52,
+    "duration": 4.96
+  },
+  {
+    "text": "There's ways to support patients. So",
+    "start": 1052.08,
+    "duration": 4.0
+  },
+  {
+    "text": "when you talk about mental health for",
+    "start": 1054.48,
+    "duration": 3.52
+  },
+  {
+    "text": "example again there are a lot of",
+    "start": 1056.08,
+    "duration": 4.64
+  },
+  {
+    "text": "different startups that are creating uh",
+    "start": 1058.0,
+    "duration": 4.88
+  },
+  {
+    "text": "you know like again either chat bots or",
+    "start": 1060.72,
+    "duration": 4.56
+  },
+  {
+    "text": "like you know those avatars that can",
+    "start": 1062.88,
+    "duration": 4.96
+  },
+  {
+    "text": "have conversations with you and help you",
+    "start": 1065.28,
+    "duration": 5.12
+  },
+  {
+    "text": "sort of go through some of your uh you",
+    "start": 1067.84,
+    "duration": 5.04
+  },
+  {
+    "text": "know mental health related uh challenges",
+    "start": 1070.4,
+    "duration": 6.16
+  },
+  {
+    "text": "and so that I think from a from a you",
+    "start": 1072.88,
+    "duration": 6.32
+  },
+  {
+    "text": "know patient support system perspective",
+    "start": 1076.56,
+    "duration": 6.0
+  },
+  {
+    "text": "I think is quite exciting. uh we do have",
+    "start": 1079.2,
+    "duration": 5.92
+  },
+  {
+    "text": "you know again newer technologies such",
+    "start": 1082.56,
+    "duration": 5.6
+  },
+  {
+    "text": "as drones for example that are used for",
+    "start": 1085.12,
+    "duration": 6.16
+  },
+  {
+    "text": "you know supplying medicines etc. uh we",
+    "start": 1088.16,
+    "duration": 6.4
+  },
+  {
+    "text": "are having growth in terms of renewable",
+    "start": 1091.28,
+    "duration": 6.0
+  },
+  {
+    "text": "energy that can help you know power",
+    "start": 1094.56,
+    "duration": 5.04
+  },
+  {
+    "text": "health facilities even in remote areas",
+    "start": 1097.28,
+    "duration": 6.16
+  },
+  {
+    "text": "without uh supply of electricity we have",
+    "start": 1099.6,
+    "duration": 5.76
+  },
+  {
+    "text": "a lot of different ways of providing",
+    "start": 1103.44,
+    "duration": 4.4
+  },
+  {
+    "text": "education to people. So there's there's",
+    "start": 1105.36,
+    "duration": 4.8
+  },
+  {
+    "text": "a lot that's happening out there that's",
+    "start": 1107.84,
+    "duration": 4.72
+  },
+  {
+    "text": "very promising. But I do think you know",
+    "start": 1110.16,
+    "duration": 3.92
+  },
+  {
+    "text": "whenever we are talking about or at",
+    "start": 1112.56,
+    "duration": 3.52
+  },
+  {
+    "text": "least whenever I'm talking about digital",
+    "start": 1114.08,
+    "duration": 4.32
+  },
+  {
+    "text": "health I'm always saying that it can be",
+    "start": 1116.08,
+    "duration": 4.48
+  },
+  {
+    "text": "a double-edged sword as well. Like we",
+    "start": 1118.4,
+    "duration": 4.16
+  },
+  {
+    "text": "need to make sure that we are bringing",
+    "start": 1120.56,
+    "duration": 3.92
+  },
+  {
+    "text": "everyone along that we are really",
+    "start": 1122.56,
+    "duration": 4.32
+  },
+  {
+    "text": "working on that awareness piece across",
+    "start": 1124.48,
+    "duration": 5.36
+  },
+  {
+    "text": "our communities because otherwise it'll",
+    "start": 1126.88,
+    "duration": 6.16
+  },
+  {
+    "text": "end up increasing inequality rather than",
+    "start": 1129.84,
+    "duration": 5.84
+  },
+  {
+    "text": "improving situations. So we have to be",
+    "start": 1133.04,
+    "duration": 4.4
+  },
+  {
+    "text": "mindful about it. There is a lot of",
+    "start": 1135.68,
+    "duration": 3.76
+  },
+  {
+    "text": "potential but we need to make sure that",
+    "start": 1137.44,
+    "duration": 4.0
+  },
+  {
+    "text": "we are bringing everyone along. Thank",
+    "start": 1139.44,
+    "duration": 3.6
+  },
+  {
+    "text": "you so much. Um so so what you're",
+    "start": 1141.44,
+    "duration": 4.48
+  },
+  {
+    "text": "talking about remind me of of a study",
+    "start": 1143.04,
+    "duration": 4.72
+  },
+  {
+    "text": "that we want to do. I think I have to",
+    "start": 1145.92,
+    "duration": 3.36
+  },
+  {
+    "text": "continue. I may have to speak to you",
+    "start": 1147.76,
+    "duration": 4.88
+  },
+  {
+    "text": "about it after this um recording is we",
+    "start": 1149.28,
+    "duration": 4.88
+  },
+  {
+    "text": "trying to do some SWAT analysis trying",
+    "start": 1152.64,
+    "duration": 3.68
+  },
+  {
+    "text": "to look at the current tech startups",
+    "start": 1154.16,
+    "duration": 4.04
+  },
+  {
+    "text": "innovations that are that are current in",
+    "start": 1156.32,
+    "duration": 3.76
+  },
+  {
+    "text": "Africa. So want to look at their",
+    "start": 1158.2,
+    "duration": 4.12
+  },
+  {
+    "text": "strengths their weaknesses and you know",
+    "start": 1160.08,
+    "duration": 3.6
+  },
+  {
+    "text": "just just trying to do a report. So, so",
+    "start": 1162.32,
+    "duration": 3.04
+  },
+  {
+    "text": "that may be one of the things that we",
+    "start": 1163.68,
+    "duration": 4.56
+  },
+  {
+    "text": "complete together. But yes uh as someone",
+    "start": 1165.36,
+    "duration": 4.56
+  },
+  {
+    "text": "who has been involved in health",
+    "start": 1168.24,
+    "duration": 3.96
+  },
+  {
+    "text": "programming for a long time, how would",
+    "start": 1169.92,
+    "duration": 5.04
+  },
+  {
+    "text": "you I mean what would be your advice to",
+    "start": 1172.2,
+    "duration": 5.0
+  },
+  {
+    "text": "to founders and people working in",
+    "start": 1174.96,
+    "duration": 5.72
+  },
+  {
+    "text": "various um in various positions in",
+    "start": 1177.2,
+    "duration": 5.76
+  },
+  {
+    "text": "healthcare even anywhere in healthcare",
+    "start": 1180.68,
+    "duration": 3.88
+  },
+  {
+    "text": "now managing solutions managing",
+    "start": 1182.96,
+    "duration": 3.76
+  },
+  {
+    "text": "innovations I would advise them to",
+    "start": 1184.56,
+    "duration": 4.24
+  },
+  {
+    "text": "monitor and evaluate whatever they're",
+    "start": 1186.72,
+    "duration": 3.68
+  },
+  {
+    "text": "working on what should be at the back of",
+    "start": 1188.8,
+    "duration": 3.6
+  },
+  {
+    "text": "their mind when they are designing when",
+    "start": 1190.4,
+    "duration": 3.44
+  },
+  {
+    "text": "they developing metrics so that they can",
+    "start": 1192.4,
+    "duration": 2.96
+  },
+  {
+    "text": "say okay yes I'm working on an app I'm",
+    "start": 1193.84,
+    "duration": 3.36
+  },
+  {
+    "text": "working on this I'm working that this",
+    "start": 1195.36,
+    "duration": 3.04
+  },
+  {
+    "text": "should be at the back of my mind when",
+    "start": 1197.2,
+    "duration": 3.84
+  },
+  {
+    "text": "I'm setting up my milestone and um",
+    "start": 1198.4,
+    "duration": 4.88
+  },
+  {
+    "text": "timeline. uh Gabriel monitoring and",
+    "start": 1201.04,
+    "duration": 4.0
+  },
+  {
+    "text": "evaluation definitely extremely",
+    "start": 1203.28,
+    "duration": 5.12
+  },
+  {
+    "text": "important right especially uh in today's",
+    "start": 1205.04,
+    "duration": 6.64
+  },
+  {
+    "text": "I think uh we are seeing globally I",
+    "start": 1208.4,
+    "duration": 5.04
+  },
+  {
+    "text": "think resources for the health sector",
+    "start": 1211.68,
+    "duration": 4.4
+  },
+  {
+    "text": "are becoming fewer and fewer and there's",
+    "start": 1213.44,
+    "duration": 4.88
+  },
+  {
+    "text": "a whole conversation around local",
+    "start": 1216.08,
+    "duration": 4.08
+  },
+  {
+    "text": "resources and all of that and we have to",
+    "start": 1218.32,
+    "duration": 3.84
+  },
+  {
+    "text": "see how that goes but you know",
+    "start": 1220.16,
+    "duration": 4.24
+  },
+  {
+    "text": "anticipating that we might be in an",
+    "start": 1222.16,
+    "duration": 4.16
+  },
+  {
+    "text": "environment of restricted sort of",
+    "start": 1224.4,
+    "duration": 4.0
+  },
+  {
+    "text": "resources for the health sector I think",
+    "start": 1226.32,
+    "duration": 4.08
+  },
+  {
+    "text": "monitoring and evaluation becomes",
+    "start": 1228.4,
+    "duration": 4.56
+  },
+  {
+    "text": "extremely important so that we are able",
+    "start": 1230.4,
+    "duration": 5.04
+  },
+  {
+    "text": "to sort of make the right kinds of",
+    "start": 1232.96,
+    "duration": 5.6
+  },
+  {
+    "text": "datainformed decisions. However, I think",
+    "start": 1235.44,
+    "duration": 5.76
+  },
+  {
+    "text": "when it comes to innovations, at least",
+    "start": 1238.56,
+    "duration": 5.28
+  },
+  {
+    "text": "what I always talk about is that again",
+    "start": 1241.2,
+    "duration": 5.28
+  },
+  {
+    "text": "we need to think slightly differently",
+    "start": 1243.84,
+    "duration": 6.36
+  },
+  {
+    "text": "about innovations because you know you",
+    "start": 1246.48,
+    "duration": 6.8
+  },
+  {
+    "text": "can't the whole point of doing something",
+    "start": 1250.2,
+    "duration": 6.2
+  },
+  {
+    "text": "innovative is to try something new and",
+    "start": 1253.28,
+    "duration": 6.16
+  },
+  {
+    "text": "so in that way you are sort of",
+    "start": 1256.4,
+    "duration": 5.84
+  },
+  {
+    "text": "anticipating that it might surprise you",
+    "start": 1259.44,
+    "duration": 4.72
+  },
+  {
+    "text": "in certain ways because it is something",
+    "start": 1262.24,
+    "duration": 4.08
+  },
+  {
+    "text": "new and you don't know it. So there has",
+    "start": 1264.16,
+    "duration": 5.04
+  },
+  {
+    "text": "to be a certain robustness within our",
+    "start": 1266.32,
+    "duration": 5.2
+  },
+  {
+    "text": "sort of monitoring and evaluation",
+    "start": 1269.2,
+    "duration": 4.56
+  },
+  {
+    "text": "frameworks as well especially if you're",
+    "start": 1271.52,
+    "duration": 4.32
+  },
+  {
+    "text": "thinking about innovations right. So I",
+    "start": 1273.76,
+    "duration": 4.08
+  },
+  {
+    "text": "think number one it's very important for",
+    "start": 1275.84,
+    "duration": 3.76
+  },
+  {
+    "text": "people to understand that this is the",
+    "start": 1277.84,
+    "duration": 4.0
+  },
+  {
+    "text": "nature of innovations that innovations",
+    "start": 1279.6,
+    "duration": 5.68
+  },
+  {
+    "text": "are meant to try something new that may",
+    "start": 1281.84,
+    "duration": 6.32
+  },
+  {
+    "text": "or may not necessarily work. Of course,",
+    "start": 1285.28,
+    "duration": 5.28
+  },
+  {
+    "text": "again bringing the caveat that this is",
+    "start": 1288.16,
+    "duration": 4.48
+  },
+  {
+    "text": "the health sector and we need to be very",
+    "start": 1290.56,
+    "duration": 3.6
+  },
+  {
+    "text": "careful because we are dealing with",
+    "start": 1292.64,
+    "duration": 3.92
+  },
+  {
+    "text": "people's lives. Uh it's extremely",
+    "start": 1294.16,
+    "duration": 4.64
+  },
+  {
+    "text": "important for us to you know put as much",
+    "start": 1296.56,
+    "duration": 4.16
+  },
+  {
+    "text": "care as possible but then also to",
+    "start": 1298.8,
+    "duration": 3.52
+  },
+  {
+    "text": "understand that you know with",
+    "start": 1300.72,
+    "duration": 4.16
+  },
+  {
+    "text": "innovations we are there to learn. We",
+    "start": 1302.32,
+    "duration": 4.72
+  },
+  {
+    "text": "are there to sort of try something new.",
+    "start": 1304.88,
+    "duration": 5.44
+  },
+  {
+    "text": "So we cannot have the kind of rigidity",
+    "start": 1307.04,
+    "duration": 5.44
+  },
+  {
+    "text": "that we have with traditional solutions.",
+    "start": 1310.32,
+    "duration": 4.0
+  },
+  {
+    "text": "There has to be some amount of",
+    "start": 1312.48,
+    "duration": 4.48
+  },
+  {
+    "text": "robustness. The second thing is when we",
+    "start": 1314.32,
+    "duration": 5.04
+  },
+  {
+    "text": "are developing different frameworks of",
+    "start": 1316.96,
+    "duration": 4.32
+  },
+  {
+    "text": "monitoring and evaluation when it comes",
+    "start": 1319.36,
+    "duration": 4.0
+  },
+  {
+    "text": "to innovations, it's very important for",
+    "start": 1321.28,
+    "duration": 5.04
+  },
+  {
+    "text": "us to have the innovators present uh you",
+    "start": 1323.36,
+    "duration": 4.88
+  },
+  {
+    "text": "know so that they can sort of share",
+    "start": 1326.32,
+    "duration": 3.76
+  },
+  {
+    "text": "their thought processes and all of that",
+    "start": 1328.24,
+    "duration": 4.64
+  },
+  {
+    "text": "and not to miss out the innovators from",
+    "start": 1330.08,
+    "duration": 5.04
+  },
+  {
+    "text": "all of these conversations again because",
+    "start": 1332.88,
+    "duration": 4.72
+  },
+  {
+    "text": "you need that innovator perspective to",
+    "start": 1335.12,
+    "duration": 4.88
+  },
+  {
+    "text": "help you come up with the right kind of",
+    "start": 1337.6,
+    "duration": 5.2
+  },
+  {
+    "text": "metrices uh and not just think about it",
+    "start": 1340.0,
+    "duration": 5.04
+  },
+  {
+    "text": "from a regulatory or from a programmatic",
+    "start": 1342.8,
+    "duration": 3.92
+  },
+  {
+    "text": "point of view, you need to have the",
+    "start": 1345.04,
+    "duration": 3.52
+  },
+  {
+    "text": "innovators in the room as well so that",
+    "start": 1346.72,
+    "duration": 3.92
+  },
+  {
+    "text": "they can tell you their thought process",
+    "start": 1348.56,
+    "duration": 4.32
+  },
+  {
+    "text": "and you can sort of co-create some of",
+    "start": 1350.64,
+    "duration": 5.76
+  },
+  {
+    "text": "these uh frameworks. And lastly uh you",
+    "start": 1352.88,
+    "duration": 5.12
+  },
+  {
+    "text": "know similar to point number one",
+    "start": 1356.4,
+    "duration": 3.36
+  },
+  {
+    "text": "slightly but together with the",
+    "start": 1358.0,
+    "duration": 4.0
+  },
+  {
+    "text": "understanding of the nature we need to",
+    "start": 1359.76,
+    "duration": 5.36
+  },
+  {
+    "text": "have iterative processes of how we do",
+    "start": 1362.0,
+    "duration": 5.28
+  },
+  {
+    "text": "monitoring and evaluation with very",
+    "start": 1365.12,
+    "duration": 4.4
+  },
+  {
+    "text": "strong learning components. I think you",
+    "start": 1367.28,
+    "duration": 4.4
+  },
+  {
+    "text": "know that now we talk about not just",
+    "start": 1369.52,
+    "duration": 4.24
+  },
+  {
+    "text": "monitoring and evaluation but monitoring",
+    "start": 1371.68,
+    "duration": 4.72
+  },
+  {
+    "text": "evaluation and learning which helps us",
+    "start": 1373.76,
+    "duration": 4.56
+  },
+  {
+    "text": "then improve our monitoring and",
+    "start": 1376.4,
+    "duration": 4.16
+  },
+  {
+    "text": "evaluation. So with innovations that",
+    "start": 1378.32,
+    "duration": 4.72
+  },
+  {
+    "text": "becomes extremely important right you",
+    "start": 1380.56,
+    "duration": 4.88
+  },
+  {
+    "text": "need to figure out how are you",
+    "start": 1383.04,
+    "duration": 4.8
+  },
+  {
+    "text": "implementing something learning as",
+    "start": 1385.44,
+    "duration": 5.12
+  },
+  {
+    "text": "quickly as possible and modifying your",
+    "start": 1387.84,
+    "duration": 4.96
+  },
+  {
+    "text": "processes modifying your monitoring and",
+    "start": 1390.56,
+    "duration": 4.88
+  },
+  {
+    "text": "evaluation based on your learning as as",
+    "start": 1392.8,
+    "duration": 4.4
+  },
+  {
+    "text": "quickly as possible so that the",
+    "start": 1395.44,
+    "duration": 4.56
+  },
+  {
+    "text": "innovation can thrive. Okay. I think I",
+    "start": 1397.2,
+    "duration": 4.48
+  },
+  {
+    "text": "think that is so important in every",
+    "start": 1400.0,
+    "duration": 4.56
+  },
+  {
+    "text": "aspect of development of anything and",
+    "start": 1401.68,
+    "duration": 4.88
+  },
+  {
+    "text": "even of a person you have to be you have",
+    "start": 1404.56,
+    "duration": 4.4
+  },
+  {
+    "text": "to be able to uh you have to improve um",
+    "start": 1406.56,
+    "duration": 5.76
+  },
+  {
+    "text": "iteratively like learn go again learn",
+    "start": 1408.96,
+    "duration": 5.2
+  },
+  {
+    "text": "shoot again whatever you're working on",
+    "start": 1412.32,
+    "duration": 4.64
+  },
+  {
+    "text": "to not just on because I know people in",
+    "start": 1414.16,
+    "duration": 4.08
+  },
+  {
+    "text": "products use that word a lot like",
+    "start": 1416.96,
+    "duration": 2.64
+  },
+  {
+    "text": "iterative design or you hear the word",
+    "start": 1418.24,
+    "duration": 3.92
+  },
+  {
+    "text": "iterative design a lot. I think not just",
+    "start": 1419.6,
+    "duration": 4.0
+  },
+  {
+    "text": "even in design it in terms of",
+    "start": 1422.16,
+    "duration": 4.0
+  },
+  {
+    "text": "implementing anything you have to make",
+    "start": 1423.6,
+    "duration": 4.48
+  },
+  {
+    "text": "sure that you just learn and shoot again",
+    "start": 1426.16,
+    "duration": 4.16
+  },
+  {
+    "text": "learn and shoot again. I think I was",
+    "start": 1428.08,
+    "duration": 3.68
+  },
+  {
+    "text": "listening to something recently where he",
+    "start": 1430.32,
+    "duration": 5.12
+  },
+  {
+    "text": "said the the the more we keep working on",
+    "start": 1431.76,
+    "duration": 5.52
+  },
+  {
+    "text": "something and make you know keep making",
+    "start": 1435.44,
+    "duration": 3.68
+  },
+  {
+    "text": "mistake and working on it the earlier we",
+    "start": 1437.28,
+    "duration": 3.92
+  },
+  {
+    "text": "get to where we are going because now we",
+    "start": 1439.12,
+    "duration": 4.72
+  },
+  {
+    "text": "know you know we know a we know a better",
+    "start": 1441.2,
+    "duration": 4.64
+  },
+  {
+    "text": "way to do things you know having avoided",
+    "start": 1443.84,
+    "duration": 4.0
+  },
+  {
+    "text": "a lot of errors that we've learned over",
+    "start": 1445.84,
+    "duration": 4.48
+  },
+  {
+    "text": "over the time. Um that is very good. But",
+    "start": 1447.84,
+    "duration": 4.64
+  },
+  {
+    "text": "I mean lastly now cuz I know we'll still",
+    "start": 1450.32,
+    "duration": 3.76
+  },
+  {
+    "text": "get to talk about things a lot of other",
+    "start": 1452.48,
+    "duration": 3.52
+  },
+  {
+    "text": "things later in the future. But lastly",
+    "start": 1454.08,
+    "duration": 3.84
+  },
+  {
+    "text": "on this episode what were your advice",
+    "start": 1456.0,
+    "duration": 3.52
+  },
+  {
+    "text": "with your words of experience. I mean I",
+    "start": 1457.92,
+    "duration": 3.36
+  },
+  {
+    "text": "know you're young but I know you have",
+    "start": 1459.52,
+    "duration": 4.08
+  },
+  {
+    "text": "years of experience behind you. I mean",
+    "start": 1461.28,
+    "duration": 4.8
+  },
+  {
+    "text": "someone trying to build something or",
+    "start": 1463.6,
+    "duration": 4.16
+  },
+  {
+    "text": "trying to learn something in healthcare",
+    "start": 1466.08,
+    "duration": 4.4
+  },
+  {
+    "text": "trying to shoot shorts. What would be",
+    "start": 1467.76,
+    "duration": 5.36
+  },
+  {
+    "text": "your advice to anyone um coming into the",
+    "start": 1470.48,
+    "duration": 6.16
+  },
+  {
+    "text": "tech health tech digital tech game in",
+    "start": 1473.12,
+    "duration": 5.76
+  },
+  {
+    "text": "Africa and Tanzania to be specific as",
+    "start": 1476.64,
+    "duration": 4.96
+  },
+  {
+    "text": "well? Thank you Gabri. I mean I think",
+    "start": 1478.88,
+    "duration": 4.64
+  },
+  {
+    "text": "the first thing that I always say to",
+    "start": 1481.6,
+    "duration": 3.92
+  },
+  {
+    "text": "young innovators is that it's very",
+    "start": 1483.52,
+    "duration": 4.96
+  },
+  {
+    "text": "important to understand the context of",
+    "start": 1485.52,
+    "duration": 5.12
+  },
+  {
+    "text": "where you are and understand your",
+    "start": 1488.48,
+    "duration": 4.64
+  },
+  {
+    "text": "country, understand your ecosystem,",
+    "start": 1490.64,
+    "duration": 4.88
+  },
+  {
+    "text": "understand your health sector because",
+    "start": 1493.12,
+    "duration": 6.08
+  },
+  {
+    "text": "you know innovations are very context",
+    "start": 1495.52,
+    "duration": 5.84
+  },
+  {
+    "text": "specific according to me. Just because",
+    "start": 1499.2,
+    "duration": 3.84
+  },
+  {
+    "text": "something works in another country",
+    "start": 1501.36,
+    "duration": 3.68
+  },
+  {
+    "text": "doesn't mean it will work in yours. like",
+    "start": 1503.04,
+    "duration": 4.4
+  },
+  {
+    "text": "there could be some minor tweaks and",
+    "start": 1505.04,
+    "duration": 4.4
+  },
+  {
+    "text": "changes or even major tweaks and changes",
+    "start": 1507.44,
+    "duration": 4.0
+  },
+  {
+    "text": "that you need to make so that something",
+    "start": 1509.44,
+    "duration": 4.48
+  },
+  {
+    "text": "works in your country as well. So it's",
+    "start": 1511.44,
+    "duration": 4.8
+  },
+  {
+    "text": "very important to be context specific",
+    "start": 1513.92,
+    "duration": 4.96
+  },
+  {
+    "text": "and find contextual problems to solve",
+    "start": 1516.24,
+    "duration": 4.64
+  },
+  {
+    "text": "right. don't look at another country",
+    "start": 1518.88,
+    "duration": 4.32
+  },
+  {
+    "text": "which happens in the digital space right",
+    "start": 1520.88,
+    "duration": 4.96
+  },
+  {
+    "text": "like we see a cool startup in another",
+    "start": 1523.2,
+    "duration": 4.32
+  },
+  {
+    "text": "country and we are like hey if it's",
+    "start": 1525.84,
+    "duration": 3.92
+  },
+  {
+    "text": "working there why doesn't it work here",
+    "start": 1527.52,
+    "duration": 4.24
+  },
+  {
+    "text": "but many a times if you understand the",
+    "start": 1529.76,
+    "duration": 4.56
+  },
+  {
+    "text": "context it becomes very easy for you to",
+    "start": 1531.76,
+    "duration": 4.88
+  },
+  {
+    "text": "know why something that works somewhere",
+    "start": 1534.32,
+    "duration": 4.88
+  },
+  {
+    "text": "else may not work for you and so that",
+    "start": 1536.64,
+    "duration": 6.24
+  },
+  {
+    "text": "becomes definitely uh point number one",
+    "start": 1539.2,
+    "duration": 6.52
+  },
+  {
+    "text": "point number two is to",
+    "start": 1542.88,
+    "duration": 5.84
+  },
+  {
+    "text": "continuously sort of develop a mindset",
+    "start": 1545.72,
+    "duration": 5.48
+  },
+  {
+    "text": "of continuous learning uh because when",
+    "start": 1548.72,
+    "duration": 4.8
+  },
+  {
+    "text": "it comes to you know like these digital",
+    "start": 1551.2,
+    "duration": 4.0
+  },
+  {
+    "text": "innovations and all of that like I",
+    "start": 1553.52,
+    "duration": 4.48
+  },
+  {
+    "text": "mentioned earlier things are changing so",
+    "start": 1555.2,
+    "duration": 6.0
+  },
+  {
+    "text": "quickly that it's very difficult to sort",
+    "start": 1558.0,
+    "duration": 5.2
+  },
+  {
+    "text": "of you can't be comfortable you can't",
+    "start": 1561.2,
+    "duration": 3.64
+  },
+  {
+    "text": "say that I know",
+    "start": 1563.2,
+    "duration": 4.0
+  },
+  {
+    "text": "everything there's a new technology",
+    "start": 1564.84,
+    "duration": 4.12
+  },
+  {
+    "text": "there's a new update there's a new",
+    "start": 1567.2,
+    "duration": 4.32
+  },
+  {
+    "text": "software coming out so you have to adopt",
+    "start": 1568.96,
+    "duration": 4.64
+  },
+  {
+    "text": "sort of the behavior of continuous",
+    "start": 1571.52,
+    "duration": 4.72
+  },
+  {
+    "text": "learning uh for you to keep updated and",
+    "start": 1573.6,
+    "duration": 5.6
+  },
+  {
+    "text": "thirdly I think innovators need to learn",
+    "start": 1576.24,
+    "duration": 5.92
+  },
+  {
+    "text": "more to work collaboratively with each",
+    "start": 1579.2,
+    "duration": 4.72
+  },
+  {
+    "text": "other with the governments with the",
+    "start": 1582.16,
+    "duration": 4.64
+  },
+  {
+    "text": "private sector with associations with",
+    "start": 1583.92,
+    "duration": 4.48
+  },
+  {
+    "text": "all the different players in the",
+    "start": 1586.8,
+    "duration": 3.28
+  },
+  {
+    "text": "ecosystem. I think sometimes what",
+    "start": 1588.4,
+    "duration": 4.8
+  },
+  {
+    "text": "happens is that you innovators get so",
+    "start": 1590.08,
+    "duration": 6.4
+  },
+  {
+    "text": "sort of uh you know engrossed in their",
+    "start": 1593.2,
+    "duration": 5.52
+  },
+  {
+    "text": "idea and they become so passionate about",
+    "start": 1596.48,
+    "duration": 5.12
+  },
+  {
+    "text": "it that they forget to work",
+    "start": 1598.72,
+    "duration": 5.36
+  },
+  {
+    "text": "collaboratively with other people in the",
+    "start": 1601.6,
+    "duration": 4.8
+  },
+  {
+    "text": "space and I think that is very important",
+    "start": 1604.08,
+    "duration": 4.16
+  },
+  {
+    "text": "especially when you're talking about",
+    "start": 1606.4,
+    "duration": 4.0
+  },
+  {
+    "text": "sustainability and longevity of your",
+    "start": 1608.24,
+    "duration": 4.48
+  },
+  {
+    "text": "solutions. So those three things I would",
+    "start": 1610.4,
+    "duration": 4.48
+  },
+  {
+    "text": "say are are extremely important. Thank",
+    "start": 1612.72,
+    "duration": 4.16
+  },
+  {
+    "text": "you so much. I think that will be all",
+    "start": 1614.88,
+    "duration": 3.84
+  },
+  {
+    "text": "except if you have any other thing but I",
+    "start": 1616.88,
+    "duration": 4.48
+  },
+  {
+    "text": "think we've been able to explore um I",
+    "start": 1618.72,
+    "duration": 5.32
+  },
+  {
+    "text": "think you you you've brought in like an",
+    "start": 1621.36,
+    "duration": 6.88
+  },
+  {
+    "text": "expert expert view of um of looking into",
+    "start": 1624.04,
+    "duration": 5.96
+  },
+  {
+    "text": "healthcare solutions I mean trying to",
+    "start": 1628.24,
+    "duration": 3.04
+  },
+  {
+    "text": "come up with anything these are the",
+    "start": 1630.0,
+    "duration": 3.84
+  },
+  {
+    "text": "things we should know how to monitor how",
+    "start": 1631.28,
+    "duration": 5.36
+  },
+  {
+    "text": "to you know reach uh limited I mean how",
+    "start": 1633.84,
+    "duration": 5.44
+  },
+  {
+    "text": "to reach remote settings then as someone",
+    "start": 1636.64,
+    "duration": 4.24
+  },
+  {
+    "text": "trying to do something what people",
+    "start": 1639.28,
+    "duration": 2.72
+  },
+  {
+    "text": "should learn the three things they",
+    "start": 1640.88,
+    "duration": 2.08
+  },
+  {
+    "text": "should learn so I think those are like",
+    "start": 1642.0,
+    "duration": 3.76
+  },
+  {
+    "text": "the key summaries that I can take home",
+    "start": 1642.96,
+    "duration": 5.12
+  },
+  {
+    "text": "for myself. I mean I have some ideas as",
+    "start": 1645.76,
+    "duration": 4.56
+  },
+  {
+    "text": "well I want to explore and try to think",
+    "start": 1648.08,
+    "duration": 4.52
+  },
+  {
+    "text": "about. So thank you so much uh fan and",
+    "start": 1650.32,
+    "duration": 5.52
+  },
+  {
+    "text": "um I mean that was good and I enjoyed it",
+    "start": 1652.6,
+    "duration": 6.28
+  },
+  {
+    "text": "and I hope to to hear from you. I will",
+    "start": 1655.84,
+    "duration": 4.4
+  },
+  {
+    "text": "send you a message as well based on what",
+    "start": 1658.88,
+    "duration": 3.24
+  },
+  {
+    "text": "I said and we can continue discussion",
+    "start": 1660.24,
+    "duration": 4.08
+  },
+  {
+    "text": "and and see where we can go with the",
+    "start": 1662.12,
+    "duration": 4.76
+  },
+  {
+    "text": "project. Thank you so much.",
+    "start": 1664.32,
+    "duration": 4.64
+  },
+  {
+    "text": "Sure. Thank you Gabriel for having me",
+    "start": 1666.88,
+    "duration": 7.16
+  },
+  {
+    "text": "and good luck. Okay. Bye.",
+    "start": 1668.96,
+    "duration": 5.08
+  }
+]

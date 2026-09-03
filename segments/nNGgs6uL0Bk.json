@@ -1,0 +1,2652 @@
+[
+  {
+    "text": "Hello there. Uh, welcome to our episode",
+    "start": 13.6,
+    "duration": 5.2
+  },
+  {
+    "text": "today on the medicine podcast. My name",
+    "start": 15.92,
+    "duration": 4.48
+  },
+  {
+    "text": "is Gabriel",
+    "start": 18.8,
+    "duration": 4.32
+  },
+  {
+    "text": "and today as always I have another",
+    "start": 20.4,
+    "duration": 5.76
+  },
+  {
+    "text": "amazing guest me.",
+    "start": 23.12,
+    "duration": 4.88
+  },
+  {
+    "text": "how we connected on LinkedIn for a while",
+    "start": 26.16,
+    "duration": 4.0
+  },
+  {
+    "text": "now seen some of our work follow some of",
+    "start": 28.0,
+    "duration": 5.6
+  },
+  {
+    "text": "our post so I'm really happy to have our",
+    "start": 30.16,
+    "duration": 5.68
+  },
+  {
+    "text": "so good morning Anita",
+    "start": 33.6,
+    "duration": 4.88
+  },
+  {
+    "text": ">> good morning",
+    "start": 35.84,
+    "duration": 3.92
+  },
+  {
+    "text": ">> glad to be here",
+    "start": 38.48,
+    "duration": 3.84
+  },
+  {
+    "text": ">> yeah thank you so before we start the",
+    "start": 39.76,
+    "duration": 6.56
+  },
+  {
+    "text": "questions I would like to read your bio",
+    "start": 42.32,
+    "duration": 5.36
+  },
+  {
+    "text": "is a passionate advocate at the",
+    "start": 46.32,
+    "duration": 2.8
+  },
+  {
+    "text": "intersection of healthcare and",
+    "start": 47.68,
+    "duration": 4.0
+  },
+  {
+    "text": "technology leveraging her skills as a",
+    "start": 49.12,
+    "duration": 6.16
+  },
+  {
+    "text": "website designer and UIUX she is a",
+    "start": 51.68,
+    "duration": 7.04
+  },
+  {
+    "text": "co-founder now and CEO of Code Red, a",
+    "start": 55.28,
+    "duration": 5.92
+  },
+  {
+    "text": "pioneering platform that offers realtime",
+    "start": 58.72,
+    "duration": 5.2
+  },
+  {
+    "text": "updates on hospital bed availability",
+    "start": 61.2,
+    "duration": 5.04
+  },
+  {
+    "text": "during emergencies Nigeria. With a",
+    "start": 63.92,
+    "duration": 4.4
+  },
+  {
+    "text": "mission to revolutionize patient care",
+    "start": 66.24,
+    "duration": 4.0
+  },
+  {
+    "text": "through innovative digital solutions and",
+    "start": 68.32,
+    "duration": 4.48
+  },
+  {
+    "text": "it creative design with strategic",
+    "start": 70.24,
+    "duration": 5.44
+  },
+  {
+    "text": "insight, build usercentric healthcare",
+    "start": 72.8,
+    "duration": 4.8
+  },
+  {
+    "text": "platforms. You still a medical student,",
+    "start": 75.68,
+    "duration": 3.52
+  },
+  {
+    "text": "right?",
+    "start": 77.6,
+    "duration": 2.24
+  },
+  {
+    "text": ">> Yeah.",
+    "start": 79.2,
+    "duration": 2.4
+  },
+  {
+    "text": ">> Oh my I think that's where we should",
+    "start": 79.84,
+    "duration": 4.08
+  },
+  {
+    "text": "even start from. So um I know medical",
+    "start": 81.6,
+    "duration": 5.44
+  },
+  {
+    "text": "school is stressful. know it's a lot to",
+    "start": 83.92,
+    "duration": 5.2
+  },
+  {
+    "text": "the whole clinical posting classes and",
+    "start": 87.04,
+    "duration": 5.04
+  },
+  {
+    "text": "the so why are you I don't want to use",
+    "start": 89.12,
+    "duration": 4.48
+  },
+  {
+    "text": "the word stressing yourself but why are",
+    "start": 92.08,
+    "duration": 6.8
+  },
+  {
+    "text": "you going on this UI exam deck at my job",
+    "start": 93.6,
+    "duration": 6.08
+  },
+  {
+    "text": "yeah",
+    "start": 98.88,
+    "duration": 4.08
+  },
+  {
+    "text": ">> I mean I've always had like a flare for",
+    "start": 99.68,
+    "duration": 8.08
+  },
+  {
+    "text": "computers um from when I was small so",
+    "start": 102.96,
+    "duration": 7.36
+  },
+  {
+    "text": "I just happen to be in medicine I I feel",
+    "start": 107.76,
+    "duration": 4.0
+  },
+  {
+    "text": "like I didn't get enough career",
+    "start": 110.32,
+    "duration": 3.44
+  },
+  {
+    "text": "orientation it's not as if oh I'm not",
+    "start": 111.76,
+    "duration": 3.68
+  },
+  {
+    "text": "flourishing well in medical school I'm",
+    "start": 113.76,
+    "duration": 4.48
+  },
+  {
+    "text": "doing quite well but",
+    "start": 115.44,
+    "duration": 6.8
+  },
+  {
+    "text": "I don't feel yeah I should add that to",
+    "start": 118.24,
+    "duration": 8.24
+  },
+  {
+    "text": "my skill set I've um experienced the",
+    "start": 122.24,
+    "duration": 8.0
+  },
+  {
+    "text": "world of um coding developing and now",
+    "start": 126.48,
+    "duration": 6.08
+  },
+  {
+    "text": "designing so it's something that I'm",
+    "start": 130.24,
+    "duration": 5.76
+  },
+  {
+    "text": "very much very much interested in and I",
+    "start": 132.56,
+    "duration": 6.72
+  },
+  {
+    "text": "just try to see how I could blend um the",
+    "start": 136.0,
+    "duration": 6.24
+  },
+  {
+    "text": "world of tech into medicine so I'm",
+    "start": 139.28,
+    "duration": 5.68
+  },
+  {
+    "text": "hoping that I'm I'm I I'm already doing",
+    "start": 142.24,
+    "duration": 4.32
+  },
+  {
+    "text": "that right now. So, I'm hoping that I'm",
+    "start": 144.96,
+    "duration": 4.16
+  },
+  {
+    "text": "going to get really far with that. So,",
+    "start": 146.56,
+    "duration": 3.12
+  },
+  {
+    "text": "yeah.",
+    "start": 149.12,
+    "duration": 3.12
+  },
+  {
+    "text": ">> What year are you currently in medical",
+    "start": 149.68,
+    "duration": 3.2
+  },
+  {
+    "text": "school?",
+    "start": 152.24,
+    "duration": 2.0
+  },
+  {
+    "text": ">> Fifth year.",
+    "start": 152.88,
+    "duration": 2.16
+  },
+  {
+    "text": ">> Fifth year.",
+    "start": 154.24,
+    "duration": 4.88
+  },
+  {
+    "text": ">> That means you have two years more you",
+    "start": 155.04,
+    "duration": 5.44
+  },
+  {
+    "text": ">> not two years.",
+    "start": 159.12,
+    "duration": 4.72
+  },
+  {
+    "text": ">> One one name.",
+    "start": 160.48,
+    "duration": 5.12
+  },
+  {
+    "text": ">> I don't want to stay longer.",
+    "start": 163.84,
+    "duration": 3.76
+  },
+  {
+    "text": ">> Amen. Yeah. So, one then yoursmanship",
+    "start": 165.6,
+    "duration": 4.32
+  },
+  {
+    "text": "then NYC and then you do. So I mean I",
+    "start": 167.6,
+    "duration": 3.92
+  },
+  {
+    "text": "feel like that makes it possible that",
+    "start": 169.92,
+    "duration": 3.6
+  },
+  {
+    "text": "you have uh so that means you have",
+    "start": 171.52,
+    "duration": 3.84
+  },
+  {
+    "text": "enough time to you know before you even",
+    "start": 173.52,
+    "duration": 3.52
+  },
+  {
+    "text": "graduate you have enough time to become",
+    "start": 175.36,
+    "duration": 4.96
+  },
+  {
+    "text": "so so so so good. So yeah what does it",
+    "start": 177.04,
+    "duration": 5.68
+  },
+  {
+    "text": "mean to be a UIUX so that we even know",
+    "start": 180.32,
+    "duration": 4.56
+  },
+  {
+    "text": "kind of world.",
+    "start": 182.72,
+    "duration": 6.08
+  },
+  {
+    "text": "So to be a UIX designer it's um it means",
+    "start": 184.88,
+    "duration": 7.12
+  },
+  {
+    "text": "that you try to provide solutions that",
+    "start": 188.8,
+    "duration": 6.4
+  },
+  {
+    "text": "you don't think is the solution but and",
+    "start": 192.0,
+    "duration": 6.56
+  },
+  {
+    "text": "that uh you try to solve problems that",
+    "start": 195.2,
+    "duration": 5.2
+  },
+  {
+    "text": "are that of like the users. Do you",
+    "start": 198.56,
+    "duration": 4.08
+  },
+  {
+    "text": "understand? So being a UX designer has",
+    "start": 200.4,
+    "duration": 5.44
+  },
+  {
+    "text": "made me um consider psychology.",
+    "start": 202.64,
+    "duration": 5.6
+  },
+  {
+    "text": "psychology in the sense that um user",
+    "start": 205.84,
+    "duration": 4.56
+  },
+  {
+    "text": "psychology in the market space you try",
+    "start": 208.24,
+    "duration": 5.44
+  },
+  {
+    "text": "to understand oh the market the target",
+    "start": 210.4,
+    "duration": 4.96
+  },
+  {
+    "text": "you're trying to provide a profile",
+    "start": 213.68,
+    "duration": 4.48
+  },
+  {
+    "text": "solutions to. So for me is it's just",
+    "start": 215.36,
+    "duration": 5.6
+  },
+  {
+    "text": "like creating solutions that people",
+    "start": 218.16,
+    "duration": 5.36
+  },
+  {
+    "text": "really need. you're going to consider so",
+    "start": 220.96,
+    "duration": 6.32
+  },
+  {
+    "text": "many factors when you're designing and",
+    "start": 223.52,
+    "duration": 7.2
+  },
+  {
+    "text": "it it kind of made me more open to um",
+    "start": 227.28,
+    "duration": 7.52
+  },
+  {
+    "text": "feedbacks because I mean users are the",
+    "start": 230.72,
+    "duration": 6.72
+  },
+  {
+    "text": "the core of whoever you're designing for",
+    "start": 234.8,
+    "duration": 5.04
+  },
+  {
+    "text": "whatever solution you're providing. So",
+    "start": 237.44,
+    "duration": 5.92
+  },
+  {
+    "text": "that's what it means. So I try to blend",
+    "start": 239.84,
+    "duration": 6.88
+  },
+  {
+    "text": "creating like beautiful interfaces that",
+    "start": 243.36,
+    "duration": 6.56
+  },
+  {
+    "text": "are not just beautiful but try to speak",
+    "start": 246.72,
+    "duration": 6.96
+  },
+  {
+    "text": "to the users. Yeah, that's what it just",
+    "start": 249.92,
+    "duration": 5.76
+  },
+  {
+    "text": "mean to me just creating beautiful",
+    "start": 253.68,
+    "duration": 4.0
+  },
+  {
+    "text": "creative profiling solutions and all of",
+    "start": 255.68,
+    "duration": 2.72
+  },
+  {
+    "text": "that.",
+    "start": 257.68,
+    "duration": 3.28
+  },
+  {
+    "text": ">> Okay. Um I mean how you got into medical",
+    "start": 258.4,
+    "duration": 4.0
+  },
+  {
+    "text": "school? You wrote exams and the like. So",
+    "start": 260.96,
+    "duration": 3.44
+  },
+  {
+    "text": "how did you get into design website",
+    "start": 262.4,
+    "duration": 4.8
+  },
+  {
+    "text": "design and then UIUX where you are more",
+    "start": 264.4,
+    "duration": 4.64
+  },
+  {
+    "text": "specialized? So I would just say that",
+    "start": 267.2,
+    "duration": 3.92
+  },
+  {
+    "text": "was kind of like circumstances in the",
+    "start": 269.04,
+    "duration": 6.08
+  },
+  {
+    "text": "sense that um I think it was 2019 or 20",
+    "start": 271.12,
+    "duration": 6.64
+  },
+  {
+    "text": "2020 the covid year and there was a time",
+    "start": 275.12,
+    "duration": 4.16
+  },
+  {
+    "text": "when there was like a strike the aso",
+    "start": 277.76,
+    "duration": 5.12
+  },
+  {
+    "text": "strike and I mean we had a lot of break",
+    "start": 279.28,
+    "duration": 6.4
+  },
+  {
+    "text": "like we had a long break I think it was",
+    "start": 282.88,
+    "duration": 6.4
+  },
+  {
+    "text": "like up to 9 months if not more than so",
+    "start": 285.68,
+    "duration": 5.2
+  },
+  {
+    "text": "I really wanted to do something with my",
+    "start": 289.28,
+    "duration": 3.28
+  },
+  {
+    "text": "life instead of just sitting at home I'm",
+    "start": 290.88,
+    "duration": 2.88
+  },
+  {
+    "text": "reading textbooks you don't even know",
+    "start": 292.56,
+    "duration": 2.8
+  },
+  {
+    "text": "whether school was going to resume at",
+    "start": 293.76,
+    "duration": 5.36
+  },
+  {
+    "text": "that at that time and I picked up um",
+    "start": 295.36,
+    "duration": 6.08
+  },
+  {
+    "text": "coding. I started learning like the",
+    "start": 299.12,
+    "duration": 6.0
+  },
+  {
+    "text": "front end, the HTML, CSS, JavaScript and",
+    "start": 301.44,
+    "duration": 5.76
+  },
+  {
+    "text": "all those kind of stuff and I found it",
+    "start": 305.12,
+    "duration": 5.04
+  },
+  {
+    "text": "very like intriguing in a sense that",
+    "start": 307.2,
+    "duration": 5.28
+  },
+  {
+    "text": "yes, imagine like spending like coding",
+    "start": 310.16,
+    "duration": 4.88
+  },
+  {
+    "text": "in a language that is not English.",
+    "start": 312.48,
+    "duration": 4.64
+  },
+  {
+    "text": "You're writing a whole bunch of coding",
+    "start": 315.04,
+    "duration": 3.68
+  },
+  {
+    "text": "and",
+    "start": 317.12,
+    "duration": 3.52
+  },
+  {
+    "text": "you you'll be able to like create like",
+    "start": 318.72,
+    "duration": 4.56
+  },
+  {
+    "text": "beautiful website apps. I think I was",
+    "start": 320.64,
+    "duration": 6.48
+  },
+  {
+    "text": "using visual basic then and I took a lot",
+    "start": 323.28,
+    "duration": 5.68
+  },
+  {
+    "text": "of online courses. I found out that this",
+    "start": 327.12,
+    "duration": 3.92
+  },
+  {
+    "text": "is very interesting. So school resumed",
+    "start": 328.96,
+    "duration": 4.16
+  },
+  {
+    "text": "and I was worried that I sure that this",
+    "start": 331.04,
+    "duration": 3.84
+  },
+  {
+    "text": "will not take a call over time like a",
+    "start": 333.12,
+    "duration": 3.68
+  },
+  {
+    "text": "bunch of my time and I was trying to",
+    "start": 334.88,
+    "duration": 5.2
+  },
+  {
+    "text": "restrategize that. I I also wanted to be",
+    "start": 336.8,
+    "duration": 5.12
+  },
+  {
+    "text": "in this space. I wanted to I mean make",
+    "start": 340.08,
+    "duration": 4.56
+  },
+  {
+    "text": "cool cash out of whatever thing I was",
+    "start": 341.92,
+    "duration": 4.96
+  },
+  {
+    "text": "doing then. And at the same time I did",
+    "start": 344.64,
+    "duration": 4.48
+  },
+  {
+    "text": "not want it to distort like my medicine",
+    "start": 346.88,
+    "duration": 4.56
+  },
+  {
+    "text": "career. I still love medicine till now.",
+    "start": 349.12,
+    "duration": 5.2
+  },
+  {
+    "text": "Even though it's is a bit stressful,",
+    "start": 351.44,
+    "duration": 5.68
+  },
+  {
+    "text": "right? So that was it for me. So I",
+    "start": 354.32,
+    "duration": 4.48
+  },
+  {
+    "text": "started looking for things that oh I",
+    "start": 357.12,
+    "duration": 3.12
+  },
+  {
+    "text": "want to still be in the tech space but",
+    "start": 358.8,
+    "duration": 4.48
+  },
+  {
+    "text": "at the same time still do medicine as um",
+    "start": 360.24,
+    "duration": 6.48
+  },
+  {
+    "text": "as a side or as a so that's when I",
+    "start": 363.28,
+    "duration": 6.0
+  },
+  {
+    "text": "picked up UIX designing because I felt",
+    "start": 366.72,
+    "duration": 5.76
+  },
+  {
+    "text": "like oh it's not as technical as being a",
+    "start": 369.28,
+    "duration": 6.24
+  },
+  {
+    "text": "full stack developer you get. So I",
+    "start": 372.48,
+    "duration": 4.96
+  },
+  {
+    "text": "picked that up. is stressful. Sometimes",
+    "start": 375.52,
+    "duration": 3.52
+  },
+  {
+    "text": "you have to you have some design block",
+    "start": 377.44,
+    "duration": 3.44
+  },
+  {
+    "text": "but at the same time I would not spend",
+    "start": 379.04,
+    "duration": 4.8
+  },
+  {
+    "text": "hours trying to debug a code um trying",
+    "start": 380.88,
+    "duration": 4.24
+  },
+  {
+    "text": "to find out oh where's the problem in",
+    "start": 383.84,
+    "duration": 2.64
+  },
+  {
+    "text": "this code and all this kind of stuff. So",
+    "start": 385.12,
+    "duration": 3.68
+  },
+  {
+    "text": "that's how I got into the design space",
+    "start": 386.48,
+    "duration": 3.92
+  },
+  {
+    "text": "basically and ever since then that's",
+    "start": 388.8,
+    "duration": 4.24
+  },
+  {
+    "text": "been rewarding for me.",
+    "start": 390.4,
+    "duration": 6.4
+  },
+  {
+    "text": ">> Yeah like I like the word rewarding.",
+    "start": 393.04,
+    "duration": 7.04
+  },
+  {
+    "text": ">> Okay so now to to code red um that seems",
+    "start": 396.8,
+    "duration": 5.52
+  },
+  {
+    "text": "like an interesting idea. So why code",
+    "start": 400.08,
+    "duration": 4.32
+  },
+  {
+    "text": "and what are you trying to do with codr",
+    "start": 402.32,
+    "duration": 3.84
+  },
+  {
+    "text": "and have you been successful so far?",
+    "start": 404.4,
+    "duration": 4.16
+  },
+  {
+    "text": ">> So why code? So I'll just do like a bit",
+    "start": 406.16,
+    "duration": 7.92
+  },
+  {
+    "text": "of a background story. So um back in",
+    "start": 408.56,
+    "duration": 6.88
+  },
+  {
+    "text": "should I say when I was about to get",
+    "start": 414.08,
+    "duration": 2.88
+  },
+  {
+    "text": "into clinical school when I got into",
+    "start": 415.44,
+    "duration": 4.16
+  },
+  {
+    "text": "clinical school. So over here at um in",
+    "start": 416.96,
+    "duration": 5.44
+  },
+  {
+    "text": "LA is um at 400 level you get into",
+    "start": 419.6,
+    "duration": 5.44
+  },
+  {
+    "text": "clinical school. So I was so fascinated",
+    "start": 422.4,
+    "duration": 5.12
+  },
+  {
+    "text": "by the transition from theoretical",
+    "start": 425.04,
+    "duration": 4.0
+  },
+  {
+    "text": "knowledge. I mean reading the box of",
+    "start": 427.52,
+    "duration": 4.0
+  },
+  {
+    "text": "test books to having like hands on",
+    "start": 429.04,
+    "duration": 4.08
+  },
+  {
+    "text": "practical experience. I mean dealing",
+    "start": 431.52,
+    "duration": 4.08
+  },
+  {
+    "text": "with patients and all this kind of stuff",
+    "start": 433.12,
+    "duration": 4.88
+  },
+  {
+    "text": "and the emergency room became my home.",
+    "start": 435.6,
+    "duration": 3.92
+  },
+  {
+    "text": "The accident and emergency unit of",
+    "start": 438.0,
+    "duration": 4.56
+  },
+  {
+    "text": "remote here and I realized that I",
+    "start": 439.52,
+    "duration": 5.6
+  },
+  {
+    "text": "started spending time here even at my",
+    "start": 442.56,
+    "duration": 4.72
+  },
+  {
+    "text": "spare time I come here I try to get",
+    "start": 445.12,
+    "duration": 4.32
+  },
+  {
+    "text": "hands-on experience. I was fascinated by",
+    "start": 447.28,
+    "duration": 4.4
+  },
+  {
+    "text": "the number of cases medical cases I",
+    "start": 449.44,
+    "duration": 4.8
+  },
+  {
+    "text": "could see and solve. So when I come to",
+    "start": 451.68,
+    "duration": 5.2
+  },
+  {
+    "text": "that and emergency unit on I try to stay",
+    "start": 454.24,
+    "duration": 5.2
+  },
+  {
+    "text": "at the triage. So for non-medical folks",
+    "start": 456.88,
+    "duration": 5.04
+  },
+  {
+    "text": "the triage is where we get to receive",
+    "start": 459.44,
+    "duration": 4.8
+  },
+  {
+    "text": "patients and",
+    "start": 461.92,
+    "duration": 3.84
+  },
+  {
+    "text": "we try to put patient in their",
+    "start": 464.24,
+    "duration": 2.88
+  },
+  {
+    "text": "respective departments. For example the",
+    "start": 465.76,
+    "duration": 2.72
+  },
+  {
+    "text": "patient comes in you try to assess the",
+    "start": 467.12,
+    "duration": 3.76
+  },
+  {
+    "text": "case as doctors or medical professional.",
+    "start": 468.48,
+    "duration": 4.32
+  },
+  {
+    "text": "You say oh this is a surgery case or",
+    "start": 470.88,
+    "duration": 4.4
+  },
+  {
+    "text": "this is a medical case or an OMG case.",
+    "start": 472.8,
+    "duration": 4.64
+  },
+  {
+    "text": "So what that meant for me is I get to",
+    "start": 475.28,
+    "duration": 5.04
+  },
+  {
+    "text": "experience patient as they come in to",
+    "start": 477.44,
+    "duration": 4.48
+  },
+  {
+    "text": "the hospital. you're at the forefront.",
+    "start": 480.32,
+    "duration": 3.2
+  },
+  {
+    "text": "Yeah. Yeah. You're the one at the",
+    "start": 481.92,
+    "duration": 2.72
+  },
+  {
+    "text": "forefront. You're expressing them.",
+    "start": 483.52,
+    "duration": 3.52
+  },
+  {
+    "text": "You're expressing their frustrations. So",
+    "start": 484.64,
+    "duration": 4.8
+  },
+  {
+    "text": "when they come, you see that um they",
+    "start": 487.04,
+    "duration": 5.44
+  },
+  {
+    "text": "arrive and they complain um um about how",
+    "start": 489.44,
+    "duration": 4.96
+  },
+  {
+    "text": "they have been to so many hospitals",
+    "start": 492.48,
+    "duration": 4.08
+  },
+  {
+    "text": "before arriving there. Some of them cry",
+    "start": 494.4,
+    "duration": 4.24
+  },
+  {
+    "text": "and beg you because they feel like oh",
+    "start": 496.56,
+    "duration": 4.56
+  },
+  {
+    "text": "yeah like this is the last resort and",
+    "start": 498.64,
+    "duration": 4.08
+  },
+  {
+    "text": "most of the time you find out that oh",
+    "start": 501.12,
+    "duration": 3.28
+  },
+  {
+    "text": "there are no bed spaces and they are in",
+    "start": 502.72,
+    "duration": 3.68
+  },
+  {
+    "text": "an emergency. And as medical",
+    "start": 504.4,
+    "duration": 4.16
+  },
+  {
+    "text": "professional we try to like um",
+    "start": 506.4,
+    "duration": 3.36
+  },
+  {
+    "text": "communicate back to them and tell them",
+    "start": 508.56,
+    "duration": 3.2
+  },
+  {
+    "text": "that oh why don't they try this so so",
+    "start": 509.76,
+    "duration": 4.4
+  },
+  {
+    "text": "hospital that was like a kind of a blind",
+    "start": 511.76,
+    "duration": 4.48
+  },
+  {
+    "text": "referral I mean if they get to that",
+    "start": 514.16,
+    "duration": 3.36
+  },
+  {
+    "text": "hospital what's the guarantee that oh",
+    "start": 516.24,
+    "duration": 3.28
+  },
+  {
+    "text": "that hospital also have like a bed space",
+    "start": 517.52,
+    "duration": 4.32
+  },
+  {
+    "text": "do you understand so it got bad that",
+    "start": 519.52,
+    "duration": 4.72
+  },
+  {
+    "text": "quite a number of times that they had to",
+    "start": 521.84,
+    "duration": 4.64
+  },
+  {
+    "text": "beg in actuality when there was no help",
+    "start": 524.24,
+    "duration": 4.56
+  },
+  {
+    "text": "at that point there was nothing that",
+    "start": 526.48,
+    "duration": 4.88
+  },
+  {
+    "text": "there was nothing that could be done so",
+    "start": 528.8,
+    "duration": 4.24
+  },
+  {
+    "text": "um",
+    "start": 531.36,
+    "duration": 4.72
+  },
+  {
+    "text": "um in all of this Um myself and my",
+    "start": 533.04,
+    "duration": 4.56
+  },
+  {
+    "text": "co-founder",
+    "start": 536.08,
+    "duration": 3.84
+  },
+  {
+    "text": "Feder we identified that there's a huge",
+    "start": 537.6,
+    "duration": 5.92
+  },
+  {
+    "text": "communication gap not just between us as",
+    "start": 539.92,
+    "duration": 5.52
+  },
+  {
+    "text": "medical professional and the patient or",
+    "start": 543.52,
+    "duration": 4.4
+  },
+  {
+    "text": "between healthcare facilities but also",
+    "start": 545.44,
+    "duration": 4.4
+  },
+  {
+    "text": "between um the emergency seekers the",
+    "start": 547.92,
+    "duration": 4.48
+  },
+  {
+    "text": "hospitals and even the paramedics and we",
+    "start": 549.84,
+    "duration": 5.2
+  },
+  {
+    "text": "felt that oh we could be able to like",
+    "start": 552.4,
+    "duration": 5.84
+  },
+  {
+    "text": "use technology in sense that we could be",
+    "start": 555.04,
+    "duration": 5.36
+  },
+  {
+    "text": "able to use code red to bridge this",
+    "start": 558.24,
+    "duration": 5.68
+  },
+  {
+    "text": "communication gap. So yeah, that's how",
+    "start": 560.4,
+    "duration": 5.6
+  },
+  {
+    "text": "Code Red came about.",
+    "start": 563.92,
+    "duration": 4.56
+  },
+  {
+    "text": ">> Okay. So um I mean quite interesting.",
+    "start": 566.0,
+    "duration": 5.2
+  },
+  {
+    "text": "Very interesting. But if you're going to",
+    "start": 568.48,
+    "duration": 6.0
+  },
+  {
+    "text": "maybe talk to an investor or like what",
+    "start": 571.2,
+    "duration": 6.64
+  },
+  {
+    "text": "will you describe as your like main USB",
+    "start": 574.48,
+    "duration": 6.4
+  },
+  {
+    "text": "terms of the core offerings?",
+    "start": 577.84,
+    "duration": 6.08
+  },
+  {
+    "text": ">> I would say the main USB would be the",
+    "start": 580.88,
+    "duration": 4.96
+  },
+  {
+    "text": "fact that we provide the real time",
+    "start": 583.92,
+    "duration": 4.32
+  },
+  {
+    "text": "updates. The current technology we're",
+    "start": 585.84,
+    "duration": 4.0
+  },
+  {
+    "text": "using now is the kind of yeah we're",
+    "start": 588.24,
+    "duration": 3.2
+  },
+  {
+    "text": "using real time update but we're",
+    "start": 589.84,
+    "duration": 5.36
+  },
+  {
+    "text": "leveraging on humans to provide that",
+    "start": 591.44,
+    "duration": 6.08
+  },
+  {
+    "text": "updates and also assisted technologies",
+    "start": 595.2,
+    "duration": 4.16
+  },
+  {
+    "text": "like reminders and all those kind of",
+    "start": 597.52,
+    "duration": 3.76
+  },
+  {
+    "text": "stuff and also on the move we're also",
+    "start": 599.36,
+    "duration": 3.68
+  },
+  {
+    "text": "integrating AI that can be able to",
+    "start": 601.28,
+    "duration": 3.92
+  },
+  {
+    "text": "provide um real time updates. So to me I",
+    "start": 603.04,
+    "duration": 3.92
+  },
+  {
+    "text": "would sell the real time update that we",
+    "start": 605.2,
+    "duration": 3.36
+  },
+  {
+    "text": "provide to emergency that oh there's a",
+    "start": 606.96,
+    "duration": 3.92
+  },
+  {
+    "text": "better place at the hospital and also",
+    "start": 608.56,
+    "duration": 4.8
+  },
+  {
+    "text": "like the fact that they have some kind",
+    "start": 610.88,
+    "duration": 4.8
+  },
+  {
+    "text": "of integrative function like the map.",
+    "start": 613.36,
+    "duration": 3.76
+  },
+  {
+    "text": "Yes, you are able to check that oh",
+    "start": 615.68,
+    "duration": 3.12
+  },
+  {
+    "text": "there's a best place in this hospital",
+    "start": 617.12,
+    "duration": 3.52
+  },
+  {
+    "text": "how you are going to go there and one of",
+    "start": 618.8,
+    "duration": 3.68
+  },
+  {
+    "text": "our strong selling point would be like",
+    "start": 620.64,
+    "duration": 4.08
+  },
+  {
+    "text": "the search prediction map and that's",
+    "start": 622.48,
+    "duration": 5.76
+  },
+  {
+    "text": "like infiltrate AI to we're able to like",
+    "start": 624.72,
+    "duration": 5.44
+  },
+  {
+    "text": "provide like predictive analysis based",
+    "start": 628.24,
+    "duration": 5.2
+  },
+  {
+    "text": "on like historical and real time updates",
+    "start": 630.16,
+    "duration": 6.16
+  },
+  {
+    "text": "or activity sorry to say based on what",
+    "start": 633.44,
+    "duration": 4.72
+  },
+  {
+    "text": "we see on our app or based on what we",
+    "start": 636.32,
+    "duration": 4.48
+  },
+  {
+    "text": "gather from outside um our application",
+    "start": 638.16,
+    "duration": 5.76
+  },
+  {
+    "text": "like a social media platform and we to",
+    "start": 640.8,
+    "duration": 5.36
+  },
+  {
+    "text": "feed that in into like the hospital so",
+    "start": 643.92,
+    "duration": 3.76
+  },
+  {
+    "text": "that can be able to make informed",
+    "start": 646.16,
+    "duration": 5.12
+  },
+  {
+    "text": "datadriven decisions as to when they can",
+    "start": 647.68,
+    "duration": 5.52
+  },
+  {
+    "text": "mobilize resources. For example, I was",
+    "start": 651.28,
+    "duration": 6.72
+  },
+  {
+    "text": "speaking we've spoken to like over um",
+    "start": 653.2,
+    "duration": 6.56
+  },
+  {
+    "text": "states some stakeholders in different",
+    "start": 658.0,
+    "duration": 4.0
+  },
+  {
+    "text": "hospitals and one of the pain point that",
+    "start": 659.76,
+    "duration": 4.16
+  },
+  {
+    "text": "we we've been able to highlight is the",
+    "start": 662.0,
+    "duration": 4.64
+  },
+  {
+    "text": "fact that uh they don't know they come",
+    "start": 663.92,
+    "duration": 4.24
+  },
+  {
+    "text": "to the emergency room and most of the",
+    "start": 666.64,
+    "duration": 3.52
+  },
+  {
+    "text": "time they have to like call doctors to",
+    "start": 668.16,
+    "duration": 3.36
+  },
+  {
+    "text": "come on board because of the workload",
+    "start": 670.16,
+    "duration": 3.76
+  },
+  {
+    "text": "that they see. So providing them with",
+    "start": 671.52,
+    "duration": 4.24
+  },
+  {
+    "text": "like a such prediction map where they",
+    "start": 673.92,
+    "duration": 3.28
+  },
+  {
+    "text": "can be able to make make like a",
+    "start": 675.76,
+    "duration": 3.6
+  },
+  {
+    "text": "predictive analysis we able to like",
+    "start": 677.2,
+    "duration": 4.64
+  },
+  {
+    "text": "solve that problem um in respective",
+    "start": 679.36,
+    "duration": 5.6
+  },
+  {
+    "text": "healthcare facilities. So yeah",
+    "start": 681.84,
+    "duration": 4.88
+  },
+  {
+    "text": ">> so I mean let's let's talk about a",
+    "start": 684.96,
+    "duration": 3.28
+  },
+  {
+    "text": "little bit of work life balance because",
+    "start": 686.72,
+    "duration": 4.16
+  },
+  {
+    "text": "I know you made a student a founder",
+    "start": 688.24,
+    "duration": 5.68
+  },
+  {
+    "text": "yourself trying to make code cards.",
+    "start": 690.88,
+    "duration": 7.24
+  },
+  {
+    "text": ">> How do you survive? How do you thrive?",
+    "start": 693.92,
+    "duration": 4.2
+  },
+  {
+    "text": "But I would say like one thing that",
+    "start": 698.96,
+    "duration": 6.32
+  },
+  {
+    "text": "helped me is the fact that I built like",
+    "start": 700.72,
+    "duration": 6.32
+  },
+  {
+    "text": "a really good foundation in my",
+    "start": 705.28,
+    "duration": 4.16
+  },
+  {
+    "text": "preclinicals. Do you understand? So now",
+    "start": 707.04,
+    "duration": 4.16
+  },
+  {
+    "text": "that I'm in clinical is not like much of",
+    "start": 709.44,
+    "duration": 3.44
+  },
+  {
+    "text": "a struggle for me. Yes, it's still very",
+    "start": 711.2,
+    "duration": 6.08
+  },
+  {
+    "text": "hard but I don't have to like um read so",
+    "start": 712.88,
+    "duration": 7.28
+  },
+  {
+    "text": "much because yeah like my level three",
+    "start": 717.28,
+    "duration": 4.24
+  },
+  {
+    "text": "level I was able to like I was not",
+    "start": 720.16,
+    "duration": 3.28
+  },
+  {
+    "text": "really doing anything at that at then.",
+    "start": 721.52,
+    "duration": 3.52
+  },
+  {
+    "text": "So I was able to read gain enough",
+    "start": 723.44,
+    "duration": 3.2
+  },
+  {
+    "text": "knowledge. So now when I see clinical I",
+    "start": 725.04,
+    "duration": 3.2
+  },
+  {
+    "text": "don't have to go back to the textbook as",
+    "start": 726.64,
+    "duration": 4.48
+  },
+  {
+    "text": "much and I just oh try to apply what",
+    "start": 728.24,
+    "duration": 6.8
+  },
+  {
+    "text": "I've learned or what I read very then to",
+    "start": 731.12,
+    "duration": 6.56
+  },
+  {
+    "text": "what I am seeing now I mean the patient",
+    "start": 735.04,
+    "duration": 4.56
+  },
+  {
+    "text": "and all this kind of stuff so a work",
+    "start": 737.68,
+    "duration": 4.64
+  },
+  {
+    "text": "life balance so most people say that oh",
+    "start": 739.6,
+    "duration": 4.64
+  },
+  {
+    "text": "one part will suffer it do you",
+    "start": 742.32,
+    "duration": 4.88
+  },
+  {
+    "text": "understand so presently I would say is",
+    "start": 744.24,
+    "duration": 6.0
+  },
+  {
+    "text": "my um my job as a UIX designer is",
+    "start": 747.2,
+    "duration": 4.4
+  },
+  {
+    "text": "suffering because I'm trying to like",
+    "start": 750.24,
+    "duration": 2.88
+  },
+  {
+    "text": "focus",
+    "start": 751.6,
+    "duration": 3.28
+  },
+  {
+    "text": "I don't want to fail please so I'm",
+    "start": 753.12,
+    "duration": 3.52
+  },
+  {
+    "text": "trying to focus on the workload I have",
+    "start": 754.88,
+    "duration": 2.96
+  },
+  {
+    "text": "in front of me in terms of like",
+    "start": 756.64,
+    "duration": 4.8
+  },
+  {
+    "text": "academics uh here at the moment. So you",
+    "start": 757.84,
+    "duration": 5.68
+  },
+  {
+    "text": "just have to like it will not be like a",
+    "start": 761.44,
+    "duration": 4.56
+  },
+  {
+    "text": "constant fraction in the sense that oh",
+    "start": 763.52,
+    "duration": 5.04
+  },
+  {
+    "text": "I'm giving 50% to this 50% to that. So",
+    "start": 766.0,
+    "duration": 4.64
+  },
+  {
+    "text": "sometimes you have to change it. You",
+    "start": 768.56,
+    "duration": 4.96
+  },
+  {
+    "text": "should look at the um certain period you",
+    "start": 770.64,
+    "duration": 4.96
+  },
+  {
+    "text": "know that oh at this point in time I'll",
+    "start": 773.52,
+    "duration": 3.84
+  },
+  {
+    "text": "be writing exams at this point in time",
+    "start": 775.6,
+    "duration": 3.68
+  },
+  {
+    "text": "this this course is might might be hard.",
+    "start": 777.36,
+    "duration": 4.0
+  },
+  {
+    "text": "So if I don't give it my all at this",
+    "start": 779.28,
+    "duration": 4.48
+  },
+  {
+    "text": "this certain point in time I might fail",
+    "start": 781.36,
+    "duration": 4.16
+  },
+  {
+    "text": "and all those kind of stuff. So we just",
+    "start": 783.76,
+    "duration": 4.88
+  },
+  {
+    "text": "have to put that aside and bring the",
+    "start": 785.52,
+    "duration": 6.4
+  },
+  {
+    "text": "rest of um that's very important.",
+    "start": 788.64,
+    "duration": 6.24
+  },
+  {
+    "text": ">> Okay. Okay. Now let's talk about AI",
+    "start": 791.92,
+    "duration": 6.96
+  },
+  {
+    "text": "because I mean AI is",
+    "start": 794.88,
+    "duration": 6.48
+  },
+  {
+    "text": ">> so now how how are you integrating AI",
+    "start": 798.88,
+    "duration": 5.52
+  },
+  {
+    "text": "into what you're doing at red and also",
+    "start": 801.36,
+    "duration": 8.24
+  },
+  {
+    "text": "your UI. So AI I mean AI is moving so so",
+    "start": 804.4,
+    "duration": 7.68
+  },
+  {
+    "text": "fast. I love I love speaking about",
+    "start": 809.6,
+    "duration": 4.72
+  },
+  {
+    "text": "artificial intelligence and how it's",
+    "start": 812.08,
+    "duration": 4.88
+  },
+  {
+    "text": "encroaching into different of I mean",
+    "start": 814.32,
+    "duration": 5.76
+  },
+  {
+    "text": "healthcare and beyond.",
+    "start": 816.96,
+    "duration": 6.24
+  },
+  {
+    "text": "So how we integrating AI into um um code",
+    "start": 820.08,
+    "duration": 5.68
+  },
+  {
+    "text": "red I would say I spoke about the search",
+    "start": 823.2,
+    "duration": 5.6
+  },
+  {
+    "text": "prediction map the predictive analysis",
+    "start": 825.76,
+    "duration": 6.88
+  },
+  {
+    "text": "how we are able to um provide insight",
+    "start": 828.8,
+    "duration": 7.04
+  },
+  {
+    "text": "based on historical trends and what we",
+    "start": 832.64,
+    "duration": 5.44
+  },
+  {
+    "text": "see um presently the activities that we",
+    "start": 835.84,
+    "duration": 5.2
+  },
+  {
+    "text": "see presently on our web application. So",
+    "start": 838.08,
+    "duration": 4.56
+  },
+  {
+    "text": "I think that was one of the strong",
+    "start": 841.04,
+    "duration": 4.56
+  },
+  {
+    "text": "points or the strong the part where AI",
+    "start": 842.64,
+    "duration": 6.08
+  },
+  {
+    "text": "is the core of our solution and each day",
+    "start": 845.6,
+    "duration": 5.2
+  },
+  {
+    "text": "we're trying to work at the back end to",
+    "start": 848.72,
+    "duration": 4.48
+  },
+  {
+    "text": "bring that into actualization. So yeah",
+    "start": 850.8,
+    "duration": 6.72
+  },
+  {
+    "text": "that is the main point or the main c.",
+    "start": 853.2,
+    "duration": 6.64
+  },
+  {
+    "text": "Okay, let's talk about um your",
+    "start": 857.52,
+    "duration": 4.24
+  },
+  {
+    "text": "motivation. I mean, of course, you have",
+    "start": 859.84,
+    "duration": 3.92
+  },
+  {
+    "text": "a lot of mentees. I believe if not,",
+    "start": 861.76,
+    "duration": 4.64
+  },
+  {
+    "text": "maybe this video will make when you post",
+    "start": 863.76,
+    "duration": 4.56
+  },
+  {
+    "text": "it. But yeah, what would be your advice",
+    "start": 866.4,
+    "duration": 3.6
+  },
+  {
+    "text": "to someone that want to you know do",
+    "start": 868.32,
+    "duration": 3.6
+  },
+  {
+    "text": "things like",
+    "start": 870.0,
+    "duration": 4.16
+  },
+  {
+    "text": "while while still in school they want do",
+    "start": 871.92,
+    "duration": 6.88
+  },
+  {
+    "text": "this they want to be found",
+    "start": 874.16,
+    "duration": 6.96
+  },
+  {
+    "text": "cash and they're doing something maybe",
+    "start": 878.8,
+    "duration": 4.8
+  },
+  {
+    "text": "not even medicine maybe something else",
+    "start": 881.12,
+    "duration": 4.56
+  },
+  {
+    "text": "they're studying very very",
+    "start": 883.6,
+    "duration": 6.24
+  },
+  {
+    "text": ">> so I would start with um",
+    "start": 885.68,
+    "duration": 5.76
+  },
+  {
+    "text": "at the back of your mind we're talking",
+    "start": 889.84,
+    "duration": 3.84
+  },
+  {
+    "text": "about work life balance and it might get",
+    "start": 891.44,
+    "duration": 4.24
+  },
+  {
+    "text": "frustrating and especially if you are",
+    "start": 893.68,
+    "duration": 5.04
+  },
+  {
+    "text": "the head or if you're the head of the",
+    "start": 895.68,
+    "duration": 5.2
+  },
+  {
+    "text": "team, it might get really you might",
+    "start": 898.72,
+    "duration": 4.96
+  },
+  {
+    "text": "learn a lot from handling different",
+    "start": 900.88,
+    "duration": 4.4
+  },
+  {
+    "text": "personalities or handling different",
+    "start": 903.68,
+    "duration": 4.48
+  },
+  {
+    "text": "departments in your um organization or",
+    "start": 905.28,
+    "duration": 5.68
+  },
+  {
+    "text": "your startup in quotes. So I would say",
+    "start": 908.16,
+    "duration": 5.04
+  },
+  {
+    "text": "when building a solution you have to",
+    "start": 910.96,
+    "duration": 4.08
+  },
+  {
+    "text": "bring on board people that share the",
+    "start": 913.2,
+    "duration": 5.6
+  },
+  {
+    "text": "same um idea with you and I'm very",
+    "start": 915.04,
+    "duration": 5.2
+  },
+  {
+    "text": "fortunate in the sense that I have like",
+    "start": 918.8,
+    "duration": 4.64
+  },
+  {
+    "text": "a co-ounder doing and she's very",
+    "start": 920.24,
+    "duration": 5.44
+  },
+  {
+    "text": "proactive. She shares the same ideas,",
+    "start": 923.44,
+    "duration": 4.56
+  },
+  {
+    "text": "she shares the same um um pain point",
+    "start": 925.68,
+    "duration": 4.56
+  },
+  {
+    "text": "with me as regards and providing",
+    "start": 928.0,
+    "duration": 5.6
+  },
+  {
+    "text": "solution with code red. So bring unfound",
+    "start": 930.24,
+    "duration": 7.12
+  },
+  {
+    "text": "and bring on people that share the same",
+    "start": 933.6,
+    "duration": 6.4
+  },
+  {
+    "text": "how should I put it story with you or",
+    "start": 937.36,
+    "duration": 4.56
+  },
+  {
+    "text": "the same idea or the same painoint or",
+    "start": 940.0,
+    "duration": 4.08
+  },
+  {
+    "text": "see the same problem in whatever field",
+    "start": 941.92,
+    "duration": 3.92
+  },
+  {
+    "text": "you're trying to solve. Don't bring on",
+    "start": 944.08,
+    "duration": 3.84
+  },
+  {
+    "text": "people because oh you say ah this is my",
+    "start": 945.84,
+    "duration": 3.84
+  },
+  {
+    "text": "friend. You might see yourself engaging",
+    "start": 947.92,
+    "duration": 4.16
+  },
+  {
+    "text": "with people that are strangers. So bring",
+    "start": 949.68,
+    "duration": 4.88
+  },
+  {
+    "text": "on people that you know that oh this",
+    "start": 952.08,
+    "duration": 4.4
+  },
+  {
+    "text": "person will be of help this person will",
+    "start": 954.56,
+    "duration": 4.48
+  },
+  {
+    "text": "be able to provide um solution will be",
+    "start": 956.48,
+    "duration": 5.68
+  },
+  {
+    "text": "able to um carry the idea as their own",
+    "start": 959.04,
+    "duration": 4.8
+  },
+  {
+    "text": "because it is actually their own as they",
+    "start": 962.16,
+    "duration": 4.16
+  },
+  {
+    "text": "come into the team and if you're",
+    "start": 963.84,
+    "duration": 4.72
+  },
+  {
+    "text": "providing solution in health tech or",
+    "start": 966.32,
+    "duration": 3.68
+  },
+  {
+    "text": "healthcare you should be able to prepare",
+    "start": 968.56,
+    "duration": 3.92
+  },
+  {
+    "text": "your mind for the fact in fact that data",
+    "start": 970.0,
+    "duration": 4.88
+  },
+  {
+    "text": "is fragmented. So you have a lot of",
+    "start": 972.48,
+    "duration": 4.88
+  },
+  {
+    "text": "issues with the markets in the gap or",
+    "start": 974.88,
+    "duration": 4.08
+  },
+  {
+    "text": "the gap in the market. you want to prove",
+    "start": 977.36,
+    "duration": 3.36
+  },
+  {
+    "text": "that oh there's actually a gap in the",
+    "start": 978.96,
+    "duration": 4.48
+  },
+  {
+    "text": "market by doing like a market research",
+    "start": 980.72,
+    "duration": 6.48
+  },
+  {
+    "text": "um all those kind of business",
+    "start": 983.44,
+    "duration": 6.64
+  },
+  {
+    "text": "the business world. So the data",
+    "start": 987.2,
+    "duration": 4.48
+  },
+  {
+    "text": "especially in our country is very",
+    "start": 990.08,
+    "duration": 3.6
+  },
+  {
+    "text": "fragmented. So you might get frustrated",
+    "start": 991.68,
+    "duration": 3.52
+  },
+  {
+    "text": "when you're trying to do your research",
+    "start": 993.68,
+    "duration": 3.44
+  },
+  {
+    "text": "and prove to certain investors or",
+    "start": 995.2,
+    "duration": 3.52
+  },
+  {
+    "text": "whoever you're pitching to that oh this",
+    "start": 997.12,
+    "duration": 5.36
+  },
+  {
+    "text": "is actually a problem because if um you",
+    "start": 998.72,
+    "duration": 6.24
+  },
+  {
+    "text": "start I mean providing like a real like",
+    "start": 1002.48,
+    "duration": 4.72
+  },
+  {
+    "text": "experience that oh this is a problem. It",
+    "start": 1004.96,
+    "duration": 5.04
+  },
+  {
+    "text": "was not until few months back that we",
+    "start": 1007.2,
+    "duration": 4.96
+  },
+  {
+    "text": "able to prove that",
+    "start": 1010.0,
+    "duration": 4.96
+  },
+  {
+    "text": "oh that the sol the problem that was",
+    "start": 1012.16,
+    "duration": 5.68
+  },
+  {
+    "text": "trying to solve with code red is like a",
+    "start": 1014.96,
+    "duration": 5.04
+  },
+  {
+    "text": "huge gap because people we saw people",
+    "start": 1017.84,
+    "duration": 5.12
+  },
+  {
+    "text": "testifying to the fact that um the",
+    "start": 1020.0,
+    "duration": 5.12
+  },
+  {
+    "text": "emergency room there are no bed space",
+    "start": 1022.96,
+    "duration": 3.76
+  },
+  {
+    "text": "the time that it takes them to move from",
+    "start": 1025.12,
+    "duration": 4.0
+  },
+  {
+    "text": "one hospital to another and with the",
+    "start": 1026.72,
+    "duration": 4.16
+  },
+  {
+    "text": "very unfortunate situation that happened",
+    "start": 1029.12,
+    "duration": 5.6
+  },
+  {
+    "text": "with this um I think the CTO of Bomba",
+    "start": 1030.88,
+    "duration": 5.28
+  },
+  {
+    "text": "um I don't know whether I heard about",
+    "start": 1034.72,
+    "duration": 3.44
+  },
+  {
+    "text": "that I we saw people on Twitter trying",
+    "start": 1036.16,
+    "duration": 5.68
+  },
+  {
+    "text": "to like express their pain points of how",
+    "start": 1038.16,
+    "duration": 7.6
+  },
+  {
+    "text": "they carried um the um guy. So rest in",
+    "start": 1041.84,
+    "duration": 6.56
+  },
+  {
+    "text": "peace to different hospitals and all",
+    "start": 1045.76,
+    "duration": 5.52
+  },
+  {
+    "text": "this kind of stuff. We we we took I mean",
+    "start": 1048.4,
+    "duration": 7.04
+  },
+  {
+    "text": "we took um we leverage that um situation",
+    "start": 1051.28,
+    "duration": 6.16
+  },
+  {
+    "text": "because we said oh this is actually a",
+    "start": 1055.44,
+    "duration": 5.84
+  },
+  {
+    "text": "problem and yeah I think this are the",
+    "start": 1057.44,
+    "duration": 7.28
+  },
+  {
+    "text": "two advice that I would give um anyone",
+    "start": 1061.28,
+    "duration": 6.08
+  },
+  {
+    "text": "that's trying to venture into",
+    "start": 1064.72,
+    "duration": 4.56
+  },
+  {
+    "text": ">> being",
+    "start": 1067.36,
+    "duration": 4.96
+  },
+  {
+    "text": "um I understand point I think I I had",
+    "start": 1069.28,
+    "duration": 4.88
+  },
+  {
+    "text": "the story as well then it was so sad I",
+    "start": 1072.32,
+    "duration": 3.76
+  },
+  {
+    "text": "didn't I didn't hear the at time it",
+    "start": 1074.16,
+    "duration": 4.88
+  },
+  {
+    "text": "happened was later on when I",
+    "start": 1076.08,
+    "duration": 5.6
+  },
+  {
+    "text": "starting to appear. So",
+    "start": 1079.04,
+    "duration": 5.12
+  },
+  {
+    "text": ">> yeah, it is very sad.",
+    "start": 1081.68,
+    "duration": 4.72
+  },
+  {
+    "text": ">> Anyways, um I mean this will be my last",
+    "start": 1084.16,
+    "duration": 5.04
+  },
+  {
+    "text": "question or maybe second to the last. So",
+    "start": 1086.4,
+    "duration": 5.6
+  },
+  {
+    "text": "what should we expect from Anita? The",
+    "start": 1089.2,
+    "duration": 4.72
+  },
+  {
+    "text": "ones you can share because I know I mean",
+    "start": 1092.0,
+    "duration": 4.8
+  },
+  {
+    "text": "you quite ambitious which is very good.",
+    "start": 1093.92,
+    "duration": 5.92
+  },
+  {
+    "text": "Um what what are the things we should",
+    "start": 1096.8,
+    "duration": 5.68
+  },
+  {
+    "text": "expect from you in the coming years from",
+    "start": 1099.84,
+    "duration": 7.36
+  },
+  {
+    "text": "and from either your medical side and",
+    "start": 1102.48,
+    "duration": 10.24
+  },
+  {
+    "text": "from your design side then follow you I",
+    "start": 1107.2,
+    "duration": 7.84
+  },
+  {
+    "text": "mean whatever you need that because",
+    "start": 1112.72,
+    "duration": 4.32
+  },
+  {
+    "text": "don't know where this video will get.",
+    "start": 1115.04,
+    "duration": 4.24
+  },
+  {
+    "text": ">> Oh yeah.",
+    "start": 1117.04,
+    "duration": 5.36
+  },
+  {
+    "text": "So what we're expecting from Kudret is",
+    "start": 1119.28,
+    "duration": 5.84
+  },
+  {
+    "text": "so we're at the moment we're trying to",
+    "start": 1122.4,
+    "duration": 4.56
+  },
+  {
+    "text": "get the feature out there like in",
+    "start": 1125.12,
+    "duration": 5.04
+  },
+  {
+    "text": "stages. So yeah we're putting our USB at",
+    "start": 1126.96,
+    "duration": 6.72
+  },
+  {
+    "text": "the front of it and um trying to sell it",
+    "start": 1130.16,
+    "duration": 6.56
+  },
+  {
+    "text": "as quick as possible to our users which",
+    "start": 1133.68,
+    "duration": 5.84
+  },
+  {
+    "text": "are the emergency seekers the hospitals",
+    "start": 1136.72,
+    "duration": 4.56
+  },
+  {
+    "text": "and",
+    "start": 1139.52,
+    "duration": 3.76
+  },
+  {
+    "text": "other people the stakeholders as the",
+    "start": 1141.28,
+    "duration": 3.36
+  },
+  {
+    "text": "case may be. So presently we are",
+    "start": 1143.28,
+    "duration": 3.44
+  },
+  {
+    "text": "currently doing doing our on boarding",
+    "start": 1144.64,
+    "duration": 3.92
+  },
+  {
+    "text": "process as booth. So what you would",
+    "start": 1146.72,
+    "duration": 4.8
+  },
+  {
+    "text": "expect from code red would be expanding",
+    "start": 1148.56,
+    "duration": 5.44
+  },
+  {
+    "text": "into the market. We we are trying to",
+    "start": 1151.52,
+    "duration": 5.2
+  },
+  {
+    "text": "hammer on that and also trying to reach",
+    "start": 1154.0,
+    "duration": 5.84
+  },
+  {
+    "text": "out to population that might seem like",
+    "start": 1156.72,
+    "duration": 5.68
+  },
+  {
+    "text": "non-inclusive in the sense that yeah",
+    "start": 1159.84,
+    "duration": 4.64
+  },
+  {
+    "text": "there a lot of cuz the core of our",
+    "start": 1162.4,
+    "duration": 4.16
+  },
+  {
+    "text": "technology is in the internet and we've",
+    "start": 1164.48,
+    "duration": 4.64
+  },
+  {
+    "text": "noticed that the internet the internet",
+    "start": 1166.56,
+    "duration": 5.28
+  },
+  {
+    "text": "penetrance rate is not quite favorable.",
+    "start": 1169.12,
+    "duration": 6.56
+  },
+  {
+    "text": "So with code we're trying to like put in",
+    "start": 1171.84,
+    "duration": 7.04
+  },
+  {
+    "text": "um features that would not require like",
+    "start": 1175.68,
+    "duration": 5.68
+  },
+  {
+    "text": "a high bandwidth when it comes to",
+    "start": 1178.88,
+    "duration": 5.2
+  },
+  {
+    "text": "network connectivity. So we're also",
+    "start": 1181.36,
+    "duration": 4.64
+  },
+  {
+    "text": "looking at that. So just experience in",
+    "start": 1184.08,
+    "duration": 4.24
+  },
+  {
+    "text": "the next one year just just expect like",
+    "start": 1186.0,
+    "duration": 5.68
+  },
+  {
+    "text": "a huge growth um from code redirect. So",
+    "start": 1188.32,
+    "duration": 7.92
+  },
+  {
+    "text": "from me and I apart from the health tech",
+    "start": 1191.68,
+    "duration": 7.68
+  },
+  {
+    "text": "part of it, I'm very much interested in",
+    "start": 1196.24,
+    "duration": 5.84
+  },
+  {
+    "text": "uh creating businesses, online",
+    "start": 1199.36,
+    "duration": 4.4
+  },
+  {
+    "text": "businesses that flourish in the online",
+    "start": 1202.08,
+    "duration": 4.24
+  },
+  {
+    "text": "space. So I deal with websites",
+    "start": 1203.76,
+    "duration": 4.64
+  },
+  {
+    "text": "specifically. Hopefully I get to expand",
+    "start": 1206.32,
+    "duration": 3.84
+  },
+  {
+    "text": "into mobile apps at the moment because",
+    "start": 1208.4,
+    "duration": 4.08
+  },
+  {
+    "text": "of my I mean we're speaking about work",
+    "start": 1210.16,
+    "duration": 6.48
+  },
+  {
+    "text": "life balance all previously. So um I try",
+    "start": 1212.48,
+    "duration": 6.48
+  },
+  {
+    "text": "to expand into mobile application and",
+    "start": 1216.64,
+    "duration": 5.76
+  },
+  {
+    "text": "rest of it. So you expect content that",
+    "start": 1218.96,
+    "duration": 7.04
+  },
+  {
+    "text": "speaks or that explains how you can",
+    "start": 1222.4,
+    "duration": 6.08
+  },
+  {
+    "text": "create beautiful websites and also reach",
+    "start": 1226.0,
+    "duration": 4.88
+  },
+  {
+    "text": "the right users or the right consumers",
+    "start": 1228.48,
+    "duration": 5.2
+  },
+  {
+    "text": "or the right people as the case might",
+    "start": 1230.88,
+    "duration": 6.64
+  },
+  {
+    "text": "be. So yeah, I specialize just like me",
+    "start": 1233.68,
+    "duration": 6.0
+  },
+  {
+    "text": "selling myself. I create websites that",
+    "start": 1237.52,
+    "duration": 3.92
+  },
+  {
+    "text": "flourish in the online space. So you you",
+    "start": 1239.68,
+    "duration": 4.08
+  },
+  {
+    "text": "don't just get like beautiful websites,",
+    "start": 1241.44,
+    "duration": 4.96
+  },
+  {
+    "text": "you get website that actually convert.",
+    "start": 1243.76,
+    "duration": 4.0
+  },
+  {
+    "text": "Do you understand? They actually",
+    "start": 1246.4,
+    "duration": 3.04
+  },
+  {
+    "text": "convert. So yeah, that's what you",
+    "start": 1247.76,
+    "duration": 3.84
+  },
+  {
+    "text": "expecting from here and also trying to",
+    "start": 1249.44,
+    "duration": 5.04
+  },
+  {
+    "text": "back from quadr I see myself trying to",
+    "start": 1251.6,
+    "duration": 5.2
+  },
+  {
+    "text": "bridge the gap between um health care",
+    "start": 1254.48,
+    "duration": 5.04
+  },
+  {
+    "text": "and technology in any means possible",
+    "start": 1256.8,
+    "duration": 4.24
+  },
+  {
+    "text": "collaborating with organizations",
+    "start": 1259.52,
+    "duration": 2.88
+  },
+  {
+    "text": "collaborating with healthcare facilities",
+    "start": 1261.04,
+    "duration": 3.92
+  },
+  {
+    "text": "to see how and possibly the government",
+    "start": 1262.4,
+    "duration": 4.48
+  },
+  {
+    "text": "hopefully they get to see this video to",
+    "start": 1264.96,
+    "duration": 5.76
+  },
+  {
+    "text": "see how we can bridge um this gap",
+    "start": 1266.88,
+    "duration": 5.76
+  },
+  {
+    "text": "because the digital health care system",
+    "start": 1270.72,
+    "duration": 5.44
+  },
+  {
+    "text": "is flourishing. Yeah. So yeah.",
+    "start": 1272.64,
+    "duration": 5.28
+  },
+  {
+    "text": ">> Okay. Thank you very much Anita. I think",
+    "start": 1276.16,
+    "duration": 4.8
+  },
+  {
+    "text": "people enjoyed our discussion.",
+    "start": 1277.92,
+    "duration": 7.88
+  },
+  {
+    "text": ">> Yeah, same here. Thank you.",
+    "start": 1280.96,
+    "duration": 4.84
+  },
+  {
+    "text": ">> Your exams and you're making cash as",
+    "start": 1285.92,
+    "duration": 5.24
+  },
+  {
+    "text": "well.",
+    "start": 1288.16,
+    "duration": 3.0
+  },
+  {
+    "text": ">> Yeah. Well done with what you're doing.",
+    "start": 1292.08,
+    "duration": 5.2
+  },
+  {
+    "text": ">> Yeah. Next time. Bye.",
+    "start": 1295.2,
+    "duration": 3.04
+  },
+  {
+    "text": ">> Yeah. Bye.",
+    "start": 1297.28,
+    "duration": 2.64
+  },
+  {
+    "text": ">> Yeah. So, um, thank you very much for",
+    "start": 1298.24,
+    "duration": 4.16
+  },
+  {
+    "text": "joining us today on this podcast. Uh,",
+    "start": 1299.92,
+    "duration": 5.36
+  },
+  {
+    "text": "till next time, I remain Gabriel.",
+    "start": 1302.4,
+    "duration": 4.88
+  },
+  {
+    "text": "Yeah, I had a meet today and it was",
+    "start": 1305.28,
+    "duration": 3.28
+  },
+  {
+    "text": "really really amazing. I know you've",
+    "start": 1307.28,
+    "duration": 4.72
+  },
+  {
+    "text": "learned one or two things. Share, like,",
+    "start": 1308.56,
+    "duration": 5.04
+  },
+  {
+    "text": "subscribe.",
+    "start": 1312.0,
+    "duration": 4.84
+  },
+  {
+    "text": "Next time.",
+    "start": 1313.6,
+    "duration": 3.24
+  },
+  {
+    "text": "[Music]",
+    "start": 1323.76,
+    "duration": 3.14
+  }
+]

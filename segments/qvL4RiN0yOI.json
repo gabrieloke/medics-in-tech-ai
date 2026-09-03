@@ -1,0 +1,2687 @@
+[
+  {
+    "text": "Hello there. My name is Gabriel and I'm",
+    "start": 13.36,
+    "duration": 4.56
+  },
+  {
+    "text": "your regular host on Medics in Tech",
+    "start": 15.92,
+    "duration": 4.64
+  },
+  {
+    "text": "podcast. Uh on today's episode, I have",
+    "start": 17.92,
+    "duration": 6.08
+  },
+  {
+    "text": "another awesome uh professional in",
+    "start": 20.56,
+    "duration": 5.44
+  },
+  {
+    "text": "health tech. She's a pharmacist and I'm",
+    "start": 24.0,
+    "duration": 4.0
+  },
+  {
+    "text": "really happy that I'm able to bring on",
+    "start": 26.0,
+    "duration": 5.04
+  },
+  {
+    "text": "this show. So welcome Simat.",
+    "start": 28.0,
+    "duration": 4.0
+  },
+  {
+    "text": ">> Thank you.",
+    "start": 31.04,
+    "duration": 4.56
+  },
+  {
+    "text": ">> Yeah. So before we go into the um uh of",
+    "start": 32.0,
+    "duration": 6.08
+  },
+  {
+    "text": "the discussion, I will read your bio",
+    "start": 35.6,
+    "duration": 5.6
+  },
+  {
+    "text": "which is quite interesting. So Muslim is",
+    "start": 38.08,
+    "duration": 6.4
+  },
+  {
+    "text": "a pharmacist with passion uh in digital",
+    "start": 41.2,
+    "duration": 5.68
+  },
+  {
+    "text": "technology and health game. As a digital",
+    "start": 44.48,
+    "duration": 4.08
+  },
+  {
+    "text": "health and research enthusiast, she",
+    "start": 46.88,
+    "duration": 5.2
+  },
+  {
+    "text": "actively uh explore innovative digital",
+    "start": 48.56,
+    "duration": 5.92
+  },
+  {
+    "text": "solutions. Uh she's currently serving as",
+    "start": 52.08,
+    "duration": 4.88
+  },
+  {
+    "text": "superintendent. Okay. Direct doc",
+    "start": 54.48,
+    "duration": 6.4
+  },
+  {
+    "text": "pharmacy and then um I think you're into",
+    "start": 56.96,
+    "duration": 7.52
+  },
+  {
+    "text": "UX design, graphic design as well. Um",
+    "start": 60.88,
+    "duration": 5.2
+  },
+  {
+    "text": ">> yeah,",
+    "start": 64.48,
+    "duration": 3.6
+  },
+  {
+    "text": ">> then she's into mentor some mentorship",
+    "start": 66.08,
+    "duration": 4.16
+  },
+  {
+    "text": "programs. But yeah, I think from your",
+    "start": 68.08,
+    "duration": 4.4
+  },
+  {
+    "text": "own description of yourself. Let's meet",
+    "start": 70.24,
+    "duration": 5.12
+  },
+  {
+    "text": "you. So who is Muslimsa?",
+    "start": 72.48,
+    "duration": 7.04
+  },
+  {
+    "text": ">> Okay. Muslimsa is a pharmacist, a",
+    "start": 75.36,
+    "duration": 5.84
+  },
+  {
+    "text": "community pharmacist to be to be",
+    "start": 79.52,
+    "duration": 4.32
+  },
+  {
+    "text": "precise. I currently work in a as a",
+    "start": 81.2,
+    "duration": 6.56
+  },
+  {
+    "text": "community pharmacy. So I'm also into UX",
+    "start": 83.84,
+    "duration": 5.68
+  },
+  {
+    "text": "design",
+    "start": 87.76,
+    "duration": 4.72
+  },
+  {
+    "text": "UX design and also a graphic design.",
+    "start": 89.52,
+    "duration": 5.28
+  },
+  {
+    "text": "Yeah, I think that's simple enough.",
+    "start": 92.48,
+    "duration": 4.0
+  },
+  {
+    "text": ">> Yeah. So how do you how do you combine",
+    "start": 94.8,
+    "duration": 3.6
+  },
+  {
+    "text": "the pharmacy with the I think that",
+    "start": 96.48,
+    "duration": 3.52
+  },
+  {
+    "text": "should be the first.",
+    "start": 98.4,
+    "duration": 3.76
+  },
+  {
+    "text": ">> Uh okay. The journey has not really been",
+    "start": 100.0,
+    "duration": 7.52
+  },
+  {
+    "text": "a smooth one but yeah I try to most of",
+    "start": 102.16,
+    "duration": 8.08
+  },
+  {
+    "text": "the time my learning is online",
+    "start": 107.52,
+    "duration": 5.52
+  },
+  {
+    "text": ">> like online for UX and graphics I'm",
+    "start": 110.24,
+    "duration": 5.28
+  },
+  {
+    "text": "currently not into graphics but I",
+    "start": 113.04,
+    "duration": 4.0
+  },
+  {
+    "text": "learned that in the past but currently",
+    "start": 115.52,
+    "duration": 4.56
+  },
+  {
+    "text": "into UX design UX so I've always been",
+    "start": 117.04,
+    "duration": 4.24
+  },
+  {
+    "text": "online",
+    "start": 120.08,
+    "duration": 4.32
+  },
+  {
+    "text": ">> why UX design from pharmacy",
+    "start": 121.28,
+    "duration": 5.12
+  },
+  {
+    "text": ">> oh okay",
+    "start": 124.4,
+    "duration": 5.52
+  },
+  {
+    "text": "like actually a very personal experience",
+    "start": 126.4,
+    "duration": 6.64
+  },
+  {
+    "text": "although So when I left school then I",
+    "start": 129.92,
+    "duration": 5.04
+  },
+  {
+    "text": "was like okay tech is something cool",
+    "start": 133.04,
+    "duration": 3.76
+  },
+  {
+    "text": "let's go into it. So that was when I",
+    "start": 134.96,
+    "duration": 4.08
+  },
+  {
+    "text": "started learning graphic designing. Then",
+    "start": 136.8,
+    "duration": 5.52
+  },
+  {
+    "text": "later on I had an experience that was",
+    "start": 139.04,
+    "duration": 6.64
+  },
+  {
+    "text": "not so cool and maybe going into UX",
+    "start": 142.32,
+    "duration": 7.6
+  },
+  {
+    "text": "design. I almost lost someone to",
+    "start": 145.68,
+    "duration": 7.76
+  },
+  {
+    "text": ">> during the pandmic. So like um in that",
+    "start": 149.92,
+    "duration": 7.36
+  },
+  {
+    "text": "case I was the caregiver in this case. I",
+    "start": 153.44,
+    "duration": 6.08
+  },
+  {
+    "text": "wasn't the pharmacist in the hospital.",
+    "start": 157.28,
+    "duration": 5.6
+  },
+  {
+    "text": "So I distress the",
+    "start": 159.52,
+    "duration": 6.24
+  },
+  {
+    "text": "um the lapses in our healthare system",
+    "start": 162.88,
+    "duration": 5.28
+  },
+  {
+    "text": "like I get to witness firsthand what",
+    "start": 165.76,
+    "duration": 5.28
+  },
+  {
+    "text": "patients and caregivers experience in a",
+    "start": 168.16,
+    "duration": 5.12
+  },
+  {
+    "text": "typical Nigerian hospital and all these",
+    "start": 171.04,
+    "duration": 5.92
+  },
+  {
+    "text": "things I all these things can be solved",
+    "start": 173.28,
+    "duration": 5.44
+  },
+  {
+    "text": "with technology like all the gaps can be",
+    "start": 176.96,
+    "duration": 3.76
+  },
+  {
+    "text": "filled with technology so that was like",
+    "start": 178.72,
+    "duration": 4.0
+  },
+  {
+    "text": "made me that was like what reinforced my",
+    "start": 180.72,
+    "duration": 4.48
+  },
+  {
+    "text": "pro into like let me go into tech and",
+    "start": 182.72,
+    "duration": 4.48
+  },
+  {
+    "text": "also it's actually more painful being a",
+    "start": 185.2,
+    "duration": 4.4
+  },
+  {
+    "text": "prof being a out professional now and",
+    "start": 187.2,
+    "duration": 5.28
+  },
+  {
+    "text": "experiencing and being in a hospital",
+    "start": 189.6,
+    "duration": 5.28
+  },
+  {
+    "text": "like as a caregiver like I feel it's",
+    "start": 192.48,
+    "duration": 4.32
+  },
+  {
+    "text": "more painful when you feel like oh okay",
+    "start": 194.88,
+    "duration": 4.24
+  },
+  {
+    "text": "this is what this patient do go through",
+    "start": 196.8,
+    "duration": 4.56
+  },
+  {
+    "text": "or this clients or this caregiver the",
+    "start": 199.12,
+    "duration": 4.56
+  },
+  {
+    "text": "caregivers go through being in hospital",
+    "start": 201.36,
+    "duration": 4.64
+  },
+  {
+    "text": "and you get to see like from their own",
+    "start": 203.68,
+    "duration": 3.84
+  },
+  {
+    "text": "reality they get to see from their own",
+    "start": 206.0,
+    "duration": 4.88
+  },
+  {
+    "text": "lens let me just put it that way so then",
+    "start": 207.52,
+    "duration": 6.72
+  },
+  {
+    "text": "um get to see from their own lens then",
+    "start": 210.88,
+    "duration": 5.44
+  },
+  {
+    "text": "also",
+    "start": 214.24,
+    "duration": 4.32
+  },
+  {
+    "text": "there are problems in healthcare Yeah,",
+    "start": 216.32,
+    "duration": 4.16
+  },
+  {
+    "text": "I'm not even pharmacy now like healthare",
+    "start": 218.56,
+    "duration": 4.56
+  },
+  {
+    "text": "generally that I feel technology could",
+    "start": 220.48,
+    "duration": 4.48
+  },
+  {
+    "text": "solve",
+    "start": 223.12,
+    "duration": 4.32
+  },
+  {
+    "text": ">> from let's say col disease management in",
+    "start": 224.96,
+    "duration": 5.28
+  },
+  {
+    "text": "particular that which is my own focus I",
+    "start": 227.44,
+    "duration": 5.04
+  },
+  {
+    "text": "feel technology could solve and let's",
+    "start": 230.24,
+    "duration": 4.4
+  },
+  {
+    "text": "say and also there's limit to what",
+    "start": 232.48,
+    "duration": 5.52
+  },
+  {
+    "text": "humans can do I'm not like like there's",
+    "start": 234.64,
+    "duration": 5.04
+  },
+  {
+    "text": "limit to what we can do so like",
+    "start": 238.0,
+    "duration": 3.2
+  },
+  {
+    "text": "technology is just coming to like",
+    "start": 239.68,
+    "duration": 3.52
+  },
+  {
+    "text": "enhance the process like make it more",
+    "start": 241.2,
+    "duration": 5.2
+  },
+  {
+    "text": "easier for us to do so than to make um",
+    "start": 243.2,
+    "duration": 6.48
+  },
+  {
+    "text": "quality to make health care accessible",
+    "start": 246.4,
+    "duration": 6.16
+  },
+  {
+    "text": "and also makes us provide quality",
+    "start": 249.68,
+    "duration": 6.42
+  },
+  {
+    "text": "healthcare services to patients.",
+    "start": 252.56,
+    "duration": 4.64
+  },
+  {
+    "text": "[Music]",
+    "start": 256.1,
+    "duration": 3.66
+  },
+  {
+    "text": ">> Okay. Okay. I think uh that explains",
+    "start": 257.2,
+    "duration": 5.6
+  },
+  {
+    "text": "your passion, your motivation. So let's",
+    "start": 259.76,
+    "duration": 5.92
+  },
+  {
+    "text": "look at the journey now. Um can you give",
+    "start": 262.8,
+    "duration": 6.24
+  },
+  {
+    "text": "us um an a breakdown rather a breakdown",
+    "start": 265.68,
+    "duration": 6.08
+  },
+  {
+    "text": "of your journey to where you are at the",
+    "start": 269.04,
+    "duration": 6.4
+  },
+  {
+    "text": "moment? How did you start from? Was it",
+    "start": 271.76,
+    "duration": 6.08
+  },
+  {
+    "text": "school? Was it after like Was it online",
+    "start": 275.44,
+    "duration": 3.52
+  },
+  {
+    "text": "class?",
+    "start": 277.84,
+    "duration": 3.44
+  },
+  {
+    "text": ">> It was after It was after school",
+    "start": 278.96,
+    "duration": 5.92
+  },
+  {
+    "text": "actually. As a final year in pharmacy",
+    "start": 281.28,
+    "duration": 6.72
+  },
+  {
+    "text": "school, I really do not have any skills",
+    "start": 284.88,
+    "duration": 5.52
+  },
+  {
+    "text": "like any aside from leadership skills",
+    "start": 288.0,
+    "duration": 4.64
+  },
+  {
+    "text": "though like any",
+    "start": 290.4,
+    "duration": 4.08
+  },
+  {
+    "text": "would like make me stand out as a",
+    "start": 292.64,
+    "duration": 3.84
+  },
+  {
+    "text": "pharmacist like because there was an",
+    "start": 294.48,
+    "duration": 4.0
+  },
+  {
+    "text": "encounter I had with a friend in my",
+    "start": 296.48,
+    "duration": 6.24
+  },
+  {
+    "text": "final year. Um the in final year we have",
+    "start": 298.48,
+    "duration": 6.96
+  },
+  {
+    "text": "this of um overall examination that we",
+    "start": 302.72,
+    "duration": 5.52
+  },
+  {
+    "text": "do that they bring um lecturers from",
+    "start": 305.44,
+    "duration": 4.4
+  },
+  {
+    "text": "other schools to our school. They be the",
+    "start": 308.24,
+    "duration": 3.28
+  },
+  {
+    "text": "ones like to interview or ask you some",
+    "start": 309.84,
+    "duration": 3.92
+  },
+  {
+    "text": "question related to pharmacy practice.",
+    "start": 311.52,
+    "duration": 3.84
+  },
+  {
+    "text": "But in this case this a friend of this",
+    "start": 313.76,
+    "duration": 3.76
+  },
+  {
+    "text": "friend of mine was not even asked",
+    "start": 315.36,
+    "duration": 4.0
+  },
+  {
+    "text": "anything related to pharmacy. The",
+    "start": 317.52,
+    "duration": 4.24
+  },
+  {
+    "text": "question was let's say pharmacy",
+    "start": 319.36,
+    "duration": 5.04
+  },
+  {
+    "text": "profession becomes useless and which is",
+    "start": 321.76,
+    "duration": 3.76
+  },
+  {
+    "text": "not possible although he's trying to",
+    "start": 324.4,
+    "duration": 2.96
+  },
+  {
+    "text": "paint a scenario like how would you",
+    "start": 325.52,
+    "duration": 3.44
+  },
+  {
+    "text": "survive like let's say the world does",
+    "start": 327.36,
+    "duration": 3.36
+  },
+  {
+    "text": "not need pharmacy profession like we",
+    "start": 328.96,
+    "duration": 3.84
+  },
+  {
+    "text": "don't need anything about pharmacy so",
+    "start": 330.72,
+    "duration": 3.6
+  },
+  {
+    "text": "like how would you survive like that",
+    "start": 332.8,
+    "duration": 3.44
+  },
+  {
+    "text": "question really shocked me because if I",
+    "start": 334.32,
+    "duration": 3.28
+  },
+  {
+    "text": "were the one to answer the question I",
+    "start": 336.24,
+    "duration": 5.04
+  },
+  {
+    "text": "would have filled like I had no response",
+    "start": 337.6,
+    "duration": 6.32
+  },
+  {
+    "text": "as at that moment so like it kind of",
+    "start": 341.28,
+    "duration": 5.04
+  },
+  {
+    "text": "sparked me like okay let me learn",
+    "start": 343.92,
+    "duration": 4.8
+  },
+  {
+    "text": "something let me have a skill let me",
+    "start": 346.32,
+    "duration": 4.08
+  },
+  {
+    "text": "have something that is different from",
+    "start": 348.72,
+    "duration": 3.68
+  },
+  {
+    "text": "pharmacy before the old that was why I",
+    "start": 350.4,
+    "duration": 3.76
+  },
+  {
+    "text": "got interested in technology like okay",
+    "start": 352.4,
+    "duration": 3.44
+  },
+  {
+    "text": "that's when I say let me learn graphic",
+    "start": 354.16,
+    "duration": 4.56
+  },
+  {
+    "text": "designing so but as time went by the",
+    "start": 355.84,
+    "duration": 4.4
+  },
+  {
+    "text": "experience I mentioned earlier like",
+    "start": 358.72,
+    "duration": 4.8
+  },
+  {
+    "text": "reinforced the pursuit to go into it so",
+    "start": 360.24,
+    "duration": 4.8
+  },
+  {
+    "text": "I started learning graphic designing",
+    "start": 363.52,
+    "duration": 4.72
+  },
+  {
+    "text": "during the graphic design rather during",
+    "start": 365.04,
+    "duration": 4.96
+  },
+  {
+    "text": "19 pandmic that was like just one good",
+    "start": 368.24,
+    "duration": 3.52
+  },
+  {
+    "text": "thing did to me",
+    "start": 370.0,
+    "duration": 5.52
+  },
+  {
+    "text": ">> that I won't ever forget for so um I",
+    "start": 371.76,
+    "duration": 6.56
+  },
+  {
+    "text": "that was then because I had more time",
+    "start": 375.52,
+    "duration": 4.64
+  },
+  {
+    "text": "due to the restriction of movements and",
+    "start": 378.32,
+    "duration": 3.76
+  },
+  {
+    "text": "all right. So, so I started learning",
+    "start": 380.16,
+    "duration": 6.4
+  },
+  {
+    "text": "online. Then as time went by, I was more",
+    "start": 382.08,
+    "duration": 7.2
+  },
+  {
+    "text": "into this corporate design making of",
+    "start": 386.56,
+    "duration": 6.0
+  },
+  {
+    "text": "flyers, logos and the likes. So, but",
+    "start": 389.28,
+    "duration": 4.72
+  },
+  {
+    "text": "time went by, I got tired of the whole",
+    "start": 392.56,
+    "duration": 3.28
+  },
+  {
+    "text": "process like just doing the whole thing",
+    "start": 394.0,
+    "duration": 3.44
+  },
+  {
+    "text": "over and over and over again. Why can't",
+    "start": 395.84,
+    "duration": 3.68
+  },
+  {
+    "text": "just do something that would be more",
+    "start": 397.44,
+    "duration": 4.24
+  },
+  {
+    "text": "meaningful?",
+    "start": 399.52,
+    "duration": 4.56
+  },
+  {
+    "text": ">> That was what like okay maybe I think UX",
+    "start": 401.68,
+    "duration": 5.04
+  },
+  {
+    "text": "design is a little bit similar to it. I",
+    "start": 404.08,
+    "duration": 4.88
+  },
+  {
+    "text": "was still concing then but not like let",
+    "start": 406.72,
+    "duration": 5.52
+  },
+  {
+    "text": "me go into it. So the experience I had",
+    "start": 408.96,
+    "duration": 6.56
+  },
+  {
+    "text": "at the hospital",
+    "start": 412.24,
+    "duration": 5.52
+  },
+  {
+    "text": "during the second wave of co like made",
+    "start": 415.52,
+    "duration": 4.08
+  },
+  {
+    "text": "like okay made me made that informed",
+    "start": 417.76,
+    "duration": 3.36
+  },
+  {
+    "text": "decision that oh I have to play into",
+    "start": 419.6,
+    "duration": 3.28
+  },
+  {
+    "text": "direct design because I feel direct",
+    "start": 421.12,
+    "duration": 4.48
+  },
+  {
+    "text": "design can help in creation or design",
+    "start": 422.88,
+    "duration": 5.04
+  },
+  {
+    "text": "digital tools that could help in in",
+    "start": 425.6,
+    "duration": 5.04
+  },
+  {
+    "text": "solving the problems in our healthare",
+    "start": 427.92,
+    "duration": 4.64
+  },
+  {
+    "text": "system.",
+    "start": 430.64,
+    "duration": 3.84
+  },
+  {
+    "text": "Okay.",
+    "start": 432.56,
+    "duration": 3.6
+  },
+  {
+    "text": "Was it into online courses that you",
+    "start": 434.48,
+    "duration": 5.12
+  },
+  {
+    "text": "specially? Yeah. My first account design",
+    "start": 436.16,
+    "duration": 6.88
+  },
+  {
+    "text": "was with skill. It was online. Then",
+    "start": 439.6,
+    "duration": 6.96
+  },
+  {
+    "text": "later on do then later on Google",
+    "start": 443.04,
+    "duration": 6.0
+  },
+  {
+    "text": "certificate course. Um I got a",
+    "start": 446.56,
+    "duration": 5.12
+  },
+  {
+    "text": "scholarship by I think a platform it",
+    "start": 449.04,
+    "duration": 4.96
+  },
+  {
+    "text": "experience or so. That was when I",
+    "start": 451.68,
+    "duration": 4.08
+  },
+  {
+    "text": "applied for that scholarship. So I got",
+    "start": 454.0,
+    "duration": 4.56
+  },
+  {
+    "text": "access to Google course",
+    "start": 455.76,
+    "duration": 6.16
+  },
+  {
+    "text": "once. So then I did. So, so along the",
+    "start": 458.56,
+    "duration": 5.84
+  },
+  {
+    "text": "line I engage in some projects like to",
+    "start": 461.92,
+    "duration": 4.0
+  },
+  {
+    "text": "boost or to",
+    "start": 464.4,
+    "duration": 3.12
+  },
+  {
+    "text": ">> boost my portfolio.",
+    "start": 465.92,
+    "duration": 2.48
+  },
+  {
+    "text": ">> Yeah.",
+    "start": 467.52,
+    "duration": 2.88
+  },
+  {
+    "text": ">> Okay. So, Bob, where are you at at the",
+    "start": 468.4,
+    "duration": 4.0
+  },
+  {
+    "text": "moment? Is it that you're working um",
+    "start": 470.4,
+    "duration": 4.0
+  },
+  {
+    "text": "just as you're working in the pharmacy",
+    "start": 472.4,
+    "duration": 4.96
+  },
+  {
+    "text": "at the moment, you are also engaged or",
+    "start": 474.4,
+    "duration": 5.12
+  },
+  {
+    "text": "like where are you at in your UX? Uh",
+    "start": 477.36,
+    "duration": 4.56
+  },
+  {
+    "text": ">> okay. Um at the moment, I'm currently",
+    "start": 479.52,
+    "duration": 4.0
+  },
+  {
+    "text": "working as a community pharmacist. Like",
+    "start": 481.92,
+    "duration": 3.76
+  },
+  {
+    "text": "I'm not really like into a full-time job",
+    "start": 483.52,
+    "duration": 5.04
+  },
+  {
+    "text": "with UI UX design.",
+    "start": 485.68,
+    "duration": 5.92
+  },
+  {
+    "text": "Uh but at least I try to incorporate my",
+    "start": 488.56,
+    "duration": 7.44
+  },
+  {
+    "text": "skills into my day-to-day activities.",
+    "start": 491.6,
+    "duration": 8.32
+  },
+  {
+    "text": "So I also I'm currently looking forward",
+    "start": 496.0,
+    "duration": 6.08
+  },
+  {
+    "text": "in mod research but that will be like",
+    "start": 499.92,
+    "duration": 5.36
+  },
+  {
+    "text": "later on. But currently I'm not into any",
+    "start": 502.08,
+    "duration": 7.44
+  },
+  {
+    "text": "I'm not into GIX job but with my skills",
+    "start": 505.28,
+    "duration": 6.16
+  },
+  {
+    "text": "I'm trying to incorporate it to solve my",
+    "start": 509.52,
+    "duration": 5.92
+  },
+  {
+    "text": "daily activities at the pharmacy.",
+    "start": 511.44,
+    "duration": 5.84
+  },
+  {
+    "text": ">> Okay. And and how easy was it to",
+    "start": 515.44,
+    "duration": 3.76
+  },
+  {
+    "text": "actually learn on this platform? Like",
+    "start": 517.28,
+    "duration": 3.52
+  },
+  {
+    "text": "let's say someone want to like pick some",
+    "start": 519.2,
+    "duration": 4.0
+  },
+  {
+    "text": "of these things up. How easy was it to",
+    "start": 520.8,
+    "duration": 7.12
+  },
+  {
+    "text": "combine your easy honestly to be honest",
+    "start": 523.2,
+    "duration": 7.44
+  },
+  {
+    "text": "it hasn't been easy at all. And trying",
+    "start": 527.92,
+    "duration": 4.72
+  },
+  {
+    "text": "to balance with family too. There are",
+    "start": 530.64,
+    "duration": 4.64
+  },
+  {
+    "text": "some moments like I will be lost like",
+    "start": 532.64,
+    "duration": 4.4
+  },
+  {
+    "text": "why did I go into this? I can't just",
+    "start": 535.28,
+    "duration": 5.04
+  },
+  {
+    "text": "face my pharmacy and move on like who",
+    "start": 537.04,
+    "duration": 5.68
+  },
+  {
+    "text": "cares about this. But at some point like",
+    "start": 540.32,
+    "duration": 4.56
+  },
+  {
+    "text": "your instinct like your reason the fire",
+    "start": 542.72,
+    "duration": 3.6
+  },
+  {
+    "text": "like the reason the passion for going",
+    "start": 544.88,
+    "duration": 4.24
+  },
+  {
+    "text": "into it will like supersede every other",
+    "start": 546.32,
+    "duration": 5.36
+  },
+  {
+    "text": "thing. So there will be moments that oh",
+    "start": 549.12,
+    "duration": 3.84
+  },
+  {
+    "text": "okay there'll be period that will be",
+    "start": 551.68,
+    "duration": 3.2
+  },
+  {
+    "text": "actively involved and sometimes there",
+    "start": 552.96,
+    "duration": 4.0
+  },
+  {
+    "text": "will be like",
+    "start": 554.88,
+    "duration": 3.6
+  },
+  {
+    "text": "a roller coaster ride. Let me just put",
+    "start": 556.96,
+    "duration": 3.36
+  },
+  {
+    "text": "it that way. There's not been an easy",
+    "start": 558.48,
+    "duration": 5.04
+  },
+  {
+    "text": "ride a smooth one. I guess I think it's",
+    "start": 560.32,
+    "duration": 5.44
+  },
+  {
+    "text": "similar for everyone going to a new",
+    "start": 563.52,
+    "duration": 3.28
+  },
+  {
+    "text": "field.",
+    "start": 565.76,
+    "duration": 2.8
+  },
+  {
+    "text": ">> Yeah. So so so now let's look at some of",
+    "start": 566.8,
+    "duration": 2.88
+  },
+  {
+    "text": "the other things you actually do. I",
+    "start": 568.56,
+    "duration": 2.64
+  },
+  {
+    "text": "think you have some community project",
+    "start": 569.68,
+    "duration": 3.44
+  },
+  {
+    "text": "and some social impact projects as can",
+    "start": 571.2,
+    "duration": 5.6
+  },
+  {
+    "text": "you give us um insight into why",
+    "start": 573.12,
+    "duration": 7.44
+  },
+  {
+    "text": ">> yeah do that as well. Uh all right. Last",
+    "start": 576.8,
+    "duration": 8.48
+  },
+  {
+    "text": "year I worked on um cervical cancer",
+    "start": 580.56,
+    "duration": 8.48
+  },
+  {
+    "text": "awareness. It was basically online. Um",
+    "start": 585.28,
+    "duration": 7.28
+  },
+  {
+    "text": "okay. Well, it was the targets were",
+    "start": 589.04,
+    "duration": 7.52
+  },
+  {
+    "text": "women between the age of 18 and above.",
+    "start": 592.56,
+    "duration": 7.2
+  },
+  {
+    "text": "Sorry, with the age of 18 and above. So",
+    "start": 596.56,
+    "duration": 6.48
+  },
+  {
+    "text": "I created um",
+    "start": 599.76,
+    "duration": 6.08
+  },
+  {
+    "text": "um flyers like educational flyers for",
+    "start": 603.04,
+    "duration": 4.4
+  },
+  {
+    "text": "these women. It was a closed WhatsApp",
+    "start": 605.84,
+    "duration": 4.24
+  },
+  {
+    "text": "group. So it's to tell them to enlighten",
+    "start": 607.44,
+    "duration": 4.56
+  },
+  {
+    "text": "them to educate them on what cervical",
+    "start": 610.08,
+    "duration": 5.04
+  },
+  {
+    "text": "cancer entails. So I focused on what cv",
+    "start": 612.0,
+    "duration": 6.32
+  },
+  {
+    "text": "cvical cancer is the myth regarding",
+    "start": 615.12,
+    "duration": 5.28
+  },
+  {
+    "text": "cvical cancer and the papsmear and",
+    "start": 618.32,
+    "duration": 3.84
+  },
+  {
+    "text": "whatever and the whole thing as regard",
+    "start": 620.4,
+    "duration": 4.72
+  },
+  {
+    "text": "cvical cancer. So but it was in a simple",
+    "start": 622.16,
+    "duration": 5.36
+  },
+  {
+    "text": "words like it's I really did not need it",
+    "start": 625.12,
+    "duration": 4.56
+  },
+  {
+    "text": "was the information was not too",
+    "start": 627.52,
+    "duration": 4.8
+  },
+  {
+    "text": "complicated it was so simple like for",
+    "start": 629.68,
+    "duration": 4.4
+  },
+  {
+    "text": "them to understand and comprehend and",
+    "start": 632.32,
+    "duration": 3.52
+  },
+  {
+    "text": "again attention span is so little",
+    "start": 634.08,
+    "duration": 3.44
+  },
+  {
+    "text": "something they could just a few seconds",
+    "start": 635.84,
+    "duration": 3.84
+  },
+  {
+    "text": "and they take in",
+    "start": 637.52,
+    "duration": 5.6
+  },
+  {
+    "text": "so then it was for 30 days and online so",
+    "start": 639.68,
+    "duration": 6.08
+  },
+  {
+    "text": "I designed like 30 different um",
+    "start": 643.12,
+    "duration": 5.2
+  },
+  {
+    "text": "different flyers educational flyers so I",
+    "start": 645.76,
+    "duration": 5.76
+  },
+  {
+    "text": "use Canva and Adobe Photoshop for that.",
+    "start": 648.32,
+    "duration": 6.32
+  },
+  {
+    "text": "So um it was really",
+    "start": 651.52,
+    "duration": 6.4
+  },
+  {
+    "text": "the timing for the awareness was",
+    "start": 654.64,
+    "duration": 6.8
+  },
+  {
+    "text": "intentional such that the organization I",
+    "start": 657.92,
+    "duration": 6.64
+  },
+  {
+    "text": "did it for had or organized um a",
+    "start": 661.44,
+    "duration": 7.16
+  },
+  {
+    "text": "cervical cancer screening.",
+    "start": 664.56,
+    "duration": 4.04
+  },
+  {
+    "text": "So so the awareness rather was before",
+    "start": 668.8,
+    "duration": 7.52
+  },
+  {
+    "text": "just before the screening. So I the",
+    "start": 673.44,
+    "duration": 6.0
+  },
+  {
+    "text": "arenas made people to go for the",
+    "start": 676.32,
+    "duration": 6.08
+  },
+  {
+    "text": "screening and and over 200 people",
+    "start": 679.44,
+    "duration": 5.2
+  },
+  {
+    "text": "eventually did the cervical cancer",
+    "start": 682.4,
+    "duration": 3.12
+  },
+  {
+    "text": "screening",
+    "start": 684.64,
+    "duration": 2.88
+  },
+  {
+    "text": ">> and it was really like it was really",
+    "start": 685.52,
+    "duration": 3.6
+  },
+  {
+    "text": "powerful for me",
+    "start": 687.52,
+    "duration": 4.24
+  },
+  {
+    "text": ">> and because I was able to like made 200",
+    "start": 689.12,
+    "duration": 5.04
+  },
+  {
+    "text": "women like over 200 women to go for this",
+    "start": 691.76,
+    "duration": 4.88
+  },
+  {
+    "text": "spinning",
+    "start": 694.16,
+    "duration": 4.0
+  },
+  {
+    "text": ">> because that was that was supposed to be",
+    "start": 696.64,
+    "duration": 3.2
+  },
+  {
+    "text": "the next question I asked that okay what",
+    "start": 698.16,
+    "duration": 3.36
+  },
+  {
+    "text": "were the inciting results of the",
+    "start": 699.84,
+    "duration": 3.52
+  },
+  {
+    "text": "awareness",
+    "start": 701.52,
+    "duration": 3.84
+  },
+  {
+    "text": ">> that's very I guess Okay.",
+    "start": 703.36,
+    "duration": 3.44
+  },
+  {
+    "text": ">> Another thing I've realized sometimes is",
+    "start": 705.36,
+    "duration": 3.2
+  },
+  {
+    "text": "that to reach people especially in rural",
+    "start": 706.8,
+    "duration": 4.0
+  },
+  {
+    "text": "area and very urban area we think it's",
+    "start": 708.56,
+    "duration": 4.08
+  },
+  {
+    "text": "like mobile app website and like",
+    "start": 710.8,
+    "duration": 3.44
+  },
+  {
+    "text": "sometimes WhatsApp is actually enough",
+    "start": 712.64,
+    "duration": 4.64
+  },
+  {
+    "text": "like SMS is enough to reach out.",
+    "start": 714.24,
+    "duration": 3.84
+  },
+  {
+    "text": ">> Exactly.",
+    "start": 717.28,
+    "duration": 2.56
+  },
+  {
+    "text": ">> Yeah. So so I think",
+    "start": 718.08,
+    "duration": 4.0
+  },
+  {
+    "text": ">> it's not until like you make a mobile",
+    "start": 719.84,
+    "duration": 4.32
+  },
+  {
+    "text": "app or you design a mobile app or a",
+    "start": 722.08,
+    "duration": 5.36
+  },
+  {
+    "text": "platform that you can carry out a",
+    "start": 724.16,
+    "duration": 6.0
+  },
+  {
+    "text": ">> generated digital health some as simple",
+    "start": 727.44,
+    "duration": 4.8
+  },
+  {
+    "text": "as SMS messaging as you mentioned.",
+    "start": 730.16,
+    "duration": 4.4
+  },
+  {
+    "text": ">> Yeah I agree with you. So now let's look",
+    "start": 732.24,
+    "duration": 4.4
+  },
+  {
+    "text": "at uh some other aspects of of your",
+    "start": 734.56,
+    "duration": 5.52
+  },
+  {
+    "text": "work. So let's say I I just I'm in",
+    "start": 736.64,
+    "duration": 5.12
+  },
+  {
+    "text": "pharmacy school as well and I'm looking",
+    "start": 740.08,
+    "duration": 3.92
+  },
+  {
+    "text": "at the future of healthcare career wise",
+    "start": 741.76,
+    "duration": 5.04
+  },
+  {
+    "text": "and the likes and I don't even know what",
+    "start": 744.0,
+    "duration": 4.72
+  },
+  {
+    "text": "to what to do. What will be your advice",
+    "start": 746.8,
+    "duration": 5.04
+  },
+  {
+    "text": "in terms of um you know navigating a",
+    "start": 748.72,
+    "duration": 6.64
+  },
+  {
+    "text": "career in tech as a pharmacist and like",
+    "start": 751.84,
+    "duration": 6.16
+  },
+  {
+    "text": "cuz most of the audience that we have",
+    "start": 755.36,
+    "duration": 5.04
+  },
+  {
+    "text": "are healthare students and um people are",
+    "start": 758.0,
+    "duration": 4.88
+  },
+  {
+    "text": "just living uni. So what would be your",
+    "start": 760.4,
+    "duration": 3.84
+  },
+  {
+    "text": "advice to someone?",
+    "start": 762.88,
+    "duration": 4.48
+  },
+  {
+    "text": ">> Uh okay my advice would be",
+    "start": 764.24,
+    "duration": 6.0
+  },
+  {
+    "text": "I have a strong motivation like a real",
+    "start": 767.36,
+    "duration": 5.12
+  },
+  {
+    "text": "reason for going into tech. Don't just",
+    "start": 770.24,
+    "duration": 4.16
+  },
+  {
+    "text": "because oh tech is bing tech is the",
+    "start": 772.48,
+    "duration": 3.84
+  },
+  {
+    "text": "current hot cake like that's what people",
+    "start": 774.4,
+    "duration": 3.6
+  },
+  {
+    "text": "say right now like that should not be",
+    "start": 776.32,
+    "duration": 3.36
+  },
+  {
+    "text": "your reason for going to tech. Have a",
+    "start": 778.0,
+    "duration": 3.36
+  },
+  {
+    "text": "solid motivation. have a solid reason",
+    "start": 779.68,
+    "duration": 3.44
+  },
+  {
+    "text": "for going into it because that would",
+    "start": 781.36,
+    "duration": 6.24
+  },
+  {
+    "text": "like um inspire other people or even",
+    "start": 783.12,
+    "duration": 5.84
+  },
+  {
+    "text": "anyone around you like ah you're a",
+    "start": 787.6,
+    "duration": 2.96
+  },
+  {
+    "text": "pharmacist or you're into healthare why",
+    "start": 788.96,
+    "duration": 3.04
+  },
+  {
+    "text": "technology just tell them the reason",
+    "start": 790.56,
+    "duration": 4.16
+  },
+  {
+    "text": "okay personally for me is to solve all",
+    "start": 792.0,
+    "duration": 4.16
+  },
+  {
+    "text": "related problems due to my personal",
+    "start": 794.72,
+    "duration": 4.16
+  },
+  {
+    "text": "experiences with",
+    "start": 796.16,
+    "duration": 5.04
+  },
+  {
+    "text": "um the healthare system so then have a",
+    "start": 798.88,
+    "duration": 4.24
+  },
+  {
+    "text": "solid motivation for going into tech",
+    "start": 801.2,
+    "duration": 3.6
+  },
+  {
+    "text": "then after having a solid motivation you",
+    "start": 803.12,
+    "duration": 4.24
+  },
+  {
+    "text": "need to have to find a mentor honestly",
+    "start": 804.8,
+    "duration": 4.16
+  },
+  {
+    "text": "because a mentor will be the one to like",
+    "start": 807.36,
+    "duration": 3.12
+  },
+  {
+    "text": "guide you one of the mistakes I need",
+    "start": 808.96,
+    "duration": 3.6
+  },
+  {
+    "text": "especially while learning graphic",
+    "start": 810.48,
+    "duration": 4.56
+  },
+  {
+    "text": "design. I just went online like let me",
+    "start": 812.56,
+    "duration": 4.56
+  },
+  {
+    "text": "just send it in online and it kind of",
+    "start": 815.04,
+    "duration": 5.84
+  },
+  {
+    "text": "reduce the process. So find a mentor.",
+    "start": 817.12,
+    "duration": 5.68
+  },
+  {
+    "text": "Finding a mentor and not necessarily",
+    "start": 820.88,
+    "duration": 3.76
+  },
+  {
+    "text": "need to have someone you talk to one on",
+    "start": 822.8,
+    "duration": 4.4
+  },
+  {
+    "text": "one can be someone online that you see",
+    "start": 824.64,
+    "duration": 6.88
+  },
+  {
+    "text": "that you follow that you try to know",
+    "start": 827.2,
+    "duration": 6.4
+  },
+  {
+    "text": "whatever the knowledge learn from the",
+    "start": 831.52,
+    "duration": 4.8
+  },
+  {
+    "text": "person he or she has. Then also you need",
+    "start": 833.6,
+    "duration": 4.96
+  },
+  {
+    "text": "to have an accountability accountability",
+    "start": 836.32,
+    "duration": 4.64
+  },
+  {
+    "text": "partner like okay aside from having a",
+    "start": 838.56,
+    "duration": 4.24
+  },
+  {
+    "text": "mentor mentor mentor you can form a",
+    "start": 840.96,
+    "duration": 4.32
+  },
+  {
+    "text": "group of people but just two people okay",
+    "start": 842.8,
+    "duration": 4.48
+  },
+  {
+    "text": "that have similar interest okay I'm",
+    "start": 845.28,
+    "duration": 3.52
+  },
+  {
+    "text": "interested in this you are also",
+    "start": 847.28,
+    "duration": 4.72
+  },
+  {
+    "text": "interested in it so let's team up and",
+    "start": 848.8,
+    "duration": 5.12
+  },
+  {
+    "text": "learn together then why learning let's",
+    "start": 852.0,
+    "duration": 3.92
+  },
+  {
+    "text": "say okay let's try to tell ourselves",
+    "start": 853.92,
+    "duration": 4.0
+  },
+  {
+    "text": "what we've learned and make yourself",
+    "start": 855.92,
+    "duration": 4.32
+  },
+  {
+    "text": "accountable to whatever you're doing",
+    "start": 857.92,
+    "duration": 4.4
+  },
+  {
+    "text": "then there are many online resources",
+    "start": 860.24,
+    "duration": 5.6
+  },
+  {
+    "text": "that are available very many from coer",
+    "start": 862.32,
+    "duration": 5.28
+  },
+  {
+    "text": "to huden",
+    "start": 865.84,
+    "duration": 6.32
+  },
+  {
+    "text": "that one can have access to. So you can",
+    "start": 867.6,
+    "duration": 8.08
+  },
+  {
+    "text": "use that as a guide for learning. Then",
+    "start": 872.16,
+    "duration": 5.76
+  },
+  {
+    "text": "if possible you can join organizations",
+    "start": 875.68,
+    "duration": 4.88
+  },
+  {
+    "text": "or let's say a learning platform that",
+    "start": 877.92,
+    "duration": 4.4
+  },
+  {
+    "text": "would also help to enhance the process",
+    "start": 880.56,
+    "duration": 4.56
+  },
+  {
+    "text": "of just learning alone because aside the",
+    "start": 882.32,
+    "duration": 4.8
+  },
+  {
+    "text": "accountability partner and even you can",
+    "start": 885.12,
+    "duration": 4.24
+  },
+  {
+    "text": "even get the partner the accountability",
+    "start": 887.12,
+    "duration": 4.32
+  },
+  {
+    "text": "partner I mentioned earlier from you",
+    "start": 889.36,
+    "duration": 4.0
+  },
+  {
+    "text": "training organizations or learning",
+    "start": 891.44,
+    "duration": 6.08
+  },
+  {
+    "text": "platform. So then that would also",
+    "start": 893.36,
+    "duration": 6.8
+  },
+  {
+    "text": "make the process or make this um process",
+    "start": 897.52,
+    "duration": 4.96
+  },
+  {
+    "text": "smooth. Then you need to keep on",
+    "start": 900.16,
+    "duration": 3.84
+  },
+  {
+    "text": "practicing.",
+    "start": 902.48,
+    "duration": 3.12
+  },
+  {
+    "text": "You need to keep on practicing because",
+    "start": 904.0,
+    "duration": 2.96
+  },
+  {
+    "text": "you need to keep on updating on",
+    "start": 905.6,
+    "duration": 2.8
+  },
+  {
+    "text": "knowledge. That's what tech is all",
+    "start": 906.96,
+    "duration": 3.92
+  },
+  {
+    "text": "about. You find new thing every day. And",
+    "start": 908.4,
+    "duration": 5.68
+  },
+  {
+    "text": "people are saying like AI will like",
+    "start": 910.88,
+    "duration": 7.04
+  },
+  {
+    "text": "um replace human. AI can't replace",
+    "start": 914.08,
+    "duration": 5.92
+  },
+  {
+    "text": "humans. Yeah. AI can't. It's not",
+    "start": 917.92,
+    "duration": 4.48
+  },
+  {
+    "text": "possible. Just that we need to level up.",
+    "start": 920.0,
+    "duration": 3.52
+  },
+  {
+    "text": "That's the thing. We need to like go",
+    "start": 922.4,
+    "duration": 2.64
+  },
+  {
+    "text": "with the trend. we need to like level up",
+    "start": 923.52,
+    "duration": 4.72
+  },
+  {
+    "text": "our skills. So with that if that is if",
+    "start": 925.04,
+    "duration": 6.64
+  },
+  {
+    "text": "one is putting that into consideration",
+    "start": 928.24,
+    "duration": 5.84
+  },
+  {
+    "text": "AI can never replace cuz human will",
+    "start": 931.68,
+    "duration": 3.92
+  },
+  {
+    "text": "always there is always need for human",
+    "start": 934.08,
+    "duration": 3.6
+  },
+  {
+    "text": "interaction and there's always need for",
+    "start": 935.6,
+    "duration": 5.36
+  },
+  {
+    "text": "human to human interaction. So then also",
+    "start": 937.68,
+    "duration": 5.76
+  },
+  {
+    "text": "networking, networking is very",
+    "start": 940.96,
+    "duration": 5.84
+  },
+  {
+    "text": "important. One needs to network to one",
+    "start": 943.44,
+    "duration": 7.44
+  },
+  {
+    "text": "needs to network because it helps in um",
+    "start": 946.8,
+    "duration": 6.0
+  },
+  {
+    "text": "bridging. It also helps in it helps in",
+    "start": 950.88,
+    "duration": 4.08
+  },
+  {
+    "text": "the learning process to be smoother",
+    "start": 952.8,
+    "duration": 6.8
+  },
+  {
+    "text": "networking. Then if in healthare okay so",
+    "start": 954.96,
+    "duration": 6.32
+  },
+  {
+    "text": "you want to go into UX design in",
+    "start": 959.6,
+    "duration": 4.48
+  },
+  {
+    "text": "healthare just know that it's not it's",
+    "start": 961.28,
+    "duration": 5.44
+  },
+  {
+    "text": "also good to like replicate apps that",
+    "start": 964.08,
+    "duration": 5.68
+  },
+  {
+    "text": "already available like WhatsApp um",
+    "start": 966.72,
+    "duration": 4.56
+  },
+  {
+    "text": "financial",
+    "start": 969.76,
+    "duration": 4.08
+  },
+  {
+    "text": "platform it's good it helps in making it",
+    "start": 971.28,
+    "duration": 5.28
+  },
+  {
+    "text": "helps in learning it helps in making the",
+    "start": 973.84,
+    "duration": 4.8
+  },
+  {
+    "text": "learning process faster and easier by by",
+    "start": 976.56,
+    "duration": 6.08
+  },
+  {
+    "text": "making by practicing but look at look",
+    "start": 978.64,
+    "duration": 6.32
+  },
+  {
+    "text": "further don't just replicate all these",
+    "start": 982.64,
+    "duration": 4.64
+  },
+  {
+    "text": "platforms There are some problems in",
+    "start": 984.96,
+    "duration": 4.16
+  },
+  {
+    "text": "healthare for instance in pharmacy you",
+    "start": 987.28,
+    "duration": 4.0
+  },
+  {
+    "text": "can see medication adment you can make a",
+    "start": 989.12,
+    "duration": 5.52
+  },
+  {
+    "text": "platform that would like solve that",
+    "start": 991.28,
+    "duration": 6.24
+  },
+  {
+    "text": "problem. So like look beyond replicating",
+    "start": 994.64,
+    "duration": 6.16
+  },
+  {
+    "text": "platforms like solve you problems apply",
+    "start": 997.52,
+    "duration": 6.24
+  },
+  {
+    "text": "design thinking make it practical. So",
+    "start": 1000.8,
+    "duration": 5.84
+  },
+  {
+    "text": "design thinking apply it in problems in",
+    "start": 1003.76,
+    "duration": 4.48
+  },
+  {
+    "text": "healthcare but that will make you stand",
+    "start": 1006.64,
+    "duration": 5.12
+  },
+  {
+    "text": "out from just a general UI UX",
+    "start": 1008.24,
+    "duration": 6.0
+  },
+  {
+    "text": ">> individual or someone in UIUX. So then",
+    "start": 1011.76,
+    "duration": 5.92
+  },
+  {
+    "text": "also look then um there are guidelines",
+    "start": 1014.24,
+    "duration": 5.44
+  },
+  {
+    "text": "available by recognized international",
+    "start": 1017.68,
+    "duration": 6.64
+  },
+  {
+    "text": "bodies like WH in healthcare for digital",
+    "start": 1019.68,
+    "duration": 6.72
+  },
+  {
+    "text": "intervention in healthcare like you can",
+    "start": 1024.32,
+    "duration": 3.76
+  },
+  {
+    "text": "go through those recommendations that",
+    "start": 1026.4,
+    "duration": 4.24
+  },
+  {
+    "text": "will give you like an informed insight",
+    "start": 1028.08,
+    "duration": 5.44
+  },
+  {
+    "text": "on how to approach the whole idea for",
+    "start": 1030.64,
+    "duration": 5.2
+  },
+  {
+    "text": "inance there is um if you're trying to",
+    "start": 1033.52,
+    "duration": 4.64
+  },
+  {
+    "text": "make a mobile application now for",
+    "start": 1035.84,
+    "duration": 4.08
+  },
+  {
+    "text": "someone with diabetes or hypertention",
+    "start": 1038.16,
+    "duration": 4.4
+  },
+  {
+    "text": "there's a recommendation by WH a",
+    "start": 1039.92,
+    "duration": 3.84
+  },
+  {
+    "text": "guideline by",
+    "start": 1042.56,
+    "duration": 2.96
+  },
+  {
+    "text": "to follow. So if you go through that so",
+    "start": 1043.76,
+    "duration": 4.08
+  },
+  {
+    "text": "that would help and there is for anxiety",
+    "start": 1045.52,
+    "duration": 4.56
+  },
+  {
+    "text": "and depression, there is for myopia,",
+    "start": 1047.84,
+    "duration": 4.72
+  },
+  {
+    "text": "there is for cyba cancer too. There are",
+    "start": 1050.08,
+    "duration": 5.6
+  },
+  {
+    "text": "many you can available on wh you can",
+    "start": 1052.56,
+    "duration": 7.44
+  },
+  {
+    "text": "check them there and it will also inform",
+    "start": 1055.68,
+    "duration": 7.76
+  },
+  {
+    "text": "your design process. So I think that",
+    "start": 1060.0,
+    "duration": 6.88
+  },
+  {
+    "text": "should be all. Then showcase your work",
+    "start": 1063.44,
+    "duration": 5.12
+  },
+  {
+    "text": "that should very important. I think I",
+    "start": 1066.88,
+    "duration": 4.48
+  },
+  {
+    "text": "still fall into into this category too",
+    "start": 1068.56,
+    "duration": 5.04
+  },
+  {
+    "text": "like you need to like showcase your work",
+    "start": 1071.36,
+    "duration": 4.88
+  },
+  {
+    "text": "there's no need for you to be perfect",
+    "start": 1073.6,
+    "duration": 5.36
+  },
+  {
+    "text": "just showcase it put it online for",
+    "start": 1076.24,
+    "duration": 4.56
+  },
+  {
+    "text": "designer there is behance platform that",
+    "start": 1078.96,
+    "duration": 4.08
+  },
+  {
+    "text": "you can showcase your work for designers",
+    "start": 1080.8,
+    "duration": 4.48
+  },
+  {
+    "text": "and even if it's LinkedIn you can use it",
+    "start": 1083.04,
+    "duration": 4.08
+  },
+  {
+    "text": "so showcase your work that would also",
+    "start": 1085.28,
+    "duration": 4.24
+  },
+  {
+    "text": "help but you don't know who is that like",
+    "start": 1087.12,
+    "duration": 4.08
+  },
+  {
+    "text": "reach out to you that oh you have this",
+    "start": 1089.52,
+    "duration": 4.48
+  },
+  {
+    "text": "huge card can you with this particular",
+    "start": 1091.2,
+    "duration": 5.36
+  },
+  {
+    "text": "project or not so you don't need to have",
+    "start": 1094.0,
+    "duration": 4.16
+  },
+  {
+    "text": "like you don't need to be a",
+    "start": 1096.56,
+    "duration": 3.2
+  },
+  {
+    "text": "professional. You can you can showcase",
+    "start": 1098.16,
+    "duration": 5.6
+  },
+  {
+    "text": "your work as a novice. So don't be",
+    "start": 1099.76,
+    "duration": 5.04
+  },
+  {
+    "text": "welcome to",
+    "start": 1103.76,
+    "duration": 3.92
+  },
+  {
+    "text": ">> Yeah. Yeah. So I think I think that's um",
+    "start": 1104.8,
+    "duration": 7.04
+  },
+  {
+    "text": "that's quite a lot to even digest. So",
+    "start": 1107.68,
+    "duration": 5.76
+  },
+  {
+    "text": "yeah, so thank you so much or is there",
+    "start": 1111.84,
+    "duration": 2.96
+  },
+  {
+    "text": "any final notes you want to add before",
+    "start": 1113.44,
+    "duration": 4.16
+  },
+  {
+    "text": "we wrap up? Okay, I think I have",
+    "start": 1114.8,
+    "duration": 4.48
+  },
+  {
+    "text": "mentioned everything I want to say, but",
+    "start": 1117.6,
+    "duration": 4.0
+  },
+  {
+    "text": "to wrap up, if you're a pharmacist or",
+    "start": 1119.28,
+    "duration": 5.12
+  },
+  {
+    "text": "you a pharmacy student or even a out",
+    "start": 1121.6,
+    "duration": 4.8
+  },
+  {
+    "text": "someone studing a medical course or",
+    "start": 1124.4,
+    "duration": 3.52
+  },
+  {
+    "text": "health related course and you're",
+    "start": 1126.4,
+    "duration": 5.36
+  },
+  {
+    "text": "interested in going into tech or let me",
+    "start": 1127.92,
+    "duration": 6.96
+  },
+  {
+    "text": "say UX and UI design in particular, just",
+    "start": 1131.76,
+    "duration": 6.48
+  },
+  {
+    "text": "try to like network with people online",
+    "start": 1134.88,
+    "duration": 5.68
+  },
+  {
+    "text": "resources available and also the",
+    "start": 1138.24,
+    "duration": 4.0
+  },
+  {
+    "text": "guidelines I mentioned earlier. It makes",
+    "start": 1140.56,
+    "duration": 4.4
+  },
+  {
+    "text": "you have a more informed like it makes",
+    "start": 1142.24,
+    "duration": 5.12
+  },
+  {
+    "text": "it gives your work credibility like oh",
+    "start": 1144.96,
+    "duration": 5.44
+  },
+  {
+    "text": "okay this person did this but putting",
+    "start": 1147.36,
+    "duration": 5.12
+  },
+  {
+    "text": "following who guidelines you did this.",
+    "start": 1150.4,
+    "duration": 3.44
+  },
+  {
+    "text": "So like it gives your work more",
+    "start": 1152.48,
+    "duration": 4.72
+  },
+  {
+    "text": "credibility and also and whatever design",
+    "start": 1153.84,
+    "duration": 5.2
+  },
+  {
+    "text": "or whatever project you want to embark",
+    "start": 1157.2,
+    "duration": 4.48
+  },
+  {
+    "text": "on always put the users",
+    "start": 1159.04,
+    "duration": 5.6
+  },
+  {
+    "text": "at the center and even even in",
+    "start": 1161.68,
+    "duration": 4.96
+  },
+  {
+    "text": "healthcare now patient is at the center",
+    "start": 1164.64,
+    "duration": 3.92
+  },
+  {
+    "text": "so put users at the center and if you",
+    "start": 1166.64,
+    "duration": 4.24
+  },
+  {
+    "text": "are doing anything related to healthare",
+    "start": 1168.56,
+    "duration": 3.68
+  },
+  {
+    "text": "there is no how even though if it's for",
+    "start": 1170.88,
+    "duration": 3.92
+  },
+  {
+    "text": "the patient you need to involve health",
+    "start": 1172.24,
+    "duration": 5.6
+  },
+  {
+    "text": "care professionals because there is no I",
+    "start": 1174.8,
+    "duration": 4.88
+  },
+  {
+    "text": "think it's part of the guideline for wh",
+    "start": 1177.84,
+    "duration": 3.2
+  },
+  {
+    "text": "that even though you're making something",
+    "start": 1179.68,
+    "duration": 3.84
+  },
+  {
+    "text": "for the patient Healthare professionals",
+    "start": 1181.04,
+    "duration": 5.28
+  },
+  {
+    "text": "has to be part of the whole process.",
+    "start": 1183.52,
+    "duration": 4.64
+  },
+  {
+    "text": "They has to be involved because there's",
+    "start": 1186.32,
+    "duration": 4.32
+  },
+  {
+    "text": "no how they are the one that interacts",
+    "start": 1188.16,
+    "duration": 5.36
+  },
+  {
+    "text": "with this patients. They would like be",
+    "start": 1190.64,
+    "duration": 4.72
+  },
+  {
+    "text": "in the best position to say that okay",
+    "start": 1193.52,
+    "duration": 4.08
+  },
+  {
+    "text": "this is what and what they are going",
+    "start": 1195.36,
+    "duration": 3.52
+  },
+  {
+    "text": "through. This is what that would be",
+    "start": 1197.6,
+    "duration": 3.76
+  },
+  {
+    "text": "useful to them and also be useful to the",
+    "start": 1198.88,
+    "duration": 5.6
+  },
+  {
+    "text": "professionals. So always involve them in",
+    "start": 1201.36,
+    "duration": 4.64
+  },
+  {
+    "text": "you don't need to go to hospital. So you",
+    "start": 1204.48,
+    "duration": 3.84
+  },
+  {
+    "text": "can have being a medical person there's",
+    "start": 1206.0,
+    "duration": 5.04
+  },
+  {
+    "text": "no how you have people in your field as",
+    "start": 1208.32,
+    "duration": 4.72
+  },
+  {
+    "text": "friends or network they can reach out to",
+    "start": 1211.04,
+    "duration": 4.32
+  },
+  {
+    "text": "just send a message there could be an",
+    "start": 1213.04,
+    "duration": 3.92
+  },
+  {
+    "text": "online survey they just sent to them to",
+    "start": 1215.36,
+    "duration": 3.44
+  },
+  {
+    "text": "hear their view about the whole thing.",
+    "start": 1216.96,
+    "duration": 3.76
+  },
+  {
+    "text": "So just like put the patient at the",
+    "start": 1218.8,
+    "duration": 3.44
+  },
+  {
+    "text": "center and by putting the patient at",
+    "start": 1220.72,
+    "duration": 2.88
+  },
+  {
+    "text": "sorry the users at the center in this",
+    "start": 1222.24,
+    "duration": 2.72
+  },
+  {
+    "text": "case and while putting the users at the",
+    "start": 1223.6,
+    "duration": 4.8
+  },
+  {
+    "text": "center you need to also carry the care",
+    "start": 1224.96,
+    "duration": 4.72
+  },
+  {
+    "text": "professional alone. And another thing",
+    "start": 1228.4,
+    "duration": 4.16
+  },
+  {
+    "text": "again is you're not just designing for",
+    "start": 1229.68,
+    "duration": 5.84
+  },
+  {
+    "text": "users just general user like in the case",
+    "start": 1232.56,
+    "duration": 6.64
+  },
+  {
+    "text": "of banking hub or a food ordering app",
+    "start": 1235.52,
+    "duration": 5.36
+  },
+  {
+    "text": "you're designing for people that are",
+    "start": 1239.2,
+    "duration": 4.88
+  },
+  {
+    "text": "already in stress situation like okay",
+    "start": 1240.88,
+    "duration": 6.64
+  },
+  {
+    "text": "they needed something fast and in some",
+    "start": 1244.08,
+    "duration": 5.6
+  },
+  {
+    "text": "cases might be do it might life or death",
+    "start": 1247.52,
+    "duration": 4.56
+  },
+  {
+    "text": "might be involved. So you have to put",
+    "start": 1249.68,
+    "duration": 4.08
+  },
+  {
+    "text": "that into consideration. You're not just",
+    "start": 1252.08,
+    "duration": 4.4
+  },
+  {
+    "text": "designing for trust any users. You're",
+    "start": 1253.76,
+    "duration": 5.28
+  },
+  {
+    "text": "designing for people that are sick or",
+    "start": 1256.48,
+    "duration": 4.8
+  },
+  {
+    "text": "people in stress situations. So you have",
+    "start": 1259.04,
+    "duration": 5.04
+  },
+  {
+    "text": "to your design has to be like simple as",
+    "start": 1261.28,
+    "duration": 4.88
+  },
+  {
+    "text": "simple as possible. And so it has to be",
+    "start": 1264.08,
+    "duration": 5.92
+  },
+  {
+    "text": "so simple then easy to comprehend. So",
+    "start": 1266.16,
+    "duration": 5.52
+  },
+  {
+    "text": "just the important stuff has to be",
+    "start": 1270.0,
+    "duration": 4.72
+  },
+  {
+    "text": "there. So that too has to be in",
+    "start": 1271.68,
+    "duration": 6.56
+  },
+  {
+    "text": "consideration like not just ying users,",
+    "start": 1274.72,
+    "duration": 4.96
+  },
+  {
+    "text": "people that are stressed, people that",
+    "start": 1278.24,
+    "duration": 3.36
+  },
+  {
+    "text": "are sick or taking care of someone that",
+    "start": 1279.68,
+    "duration": 4.4
+  },
+  {
+    "text": "is sick and the information has to be",
+    "start": 1281.6,
+    "duration": 3.92
+  },
+  {
+    "text": "straight.",
+    "start": 1284.08,
+    "duration": 3.12
+  },
+  {
+    "text": ">> Oh yeah, thank you so much. Uh so I",
+    "start": 1285.52,
+    "duration": 3.84
+  },
+  {
+    "text": "think uh the WHO thingy you mentioned is",
+    "start": 1287.2,
+    "duration": 3.84
+  },
+  {
+    "text": "so important too even for me there are",
+    "start": 1289.36,
+    "duration": 3.04
+  },
+  {
+    "text": "things I'm working on and I'm now",
+    "start": 1291.04,
+    "duration": 3.36
+  },
+  {
+    "text": "realizing that I have to consider the",
+    "start": 1292.4,
+    "duration": 4.64
+  },
+  {
+    "text": "who. So thank you for actually for that",
+    "start": 1294.4,
+    "duration": 5.76
+  },
+  {
+    "text": "for that point. I think it's",
+    "start": 1297.04,
+    "duration": 4.56
+  },
+  {
+    "text": "I know they are but I've never really",
+    "start": 1300.16,
+    "duration": 3.28
+  },
+  {
+    "text": "considered and say okay let's check this",
+    "start": 1301.6,
+    "duration": 3.76
+  },
+  {
+    "text": "on some stuff I'm working on. So I think",
+    "start": 1303.44,
+    "duration": 3.76
+  },
+  {
+    "text": "that is very useful for me as well. So",
+    "start": 1305.36,
+    "duration": 3.92
+  },
+  {
+    "text": "thank you so much for that. I think I",
+    "start": 1307.2,
+    "duration": 3.92
+  },
+  {
+    "text": "will wrap up now. Until next time my",
+    "start": 1309.28,
+    "duration": 4.88
+  },
+  {
+    "text": "name is Gabriel for the Medit community.",
+    "start": 1311.12,
+    "duration": 4.48
+  },
+  {
+    "text": ">> Thank you for inviting me.",
+    "start": 1314.16,
+    "duration": 5.24
+  },
+  {
+    "text": ">> You're welcome. You're welcome.",
+    "start": 1315.6,
+    "duration": 3.8
+  }
+]

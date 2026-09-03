@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Medics in Tech AI</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0f1419; color: #e6e6e6;
+      display: flex; align-items: center; justify-content: center;
+      min-height: 100vh; padding: 20px;
+    }
+    .card { width: 100%; max-width: 380px; }
+    h1 { font-size: 26px; margin-bottom: 6px; }
+    .sub { color: #8b96a3; font-size: 14px; margin-bottom: 28px; }
+    label { display: block; font-size: 13px; color: #8b96a3; margin-bottom: 6px; }
+    input {
+      width: 100%; padding: 12px 14px; margin-bottom: 18px;
+      background: #1a2027; border: 1px solid #2a333d; border-radius: 8px;
+      color: #e6e6e6; font-size: 15px;
+    }
+    input:focus { outline: none; border-color: #4a9eff; }
+    button {
+      width: 100%; padding: 12px; background: #4a9eff; border: none;
+      border-radius: 8px; color: #fff; font-size: 15px; font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { background: #3b8ae6; }
+    .error {
+      background: #3d1f1f; border: 1px solid #6b2f2f; color: #ff9b9b;
+      padding: 10px 14px; border-radius: 8px; font-size: 14px; margin-bottom: 18px;
+    }
+    .switch { text-align: center; margin-top: 20px; font-size: 14px; color: #8b96a3; }
+    .switch a { color: #4a9eff; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Medics in Tech AI</h1>
+    <p class="sub">Ask questions across the podcast archive.</p>
+
+    {% if error %}<div class="error">{{ error }}</div>{% endif %}
+
+    <form method="POST" action="{{ url_for('signup') if mode == 'signup' else url_for('login') }}">
+      <label for="username">Username</label>
+      <input type="text" id="username" name="username" autocomplete="username" required autofocus>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password"
+             autocomplete="{{ 'new-password' if mode == 'signup' else 'current-password' }}" required>
+
+      <button type="submit">{{ "Create account" if mode == 'signup' else "Log in" }}</button>
+    </form>
+
+    <p class="switch">
+      {% if mode == 'signup' %}
+        Already have an account? <a href="{{ url_for('login') }}">Log in</a>
+      {% else %}
+        No account yet? <a href="{{ url_for('signup') }}">Sign up</a>
+      {% endif %}
+    </p>
+  </div>
+</body>
+</html>

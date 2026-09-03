@@ -1,0 +1,3877 @@
+[
+  {
+    "text": "Hello there. Thank you for joining us",
+    "start": 13.52,
+    "duration": 5.2
+  },
+  {
+    "text": "today on um a podcast. As always, I have",
+    "start": 15.44,
+    "duration": 5.6
+  },
+  {
+    "text": "an amazing guest in the studio who is",
+    "start": 18.72,
+    "duration": 4.0
+  },
+  {
+    "text": "going to be giving us some insights",
+    "start": 21.04,
+    "duration": 4.56
+  },
+  {
+    "text": "around what he's into. I'm excited",
+    "start": 22.72,
+    "duration": 4.64
+  },
+  {
+    "text": "myself because I think this is the very",
+    "start": 25.6,
+    "duration": 6.0
+  },
+  {
+    "text": "first time I'm having someone uh who",
+    "start": 27.36,
+    "duration": 7.28
+  },
+  {
+    "text": "works at the intersection of data and uh",
+    "start": 31.6,
+    "duration": 4.56
+  },
+  {
+    "text": "clinical",
+    "start": 34.64,
+    "duration": 3.92
+  },
+  {
+    "text": "uh research as well. So I'm quite uh",
+    "start": 36.16,
+    "duration": 5.36
+  },
+  {
+    "text": "fascinated by the questions we're going",
+    "start": 38.56,
+    "duration": 6.16
+  },
+  {
+    "text": "to ask. So welcome. How you doing today?",
+    "start": 41.52,
+    "duration": 5.6
+  },
+  {
+    "text": ">> I'm fine, thank you.",
+    "start": 44.72,
+    "duration": 3.6
+  },
+  {
+    "text": ">> Yeah, I'm doing well as well.",
+    "start": 47.12,
+    "duration": 3.92
+  },
+  {
+    "text": ">> Thank you for this um opportunity.",
+    "start": 48.32,
+    "duration": 4.48
+  },
+  {
+    "text": ">> Yeah. So so I will just go through your",
+    "start": 51.04,
+    "duration": 5.92
+  },
+  {
+    "text": "well. So Dr. Jude Ome is our guest today",
+    "start": 52.8,
+    "duration": 6.0
+  },
+  {
+    "text": "and he's a passionate medical doctor",
+    "start": 56.96,
+    "duration": 3.6
+  },
+  {
+    "text": "with strong interest in leveraging",
+    "start": 58.8,
+    "duration": 4.88
+  },
+  {
+    "text": "health data digital tools and artificial",
+    "start": 60.56,
+    "duration": 5.6
+  },
+  {
+    "text": "intelligence to improve health policy",
+    "start": 63.68,
+    "duration": 5.28
+  },
+  {
+    "text": "and clinical decision making with a",
+    "start": 66.16,
+    "duration": 5.2
+  },
+  {
+    "text": "vision for a smarter datadriven",
+    "start": 68.96,
+    "duration": 4.24
+  },
+  {
+    "text": "healthcare system. He's committed to",
+    "start": 71.36,
+    "duration": 3.36
+  },
+  {
+    "text": "exploring the intersection of medicine",
+    "start": 73.2,
+    "duration": 3.92
+  },
+  {
+    "text": "and technology to enhance patient",
+    "start": 74.72,
+    "duration": 5.6
+  },
+  {
+    "text": "outcomes and inform evidence-based uh",
+    "start": 77.12,
+    "duration": 5.6
+  },
+  {
+    "text": "practices. his work reflect a growing",
+    "start": 80.32,
+    "duration": 4.16
+  },
+  {
+    "text": "dedication to the future of healthcare",
+    "start": 82.72,
+    "duration": 4.4
+  },
+  {
+    "text": "innovation and its practical impact on",
+    "start": 84.48,
+    "duration": 6.8
+  },
+  {
+    "text": "systems and lives. So yeah um very very",
+    "start": 87.12,
+    "duration": 5.52
+  },
+  {
+    "text": "uh interesting discussion we're going to",
+    "start": 91.28,
+    "duration": 3.6
+  },
+  {
+    "text": "have today uh we're going to be talking",
+    "start": 92.64,
+    "duration": 5.6
+  },
+  {
+    "text": "around landscape of data you know data",
+    "start": 94.88,
+    "duration": 5.68
+  },
+  {
+    "text": "sourcing data analysis in Africa your",
+    "start": 98.24,
+    "duration": 4.88
+  },
+  {
+    "text": "experience the way forward and all that",
+    "start": 100.56,
+    "duration": 5.36
+  },
+  {
+    "text": "so so good to have you",
+    "start": 103.12,
+    "duration": 3.36
+  },
+  {
+    "text": ">> all right thank you",
+    "start": 105.92,
+    "duration": 2.72
+  },
+  {
+    "text": ">> so yeah so let's even get to me too who",
+    "start": 106.48,
+    "duration": 5.84
+  },
+  {
+    "text": "is Dr. or ome if you are to describe",
+    "start": 108.64,
+    "duration": 5.52
+  },
+  {
+    "text": "yourself to someone who maybe want to",
+    "start": 112.32,
+    "duration": 4.0
+  },
+  {
+    "text": "invest in you or something like you know",
+    "start": 114.16,
+    "duration": 3.84
+  },
+  {
+    "text": "who want to invest in what you do is",
+    "start": 116.32,
+    "duration": 3.44
+  },
+  {
+    "text": "interested in what you do how you",
+    "start": 118.0,
+    "duration": 3.68
+  },
+  {
+    "text": "describe yourself",
+    "start": 119.76,
+    "duration": 4.72
+  },
+  {
+    "text": ">> yeah I think u also listening uh from my",
+    "start": 121.68,
+    "duration": 4.64
+  },
+  {
+    "text": "end here when you're describing me",
+    "start": 124.48,
+    "duration": 4.4
+  },
+  {
+    "text": "myself uh that's even interesting anyway",
+    "start": 126.32,
+    "duration": 7.52
+  },
+  {
+    "text": "so um yeah don't mind me so I'm Jew do",
+    "start": 128.88,
+    "duration": 7.68
+  },
+  {
+    "text": "I'm a medical doctor",
+    "start": 133.84,
+    "duration": 5.2
+  },
+  {
+    "text": "and um I have interest just like read if",
+    "start": 136.56,
+    "duration": 4.08
+  },
+  {
+    "text": "I have interest and passion in digital",
+    "start": 139.04,
+    "duration": 4.8
+  },
+  {
+    "text": "health which um for about 3 or 4 years",
+    "start": 140.64,
+    "duration": 6.48
+  },
+  {
+    "text": "of my life um I've invested much into",
+    "start": 143.84,
+    "duration": 5.52
+  },
+  {
+    "text": "trying to understand intersection before",
+    "start": 147.12,
+    "duration": 6.56
+  },
+  {
+    "text": "between health and um digital tools as",
+    "start": 149.36,
+    "duration": 7.28
+  },
+  {
+    "text": "we all know that um technology is almost",
+    "start": 153.68,
+    "duration": 5.44
+  },
+  {
+    "text": "taking over everywhere and um we don't",
+    "start": 156.64,
+    "duration": 3.84
+  },
+  {
+    "text": "want the health sector to be left in",
+    "start": 159.12,
+    "duration": 5.28
+  },
+  {
+    "text": "limbo when it comes to area like this",
+    "start": 160.48,
+    "duration": 6.08
+  },
+  {
+    "text": "and one of the places where digital",
+    "start": 164.4,
+    "duration": 3.84
+  },
+  {
+    "text": "tools playing very important role in",
+    "start": 166.56,
+    "duration": 4.48
+  },
+  {
+    "text": "terms of um ease usage is in the health",
+    "start": 168.24,
+    "duration": 6.48
+  },
+  {
+    "text": "care space and um this is area where I",
+    "start": 171.04,
+    "duration": 6.64
+  },
+  {
+    "text": "am. I've um",
+    "start": 174.72,
+    "duration": 5.2
+  },
+  {
+    "text": "done so many things including um getting",
+    "start": 177.68,
+    "duration": 3.76
+  },
+  {
+    "text": "a masters in digital health from the",
+    "start": 179.92,
+    "duration": 4.88
+  },
+  {
+    "text": "University of Bristol which is um one of",
+    "start": 181.44,
+    "duration": 5.2
+  },
+  {
+    "text": "the places that exposed me a lot in",
+    "start": 184.8,
+    "duration": 3.52
+  },
+  {
+    "text": "terms of the importance of digital",
+    "start": 186.64,
+    "duration": 3.6
+  },
+  {
+    "text": "health and importance of technologies in",
+    "start": 188.32,
+    "duration": 4.96
+  },
+  {
+    "text": "advancing the healthcare practice. So um",
+    "start": 190.24,
+    "duration": 4.96
+  },
+  {
+    "text": "aside that I've also had some things to",
+    "start": 193.28,
+    "duration": 5.76
+  },
+  {
+    "text": "do with the head data research UK which",
+    "start": 195.2,
+    "duration": 5.6
+  },
+  {
+    "text": "to recognize them here they the one that",
+    "start": 199.04,
+    "duration": 4.4
+  },
+  {
+    "text": "sponsored me in my uh master's degree so",
+    "start": 200.8,
+    "duration": 4.4
+  },
+  {
+    "text": "I still thank them and they think big",
+    "start": 203.44,
+    "duration": 5.44
+  },
+  {
+    "text": "scholars of the University of Bristol so",
+    "start": 205.2,
+    "duration": 6.08
+  },
+  {
+    "text": "and since then um it's been from one",
+    "start": 208.88,
+    "duration": 4.96
+  },
+  {
+    "text": "place to the other one or the other um",
+    "start": 211.28,
+    "duration": 4.0
+  },
+  {
+    "text": "trying to understand the digital health",
+    "start": 213.84,
+    "duration": 3.76
+  },
+  {
+    "text": "space and um try to make sure that there",
+    "start": 215.28,
+    "duration": 4.48
+  },
+  {
+    "text": "is um accelerated usage of digital",
+    "start": 217.6,
+    "duration": 5.36
+  },
+  {
+    "text": "health in term especially in terms of um",
+    "start": 219.76,
+    "duration": 5.28
+  },
+  {
+    "text": "uh uh trying to leverage universal",
+    "start": 222.96,
+    "duration": 4.56
+  },
+  {
+    "text": "health coverage. Thank you so much.",
+    "start": 225.04,
+    "duration": 4.08
+  },
+  {
+    "text": ">> Yeah, thank you. So, so let's look at",
+    "start": 227.52,
+    "duration": 3.84
+  },
+  {
+    "text": "your masters in Bristol first because I",
+    "start": 229.12,
+    "duration": 4.08
+  },
+  {
+    "text": "check I think I checked the models cuz I",
+    "start": 231.36,
+    "duration": 3.68
+  },
+  {
+    "text": "have a friend as well who's currently",
+    "start": 233.2,
+    "duration": 5.44
+  },
+  {
+    "text": "finishing uh that as well this year. Um,",
+    "start": 235.04,
+    "duration": 6.08
+  },
+  {
+    "text": "I don't know maybe you know her. She's a",
+    "start": 238.64,
+    "duration": 3.92
+  },
+  {
+    "text": "friend. She's she's doing the same",
+    "start": 241.12,
+    "duration": 3.52
+  },
+  {
+    "text": "program as you you said you've done and",
+    "start": 242.56,
+    "duration": 2.64
+  },
+  {
+    "text": "I see that",
+    "start": 244.64,
+    "duration": 4.56
+  },
+  {
+    "text": ">> I I have I may have met her",
+    "start": 245.2,
+    "duration": 5.92
+  },
+  {
+    "text": "like that before",
+    "start": 249.2,
+    "duration": 4.4
+  },
+  {
+    "text": "I think at DM or I'm not sure now. So",
+    "start": 251.12,
+    "duration": 4.48
+  },
+  {
+    "text": "yeah um I saw some of the tools I mean",
+    "start": 253.6,
+    "duration": 4.48
+  },
+  {
+    "text": "think I think I saw Python I saw some",
+    "start": 255.6,
+    "duration": 4.16
+  },
+  {
+    "text": "some really interesting modules there.",
+    "start": 258.08,
+    "duration": 4.32
+  },
+  {
+    "text": "So how was it like um upskilling",
+    "start": 259.76,
+    "duration": 5.04
+  },
+  {
+    "text": "yourself and uh learning and networking",
+    "start": 262.4,
+    "duration": 4.88
+  },
+  {
+    "text": "and and just raising a bar for yourself",
+    "start": 264.8,
+    "duration": 4.4
+  },
+  {
+    "text": "while on that program to to to really",
+    "start": 267.28,
+    "duration": 2.64
+  },
+  {
+    "text": "mainstreaming?",
+    "start": 269.2,
+    "duration": 2.64
+  },
+  {
+    "text": ">> Yeah, sincerely speaking, it wasn't an",
+    "start": 269.92,
+    "duration": 5.28
+  },
+  {
+    "text": "easy one uh at the beginning.",
+    "start": 271.84,
+    "duration": 6.64
+  },
+  {
+    "text": "So because um I was I was really very",
+    "start": 275.2,
+    "duration": 5.76
+  },
+  {
+    "text": "new but one of the things is that when I",
+    "start": 278.48,
+    "duration": 4.72
+  },
+  {
+    "text": "was um reading up about applying for",
+    "start": 280.96,
+    "duration": 5.44
+  },
+  {
+    "text": "digital health um and I saw specifically",
+    "start": 283.2,
+    "duration": 5.28
+  },
+  {
+    "text": "where they mentioned that beginners are",
+    "start": 286.4,
+    "duration": 3.6
+  },
+  {
+    "text": "welcomed even if you don't have any",
+    "start": 288.48,
+    "duration": 4.32
+  },
+  {
+    "text": "programming background and um you should",
+    "start": 290.0,
+    "duration": 5.76
+  },
+  {
+    "text": "come in and sincerely speaking before",
+    "start": 292.8,
+    "duration": 4.64
+  },
+  {
+    "text": "starting this my program I don't even",
+    "start": 295.76,
+    "duration": 4.72
+  },
+  {
+    "text": "know how to write hello world in python",
+    "start": 297.44,
+    "duration": 5.68
+  },
+  {
+    "text": "so the popular hello world everyone",
+    "start": 300.48,
+    "duration": 4.56
+  },
+  {
+    "text": ">> I I I think I have not written that",
+    "start": 303.12,
+    "duration": 4.0
+  },
+  {
+    "text": "before. So if someone start saying",
+    "start": 305.04,
+    "duration": 4.72
+  },
+  {
+    "text": "Python, it sounds strange a bit to me.",
+    "start": 307.12,
+    "duration": 5.36
+  },
+  {
+    "text": "So but then when I look through the when",
+    "start": 309.76,
+    "duration": 5.52
+  },
+  {
+    "text": "they just specifically said that the",
+    "start": 312.48,
+    "duration": 4.24
+  },
+  {
+    "text": "beginners even if you've never had",
+    "start": 315.28,
+    "duration": 3.68
+  },
+  {
+    "text": "experience in Python, so you can come in",
+    "start": 316.72,
+    "duration": 3.6
+  },
+  {
+    "text": "and then they were they're going to put",
+    "start": 318.96,
+    "duration": 3.2
+  },
+  {
+    "text": "you through and they're going to um",
+    "start": 320.32,
+    "duration": 4.64
+  },
+  {
+    "text": "learn. So that was a boost for me. I was",
+    "start": 322.16,
+    "duration": 5.84
+  },
+  {
+    "text": "like if they say so why can't I do so",
+    "start": 324.96,
+    "duration": 6.32
+  },
+  {
+    "text": "then? So and um I got into it. Like I",
+    "start": 328.0,
+    "duration": 5.52
+  },
+  {
+    "text": "remember my first day in class and it",
+    "start": 331.28,
+    "duration": 4.48
+  },
+  {
+    "text": "was a computing class. I was totally",
+    "start": 333.52,
+    "duration": 6.16
+  },
+  {
+    "text": "lost. Totally totally lost. But then it",
+    "start": 335.76,
+    "duration": 5.92
+  },
+  {
+    "text": "was a good time. The University of",
+    "start": 339.68,
+    "duration": 4.72
+  },
+  {
+    "text": "Bristol, the digital health masters in",
+    "start": 341.68,
+    "duration": 5.36
+  },
+  {
+    "text": "University of Bristol is so unique that",
+    "start": 344.4,
+    "duration": 4.4
+  },
+  {
+    "text": "um you have different is",
+    "start": 347.04,
+    "duration": 3.6
+  },
+  {
+    "text": "interdisiplinary. I had software",
+    "start": 348.8,
+    "duration": 6.16
+  },
+  {
+    "text": "engineers. I had um um people especially",
+    "start": 350.64,
+    "duration": 6.24
+  },
+  {
+    "text": "those from the computer science distance",
+    "start": 354.96,
+    "duration": 5.12
+  },
+  {
+    "text": "who are so good. So and um that is when",
+    "start": 356.88,
+    "duration": 5.92
+  },
+  {
+    "text": "I understand what networking means and",
+    "start": 360.08,
+    "duration": 5.04
+  },
+  {
+    "text": "because I have some of them even though",
+    "start": 362.8,
+    "duration": 4.0
+  },
+  {
+    "text": "they are technically very sound but when",
+    "start": 365.12,
+    "duration": 3.2
+  },
+  {
+    "text": "it comes to health knowing everything",
+    "start": 366.8,
+    "duration": 3.76
+  },
+  {
+    "text": "about health they don't know but then me",
+    "start": 368.32,
+    "duration": 3.84
+  },
+  {
+    "text": "as a doctor I have a very good",
+    "start": 370.56,
+    "duration": 3.04
+  },
+  {
+    "text": "background knowledge when it comes to",
+    "start": 372.16,
+    "duration": 4.32
+  },
+  {
+    "text": "health. So in terms of the technical",
+    "start": 373.6,
+    "duration": 5.12
+  },
+  {
+    "text": "aspect I find I find myself needing them",
+    "start": 376.48,
+    "duration": 3.76
+  },
+  {
+    "text": "so much in helping in terms of",
+    "start": 378.72,
+    "duration": 3.6
+  },
+  {
+    "text": "understanding those things and when it",
+    "start": 380.24,
+    "duration": 4.24
+  },
+  {
+    "text": "comes to the health aspect especially",
+    "start": 382.32,
+    "duration": 3.84
+  },
+  {
+    "text": "those of the courses they are doing",
+    "start": 384.48,
+    "duration": 3.68
+  },
+  {
+    "text": "related to health I see myself telling",
+    "start": 386.16,
+    "duration": 3.28
+  },
+  {
+    "text": "them oh anytime you have time you can",
+    "start": 388.16,
+    "duration": 2.8
+  },
+  {
+    "text": "come over we can have a discussion about",
+    "start": 389.44,
+    "duration": 3.68
+  },
+  {
+    "text": "that and we've done a lot of that and it",
+    "start": 390.96,
+    "duration": 5.52
+  },
+  {
+    "text": "helped so this brings about networking",
+    "start": 393.12,
+    "duration": 5.28
+  },
+  {
+    "text": "brings about knowing people in different",
+    "start": 396.48,
+    "duration": 4.0
+  },
+  {
+    "text": "specialties and then bringing ideas",
+    "start": 398.4,
+    "duration": 4.16
+  },
+  {
+    "text": "together from our different fields to",
+    "start": 400.48,
+    "duration": 4.64
+  },
+  {
+    "text": "make things work and um that is what",
+    "start": 402.56,
+    "duration": 4.24
+  },
+  {
+    "text": "digital health entails. It's not just",
+    "start": 405.12,
+    "duration": 3.04
+  },
+  {
+    "text": "about being a doctor. It's not just",
+    "start": 406.8,
+    "duration": 4.96
+  },
+  {
+    "text": "about um knowing this in the practice.",
+    "start": 408.16,
+    "duration": 5.28
+  },
+  {
+    "text": "So it's about us understanding working",
+    "start": 411.76,
+    "duration": 3.28
+  },
+  {
+    "text": "with others also who has a vast",
+    "start": 413.44,
+    "duration": 2.88
+  },
+  {
+    "text": "knowledge in terms of the technical",
+    "start": 415.04,
+    "duration": 3.68
+  },
+  {
+    "text": "aspect of things. So and uh you can",
+    "start": 416.32,
+    "duration": 5.2
+  },
+  {
+    "text": "think together think how we can make",
+    "start": 418.72,
+    "duration": 6.24
+  },
+  {
+    "text": "something work out best in terms of",
+    "start": 421.52,
+    "duration": 5.12
+  },
+  {
+    "text": "clinical practice and then we can deploy",
+    "start": 424.96,
+    "duration": 5.12
+  },
+  {
+    "text": "those tools to um make healthcare",
+    "start": 426.64,
+    "duration": 6.0
+  },
+  {
+    "text": "accessible. Yeah. But it was really",
+    "start": 430.08,
+    "duration": 5.28
+  },
+  {
+    "text": "challenging uh if I should summarize it",
+    "start": 432.64,
+    "duration": 3.84
+  },
+  {
+    "text": "in that way.",
+    "start": 435.36,
+    "duration": 2.96
+  },
+  {
+    "text": ">> Okay. Uh really nice. So I I think I",
+    "start": 436.48,
+    "duration": 3.52
+  },
+  {
+    "text": "understand the the reason why they want",
+    "start": 438.32,
+    "duration": 4.16
+  },
+  {
+    "text": "to admit a lot of a lot of people from",
+    "start": 440.0,
+    "duration": 4.56
+  },
+  {
+    "text": "different discipline because uh that",
+    "start": 442.48,
+    "duration": 5.44
+  },
+  {
+    "text": "makes it easy to to interact because if",
+    "start": 444.56,
+    "duration": 4.96
+  },
+  {
+    "text": "you as a tech person you want to build a",
+    "start": 447.92,
+    "duration": 2.88
+  },
+  {
+    "text": "tech product for healthcare and you",
+    "start": 449.52,
+    "duration": 2.72
+  },
+  {
+    "text": "don't have the domain knowledge then you",
+    "start": 450.8,
+    "duration": 3.84
+  },
+  {
+    "text": "just building from your you know the old",
+    "start": 452.24,
+    "duration": 5.04
+  },
+  {
+    "text": "you know the old software you know you",
+    "start": 454.64,
+    "duration": 4.24
+  },
+  {
+    "text": "know angle without really solving any",
+    "start": 457.28,
+    "duration": 3.84
+  },
+  {
+    "text": "problem. So I really understand that. So",
+    "start": 458.88,
+    "duration": 3.76
+  },
+  {
+    "text": "really good. Um and then in terms of",
+    "start": 461.12,
+    "duration": 3.12
+  },
+  {
+    "text": "what you do now, how would you describe",
+    "start": 462.64,
+    "duration": 5.04
+  },
+  {
+    "text": "your current role and your current um uh",
+    "start": 464.24,
+    "duration": 5.68
+  },
+  {
+    "text": "department, your current uh maybe not",
+    "start": 467.68,
+    "duration": 4.4
+  },
+  {
+    "text": "industry really, but in terms of place",
+    "start": 469.92,
+    "duration": 5.04
+  },
+  {
+    "text": "of work and what you really really do.",
+    "start": 472.08,
+    "duration": 6.16
+  },
+  {
+    "text": ">> Yeah. Okay. So um after my my masters I",
+    "start": 474.96,
+    "duration": 5.92
+  },
+  {
+    "text": "I really got a lot of skills uh",
+    "start": 478.24,
+    "duration": 6.24
+  },
+  {
+    "text": "technically wise because I think I got",
+    "start": 480.88,
+    "duration": 5.76
+  },
+  {
+    "text": "at least I went beyond the level of an",
+    "start": 484.48,
+    "duration": 6.0
+  },
+  {
+    "text": "intermediate user in Python to um you",
+    "start": 486.64,
+    "duration": 6.56
+  },
+  {
+    "text": "know getting some advanced um things to",
+    "start": 490.48,
+    "duration": 5.2
+  },
+  {
+    "text": "do with uh Python machine learning and",
+    "start": 493.2,
+    "duration": 5.92
+  },
+  {
+    "text": "all that and um I remember we did we did",
+    "start": 495.68,
+    "duration": 5.28
+  },
+  {
+    "text": "some projects in terms of building",
+    "start": 499.12,
+    "duration": 4.24
+  },
+  {
+    "text": "digital tools which worked and are still",
+    "start": 500.96,
+    "duration": 6.32
+  },
+  {
+    "text": "in place today. So um after that I had",
+    "start": 503.36,
+    "duration": 5.52
+  },
+  {
+    "text": "this",
+    "start": 507.28,
+    "duration": 3.52
+  },
+  {
+    "text": "you know thinking should I straight away",
+    "start": 508.88,
+    "duration": 7.36
+  },
+  {
+    "text": "go into um into the industry which I",
+    "start": 510.8,
+    "duration": 8.88
+  },
+  {
+    "text": "know there are doctors who are who are",
+    "start": 516.24,
+    "duration": 5.76
+  },
+  {
+    "text": "technically serv also in need they're",
+    "start": 519.68,
+    "duration": 4.64
+  },
+  {
+    "text": "needed so or should I just go back in",
+    "start": 522.0,
+    "duration": 4.72
+  },
+  {
+    "text": "clinical practice and I really have to",
+    "start": 524.32,
+    "duration": 5.04
+  },
+  {
+    "text": "talk to myself to understand that I've",
+    "start": 526.72,
+    "duration": 4.88
+  },
+  {
+    "text": "been about clinical practice and this is",
+    "start": 529.36,
+    "duration": 4.56
+  },
+  {
+    "text": "what I want so having had this exposure",
+    "start": 531.6,
+    "duration": 4.0
+  },
+  {
+    "text": "what if I get back to the clinical",
+    "start": 533.92,
+    "duration": 3.76
+  },
+  {
+    "text": "practice and then see how I'll be able",
+    "start": 535.6,
+    "duration": 4.16
+  },
+  {
+    "text": "to deploy most of this knowledge gotten",
+    "start": 537.68,
+    "duration": 4.48
+  },
+  {
+    "text": "from um um",
+    "start": 539.76,
+    "duration": 5.28
+  },
+  {
+    "text": "uh this masters and other things I did",
+    "start": 542.16,
+    "duration": 4.96
+  },
+  {
+    "text": "in the clinical practice and um I",
+    "start": 545.04,
+    "duration": 3.76
+  },
+  {
+    "text": "started looking for spaces where I can",
+    "start": 547.12,
+    "duration": 3.52
+  },
+  {
+    "text": "actually do a work in digital digital",
+    "start": 548.8,
+    "duration": 4.48
+  },
+  {
+    "text": "health while still being in the um in",
+    "start": 550.64,
+    "duration": 5.84
+  },
+  {
+    "text": "the clinical setting. Um I remember one",
+    "start": 553.28,
+    "duration": 4.88
+  },
+  {
+    "text": "of the things that got me into because",
+    "start": 556.48,
+    "duration": 3.44
+  },
+  {
+    "text": "where I am I'm doing a clinical research",
+    "start": 558.16,
+    "duration": 3.52
+  },
+  {
+    "text": "in rehabilitation",
+    "start": 559.92,
+    "duration": 3.68
+  },
+  {
+    "text": "and uh I I got to know that because in",
+    "start": 561.68,
+    "duration": 4.08
+  },
+  {
+    "text": "one of my projects I I I developed a",
+    "start": 563.6,
+    "duration": 4.64
+  },
+  {
+    "text": "model so which help to read um",
+    "start": 565.76,
+    "duration": 5.92
+  },
+  {
+    "text": "categorize the brain um tumor to know",
+    "start": 568.24,
+    "duration": 6.96
+  },
+  {
+    "text": "those of them that has a um ailary nodes",
+    "start": 571.68,
+    "duration": 6.64
+  },
+  {
+    "text": "or not so in terms of making prognosis.",
+    "start": 575.2,
+    "duration": 6.4
+  },
+  {
+    "text": "So and um after that so I now find out",
+    "start": 578.32,
+    "duration": 4.96
+  },
+  {
+    "text": "that okay if we actually can do that",
+    "start": 581.6,
+    "duration": 3.12
+  },
+  {
+    "text": "have this knowledge in terms of using",
+    "start": 583.28,
+    "duration": 4.88
+  },
+  {
+    "text": "especially the the neural networks in",
+    "start": 584.72,
+    "duration": 4.8
+  },
+  {
+    "text": "understanding the brain structure and",
+    "start": 588.16,
+    "duration": 3.44
+  },
+  {
+    "text": "all that. So basically I can actually do",
+    "start": 589.52,
+    "duration": 3.68
+  },
+  {
+    "text": "well in any of the research that has to",
+    "start": 591.6,
+    "duration": 3.52
+  },
+  {
+    "text": "do with rehabilitation especially post",
+    "start": 593.2,
+    "duration": 4.72
+  },
+  {
+    "text": "injury and this is how I got to myself",
+    "start": 595.12,
+    "duration": 5.92
+  },
+  {
+    "text": "in this clinical research and um I can",
+    "start": 597.92,
+    "duration": 5.36
+  },
+  {
+    "text": "really say it's been rewarding and um it",
+    "start": 601.04,
+    "duration": 4.16
+  },
+  {
+    "text": "is what I expected beyond what I",
+    "start": 603.28,
+    "duration": 5.44
+  },
+  {
+    "text": "expected because um we've had a lot of",
+    "start": 605.2,
+    "duration": 6.64
+  },
+  {
+    "text": "um projects I came in here and I met",
+    "start": 608.72,
+    "duration": 5.68
+  },
+  {
+    "text": "someone who is also very very very",
+    "start": 611.84,
+    "duration": 5.04
+  },
+  {
+    "text": "advanced which who's a consultant neo",
+    "start": 614.4,
+    "duration": 5.36
+  },
+  {
+    "text": "rehabilitation but very technically",
+    "start": 616.88,
+    "duration": 5.52
+  },
+  {
+    "text": "survey that has done a lot of things.",
+    "start": 619.76,
+    "duration": 5.68
+  },
+  {
+    "text": "One of which is um we are working on um",
+    "start": 622.4,
+    "duration": 8.04
+  },
+  {
+    "text": "trying to um use um",
+    "start": 625.44,
+    "duration": 5.0
+  },
+  {
+    "text": "the",
+    "start": 630.88,
+    "duration": 5.36
+  },
+  {
+    "text": "neuropathic pain we try to use um",
+    "start": 632.96,
+    "duration": 6.08
+  },
+  {
+    "text": "recording the brain waves. I don't know",
+    "start": 636.24,
+    "duration": 5.28
+  },
+  {
+    "text": "I'm just trying not to sound so medical.",
+    "start": 639.04,
+    "duration": 5.12
+  },
+  {
+    "text": "So getting this we the brain waves and",
+    "start": 641.52,
+    "duration": 5.84
+  },
+  {
+    "text": "there's the extent you get the amplitude",
+    "start": 644.16,
+    "duration": 5.36
+  },
+  {
+    "text": "especially when at rest when and when in",
+    "start": 647.36,
+    "duration": 4.48
+  },
+  {
+    "text": "pain if we able to measure the waves in",
+    "start": 649.52,
+    "duration": 3.76
+  },
+  {
+    "text": "the brain at that time can be able to",
+    "start": 651.84,
+    "duration": 7.68
+  },
+  {
+    "text": "produce a sound that can keep a patient",
+    "start": 653.28,
+    "duration": 8.32
+  },
+  {
+    "text": "well not in pain when the person is",
+    "start": 659.52,
+    "duration": 4.64
+  },
+  {
+    "text": "having especially neuropathic pain. So",
+    "start": 661.6,
+    "duration": 4.56
+  },
+  {
+    "text": "in that situation",
+    "start": 664.16,
+    "duration": 5.28
+  },
+  {
+    "text": "you were able to make patient not to",
+    "start": 666.16,
+    "duration": 4.96
+  },
+  {
+    "text": "have pain even though you're not using",
+    "start": 669.44,
+    "duration": 4.16
+  },
+  {
+    "text": "drugs but just using sounds and all that",
+    "start": 671.12,
+    "duration": 4.32
+  },
+  {
+    "text": "and those sounds are produced by",
+    "start": 673.6,
+    "duration": 3.68
+  },
+  {
+    "text": "recording the brain waves when the brain",
+    "start": 675.44,
+    "duration": 3.76
+  },
+  {
+    "text": "is at rest when it's having pain and all",
+    "start": 677.28,
+    "duration": 3.76
+  },
+  {
+    "text": "that. So and amplifying the sound that",
+    "start": 679.2,
+    "duration": 3.76
+  },
+  {
+    "text": "you know they can can release the person",
+    "start": 681.04,
+    "duration": 5.68
+  },
+  {
+    "text": "patient pain. So and it's an ongoing",
+    "start": 682.96,
+    "duration": 6.0
+  },
+  {
+    "text": "project",
+    "start": 686.72,
+    "duration": 3.68
+  },
+  {
+    "text": "I'm just trying to say it's been",
+    "start": 688.96,
+    "duration": 3.68
+  },
+  {
+    "text": "fascinating it's been fascinating. So",
+    "start": 690.4,
+    "duration": 3.68
+  },
+  {
+    "text": "and good to see that there some other",
+    "start": 692.64,
+    "duration": 4.64
+  },
+  {
+    "text": "things and um in the area of large",
+    "start": 694.08,
+    "duration": 5.6
+  },
+  {
+    "text": "language models especially in trying to",
+    "start": 697.28,
+    "duration": 4.96
+  },
+  {
+    "text": "um interpret um interactions and",
+    "start": 699.68,
+    "duration": 4.16
+  },
+  {
+    "text": "consultation between doctors and patient",
+    "start": 702.24,
+    "duration": 2.96
+  },
+  {
+    "text": "there are a lot also going on in the",
+    "start": 703.84,
+    "duration": 3.28
+  },
+  {
+    "text": "clinical practice because we understand",
+    "start": 705.2,
+    "duration": 3.68
+  },
+  {
+    "text": "most of the time what takes a chunk of",
+    "start": 707.12,
+    "duration": 2.96
+  },
+  {
+    "text": "the time of the doctor seeing the",
+    "start": 708.88,
+    "duration": 3.44
+  },
+  {
+    "text": "patient administrative work trying to",
+    "start": 710.08,
+    "duration": 4.72
+  },
+  {
+    "text": "record trying to document trying to have",
+    "start": 712.32,
+    "duration": 4.16
+  },
+  {
+    "text": "because there's also medical legal",
+    "start": 714.8,
+    "duration": 3.92
+  },
+  {
+    "text": "aspect in what we're doing and because",
+    "start": 716.48,
+    "duration": 5.28
+  },
+  {
+    "text": "of that we also need accuracy in terms",
+    "start": 718.72,
+    "duration": 5.44
+  },
+  {
+    "text": "of what you're doing and also makes your",
+    "start": 721.76,
+    "duration": 5.04
+  },
+  {
+    "text": "work easy. So you also find out that the",
+    "start": 724.16,
+    "duration": 4.4
+  },
+  {
+    "text": "issue of language models are",
+    "start": 726.8,
+    "duration": 3.68
+  },
+  {
+    "text": "interpreting what the doctor is saying",
+    "start": 728.56,
+    "duration": 4.96
+  },
+  {
+    "text": "and we have many many uh products out",
+    "start": 730.48,
+    "duration": 5.84
+  },
+  {
+    "text": "there which a doctor can use while",
+    "start": 733.52,
+    "duration": 4.0
+  },
+  {
+    "text": "interacting with the patient he's just",
+    "start": 736.32,
+    "duration": 2.8
+  },
+  {
+    "text": "taking the note and not only that taking",
+    "start": 737.52,
+    "duration": 5.04
+  },
+  {
+    "text": "note it ranges every of the discussion",
+    "start": 739.12,
+    "duration": 6.08
+  },
+  {
+    "text": "as doctor will write it in his note from",
+    "start": 742.56,
+    "duration": 6.0
+  },
+  {
+    "text": "history to physical examination to",
+    "start": 745.2,
+    "duration": 5.68
+  },
+  {
+    "text": "investigation findings and all that and",
+    "start": 748.56,
+    "duration": 4.64
+  },
+  {
+    "text": "then this treatment regarding discussion",
+    "start": 750.88,
+    "duration": 4.08
+  },
+  {
+    "text": "and this becomes easier a doctor can",
+    "start": 753.2,
+    "duration": 3.2
+  },
+  {
+    "text": "just sit and have a discussion with a",
+    "start": 754.96,
+    "duration": 2.8
+  },
+  {
+    "text": "patient without having to write anything",
+    "start": 756.4,
+    "duration": 3.76
+  },
+  {
+    "text": "or document anything and you have a tool",
+    "start": 757.76,
+    "duration": 4.88
+  },
+  {
+    "text": "that get that done and working. So um",
+    "start": 760.16,
+    "duration": 4.64
+  },
+  {
+    "text": "it's really been",
+    "start": 762.64,
+    "duration": 5.6
+  },
+  {
+    "text": "um exciting being in this space seeing",
+    "start": 764.8,
+    "duration": 4.8
+  },
+  {
+    "text": "these things being applied in the",
+    "start": 768.24,
+    "duration": 3.04
+  },
+  {
+    "text": "clinical practice and then understanding",
+    "start": 769.6,
+    "duration": 3.36
+  },
+  {
+    "text": "the technical modalities of how these",
+    "start": 771.28,
+    "duration": 4.16
+  },
+  {
+    "text": "things have been done. Thank you.",
+    "start": 772.96,
+    "duration": 4.0
+  },
+  {
+    "text": ">> Yeah. Yeah. Thank you. Thank you very",
+    "start": 775.44,
+    "duration": 3.2
+  },
+  {
+    "text": "much. I think I I appreciate that",
+    "start": 776.96,
+    "duration": 4.4
+  },
+  {
+    "text": "because I think I was listening to I",
+    "start": 778.64,
+    "duration": 4.08
+  },
+  {
+    "text": "don't know maybe a podcast or something",
+    "start": 781.36,
+    "duration": 4.4
+  },
+  {
+    "text": "and the speaker was saying that I think",
+    "start": 782.72,
+    "duration": 5.2
+  },
+  {
+    "text": "about 70% of the work done really is",
+    "start": 785.76,
+    "duration": 5.68
+  },
+  {
+    "text": "about those um you know writing or those",
+    "start": 787.92,
+    "duration": 5.92
+  },
+  {
+    "text": "ad by doctors I mean when the doctor is",
+    "start": 791.44,
+    "duration": 4.16
+  },
+  {
+    "text": "in the patient most of the work is",
+    "start": 793.84,
+    "duration": 4.24
+  },
+  {
+    "text": "around you know uh writing you know",
+    "start": 795.6,
+    "duration": 3.92
+  },
+  {
+    "text": "trying to document this document that",
+    "start": 798.08,
+    "duration": 3.44
+  },
+  {
+    "text": "and then just about just 30 minute 30",
+    "start": 799.52,
+    "duration": 4.16
+  },
+  {
+    "text": "30% of the time spent with the patient",
+    "start": 801.52,
+    "duration": 5.36
+  },
+  {
+    "text": "are really uh you know the 30 minute% of",
+    "start": 803.68,
+    "duration": 5.68
+  },
+  {
+    "text": "the whole 100% is what really is",
+    "start": 806.88,
+    "duration": 3.92
+  },
+  {
+    "text": "actually very useful in terms of",
+    "start": 809.36,
+    "duration": 3.2
+  },
+  {
+    "text": "interaction with patients that most of",
+    "start": 810.8,
+    "duration": 4.56
+  },
+  {
+    "text": "the energy most of the attention is into",
+    "start": 812.56,
+    "duration": 4.48
+  },
+  {
+    "text": "how do I get this done how do I fill",
+    "start": 815.36,
+    "duration": 3.36
+  },
+  {
+    "text": "this very well how do I ensure that this",
+    "start": 817.04,
+    "duration": 4.08
+  },
+  {
+    "text": "is this is well arranged and all that so",
+    "start": 818.72,
+    "duration": 4.08
+  },
+  {
+    "text": "I kind of appreciate that but there's",
+    "start": 821.12,
+    "duration": 3.12
+  },
+  {
+    "text": "another question that I have in that",
+    "start": 822.8,
+    "duration": 3.44
+  },
+  {
+    "text": "regard you know when we work with drugs",
+    "start": 824.24,
+    "duration": 4.64
+  },
+  {
+    "text": "when I mean you know this very well",
+    "start": 826.24,
+    "duration": 4.32
+  },
+  {
+    "text": ">> before a drug is out there will be a lot",
+    "start": 828.88,
+    "duration": 3.6
+  },
+  {
+    "text": "of clinical trials and the lives before",
+    "start": 830.56,
+    "duration": 4.4
+  },
+  {
+    "text": "things are done so I mean give us some",
+    "start": 832.48,
+    "duration": 4.8
+  },
+  {
+    "text": "some ideas into how This is done with AI",
+    "start": 834.96,
+    "duration": 4.96
+  },
+  {
+    "text": "as well because you know if AI will be",
+    "start": 837.28,
+    "duration": 5.2
+  },
+  {
+    "text": "will be very good precise and accurate",
+    "start": 839.92,
+    "duration": 5.36
+  },
+  {
+    "text": "as it should be there need to be some",
+    "start": 842.48,
+    "duration": 4.96
+  },
+  {
+    "text": "sort of quality control and quality",
+    "start": 845.28,
+    "duration": 3.6
+  },
+  {
+    "text": "check. So so what do you have to say to",
+    "start": 847.44,
+    "duration": 2.72
+  },
+  {
+    "text": "that and I know you that may not be",
+    "start": 848.88,
+    "duration": 3.12
+  },
+  {
+    "text": "where you work exactly but I know you",
+    "start": 850.16,
+    "duration": 3.84
+  },
+  {
+    "text": "have a lot of ideas. Yeah.",
+    "start": 852.0,
+    "duration": 4.96
+  },
+  {
+    "text": ">> Okay. Yeah. Just like uh every other",
+    "start": 854.0,
+    "duration": 5.92
+  },
+  {
+    "text": "product used in the clinical setting and",
+    "start": 856.96,
+    "duration": 5.28
+  },
+  {
+    "text": "more specifically example as you used",
+    "start": 859.92,
+    "duration": 5.04
+  },
+  {
+    "text": "which is a drug that undergo many",
+    "start": 862.24,
+    "duration": 4.56
+  },
+  {
+    "text": "processes before it can be given to",
+    "start": 864.96,
+    "duration": 4.4
+  },
+  {
+    "text": "someone. The same thing is also applied",
+    "start": 866.8,
+    "duration": 7.04
+  },
+  {
+    "text": "to um digital tools we're using. One is",
+    "start": 869.36,
+    "duration": 7.2
+  },
+  {
+    "text": "um before you deploy any of the digital",
+    "start": 873.84,
+    "duration": 5.12
+  },
+  {
+    "text": "tools for use you really have to undergo",
+    "start": 876.56,
+    "duration": 5.2
+  },
+  {
+    "text": "what we call a pilot study. So you do it",
+    "start": 878.96,
+    "duration": 4.88
+  },
+  {
+    "text": "in a small group of people. You must",
+    "start": 881.76,
+    "duration": 4.64
+  },
+  {
+    "text": "have first got a car clearance. This car",
+    "start": 883.84,
+    "duration": 5.28
+  },
+  {
+    "text": "clearance will actually you have to",
+    "start": 886.4,
+    "duration": 4.24
+  },
+  {
+    "text": "prove how you're going to make use of",
+    "start": 889.12,
+    "duration": 3.04
+  },
+  {
+    "text": "the data you're going to get for this",
+    "start": 890.64,
+    "duration": 3.76
+  },
+  {
+    "text": "patient. Patient you're going to use how",
+    "start": 892.16,
+    "duration": 4.72
+  },
+  {
+    "text": "you going to store the data and then",
+    "start": 894.4,
+    "duration": 5.04
+  },
+  {
+    "text": "making sure so you follow the GDPR",
+    "start": 896.88,
+    "duration": 5.12
+  },
+  {
+    "text": "reporting templates and all that. So to",
+    "start": 899.44,
+    "duration": 4.96
+  },
+  {
+    "text": "make sure that the data is safe not just",
+    "start": 902.0,
+    "duration": 4.32
+  },
+  {
+    "text": "for you but for also the patient you're",
+    "start": 904.4,
+    "duration": 3.44
+  },
+  {
+    "text": "getting their data or the people you",
+    "start": 906.32,
+    "duration": 3.92
+  },
+  {
+    "text": "getting their data. That is one. to when",
+    "start": 907.84,
+    "duration": 3.92
+  },
+  {
+    "text": "we get this we also have to go into a",
+    "start": 910.24,
+    "duration": 5.36
+  },
+  {
+    "text": "series of pilot study trying to um first",
+    "start": 911.76,
+    "duration": 6.88
+  },
+  {
+    "text": "of all let this let a small group of",
+    "start": 915.6,
+    "duration": 6.8
+  },
+  {
+    "text": "people use this and then the results you",
+    "start": 918.64,
+    "duration": 6.4
+  },
+  {
+    "text": "get from the small group using it is you",
+    "start": 922.4,
+    "duration": 5.04
+  },
+  {
+    "text": "now help you to iterate to further",
+    "start": 925.04,
+    "duration": 4.16
+  },
+  {
+    "text": "design what you're doing and then make",
+    "start": 927.44,
+    "duration": 4.4
+  },
+  {
+    "text": "sure that you cover every other aspect",
+    "start": 929.2,
+    "duration": 4.24
+  },
+  {
+    "text": "of the loops you find in the in the",
+    "start": 931.84,
+    "duration": 4.64
+  },
+  {
+    "text": "tools you're using so into a finished",
+    "start": 933.44,
+    "duration": 5.28
+  },
+  {
+    "text": "product. So once you do that there are",
+    "start": 936.48,
+    "duration": 4.56
+  },
+  {
+    "text": "also some regulations and each countries",
+    "start": 938.72,
+    "duration": 4.96
+  },
+  {
+    "text": "specifically have theirs. So um",
+    "start": 941.04,
+    "duration": 4.88
+  },
+  {
+    "text": "basically what the UK for example is",
+    "start": 943.68,
+    "duration": 5.36
+  },
+  {
+    "text": "still using is the one uh by the EU",
+    "start": 945.92,
+    "duration": 5.52
+  },
+  {
+    "text": "which has regulations on how a product",
+    "start": 949.04,
+    "duration": 4.32
+  },
+  {
+    "text": "can come into the market especially in",
+    "start": 951.44,
+    "duration": 4.24
+  },
+  {
+    "text": "the healthcare space. The same way in",
+    "start": 953.36,
+    "duration": 4.8
+  },
+  {
+    "text": "the US where you have their FDA and they",
+    "start": 955.68,
+    "duration": 4.4
+  },
+  {
+    "text": "have different categories level one",
+    "start": 958.16,
+    "duration": 5.52
+  },
+  {
+    "text": "level two. So depending on the product",
+    "start": 960.08,
+    "duration": 5.04
+  },
+  {
+    "text": "basically most of the digital health",
+    "start": 963.68,
+    "duration": 3.2
+  },
+  {
+    "text": "tools are usually level one which are",
+    "start": 965.12,
+    "duration": 4.0
+  },
+  {
+    "text": "just you know once you undergo the",
+    "start": 966.88,
+    "duration": 4.32
+  },
+  {
+    "text": "primary review and find out that it",
+    "start": 969.12,
+    "duration": 4.32
+  },
+  {
+    "text": "doesn't constitute any harm in any way",
+    "start": 971.2,
+    "duration": 4.88
+  },
+  {
+    "text": "and then they follow the GDPR reporting",
+    "start": 973.44,
+    "duration": 4.72
+  },
+  {
+    "text": "templates for the the stuff then",
+    "start": 976.08,
+    "duration": 4.0
+  },
+  {
+    "text": "basically you're good to go. So these",
+    "start": 978.16,
+    "duration": 4.64
+  },
+  {
+    "text": "are the ways these things go.",
+    "start": 980.08,
+    "duration": 4.56
+  },
+  {
+    "text": ">> Thank you very much N. I think we've",
+    "start": 982.8,
+    "duration": 5.84
+  },
+  {
+    "text": "talked a lot around data use your career",
+    "start": 984.64,
+    "duration": 7.28
+  },
+  {
+    "text": "and uh quite fascinating but to be",
+    "start": 988.64,
+    "duration": 6.16
+  },
+  {
+    "text": "specific we I wanted to address some",
+    "start": 991.92,
+    "duration": 4.96
+  },
+  {
+    "text": "some questions as well that'll be",
+    "start": 994.8,
+    "duration": 3.84
+  },
+  {
+    "text": "helpful to a lot of our listeners so a",
+    "start": 996.88,
+    "duration": 4.96
+  },
+  {
+    "text": "lot of a lot of listeners that are fancy",
+    "start": 998.64,
+    "duration": 5.12
+  },
+  {
+    "text": "um the tech space and they really want",
+    "start": 1001.84,
+    "duration": 4.8
+  },
+  {
+    "text": "to come in and they still early a lot of",
+    "start": 1003.76,
+    "duration": 5.92
+  },
+  {
+    "text": "students a lot",
+    "start": 1006.64,
+    "duration": 4.64
+  },
+  {
+    "text": ">> if you have to start again like I say",
+    "start": 1009.68,
+    "duration": 3.44
+  },
+  {
+    "text": "you're just entering medical school",
+    "start": 1011.28,
+    "duration": 3.76
+  },
+  {
+    "text": ">> okay and you want to maybe end up like",
+    "start": 1013.12,
+    "duration": 3.68
+  },
+  {
+    "text": "this like how would you have done things",
+    "start": 1015.04,
+    "duration": 3.28
+  },
+  {
+    "text": "differently or what would what do you",
+    "start": 1016.8,
+    "duration": 2.96
+  },
+  {
+    "text": "think you would have done to make things",
+    "start": 1018.32,
+    "duration": 4.0
+  },
+  {
+    "text": "easier like maybe your maybe like let's",
+    "start": 1019.76,
+    "duration": 4.64
+  },
+  {
+    "text": "say five steps to make things easy to",
+    "start": 1022.32,
+    "duration": 3.6
+  },
+  {
+    "text": "get to where you are today",
+    "start": 1024.4,
+    "duration": 5.6
+  },
+  {
+    "text": ">> okay yeah in short let's say that I'm",
+    "start": 1025.92,
+    "duration": 6.08
+  },
+  {
+    "text": "not even going back to medical school to",
+    "start": 1030.0,
+    "duration": 3.76
+  },
+  {
+    "text": "start again and I have the opportunity",
+    "start": 1032.0,
+    "duration": 3.68
+  },
+  {
+    "text": "to rework the curriculum for the medical",
+    "start": 1033.76,
+    "duration": 5.76
+  },
+  {
+    "text": "students so uh uh I would do it",
+    "start": 1035.68,
+    "duration": 7.28
+  },
+  {
+    "text": "differently from the way I had it in the",
+    "start": 1039.52,
+    "duration": 8.4
+  },
+  {
+    "text": "Yeah, because we we are all um just into",
+    "start": 1042.96,
+    "duration": 7.6
+  },
+  {
+    "text": "anatomy, physiology, writing and then",
+    "start": 1047.92,
+    "duration": 4.24
+  },
+  {
+    "text": "reading and reading and reading and then",
+    "start": 1050.56,
+    "duration": 3.92
+  },
+  {
+    "text": "got to the clinical stage, go to the",
+    "start": 1052.16,
+    "duration": 4.48
+  },
+  {
+    "text": "hospital, see patients and all that and",
+    "start": 1054.48,
+    "duration": 5.92
+  },
+  {
+    "text": "you go while they are fine. I think also",
+    "start": 1056.64,
+    "duration": 5.04
+  },
+  {
+    "text": "that we have to restructure the",
+    "start": 1060.4,
+    "duration": 3.84
+  },
+  {
+    "text": "curriculum so that it meets um with the",
+    "start": 1061.68,
+    "duration": 7.52
+  },
+  {
+    "text": "current uh uh needs. So because I mean",
+    "start": 1064.24,
+    "duration": 8.8
+  },
+  {
+    "text": "what is med if we are not um trying to",
+    "start": 1069.2,
+    "duration": 8.24
+  },
+  {
+    "text": "um make the doctor to to be in a",
+    "start": 1073.04,
+    "duration": 6.24
+  },
+  {
+    "text": "position to understand almost everything",
+    "start": 1077.44,
+    "duration": 4.56
+  },
+  {
+    "text": "that has to do with the patient and that",
+    "start": 1079.28,
+    "duration": 4.56
+  },
+  {
+    "text": "comes with the use of clinical tools.",
+    "start": 1082.0,
+    "duration": 6.4
+  },
+  {
+    "text": "Now if I am to restructure or if I am to",
+    "start": 1083.84,
+    "duration": 7.92
+  },
+  {
+    "text": "be a medical student again aside those",
+    "start": 1088.4,
+    "duration": 5.28
+  },
+  {
+    "text": "courses I take I'll find an extra time",
+    "start": 1091.76,
+    "duration": 5.2
+  },
+  {
+    "text": "actually to just learn how to write a",
+    "start": 1093.68,
+    "duration": 6.8
+  },
+  {
+    "text": "code as simple as that. These are these",
+    "start": 1096.96,
+    "duration": 5.44
+  },
+  {
+    "text": "are skills like one learning any other",
+    "start": 1100.48,
+    "duration": 4.08
+  },
+  {
+    "text": "language or one learning piano or one",
+    "start": 1102.4,
+    "duration": 7.2
+  },
+  {
+    "text": "learning um guitar and all that. So know",
+    "start": 1104.56,
+    "duration": 7.76
+  },
+  {
+    "text": "get those skills so that along the line",
+    "start": 1109.6,
+    "duration": 4.24
+  },
+  {
+    "text": "you're going can be able to be well",
+    "start": 1112.32,
+    "duration": 3.36
+  },
+  {
+    "text": "positioned in terms of understanding",
+    "start": 1113.84,
+    "duration": 3.76
+  },
+  {
+    "text": "these things when it comes to digital",
+    "start": 1115.68,
+    "duration": 4.48
+  },
+  {
+    "text": "tools used in in the healthcare space",
+    "start": 1117.6,
+    "duration": 3.84
+  },
+  {
+    "text": "and then that will give a better",
+    "start": 1120.16,
+    "duration": 4.4
+  },
+  {
+    "text": "understanding. Prepare the doctors ahead",
+    "start": 1121.44,
+    "duration": 5.92
+  },
+  {
+    "text": "from the basics so you understand all",
+    "start": 1124.56,
+    "duration": 4.0
+  },
+  {
+    "text": "these things so that when they come up",
+    "start": 1127.36,
+    "duration": 4.08
+  },
+  {
+    "text": "it cannot be so confusing. For example",
+    "start": 1128.56,
+    "duration": 5.04
+  },
+  {
+    "text": "during my program I find it difficult",
+    "start": 1131.44,
+    "duration": 4.4
+  },
+  {
+    "text": "trying to remember all the mathematics.",
+    "start": 1133.6,
+    "duration": 4.0
+  },
+  {
+    "text": "I did the calculus and all that in for",
+    "start": 1135.84,
+    "duration": 4.56
+  },
+  {
+    "text": "the mathematics in secondary school",
+    "start": 1137.6,
+    "duration": 4.56
+  },
+  {
+    "text": "just imagine that I was able to put",
+    "start": 1140.4,
+    "duration": 2.96
+  },
+  {
+    "text": "through in this and I found out that",
+    "start": 1142.16,
+    "duration": 2.96
+  },
+  {
+    "text": "programming just has much to do with",
+    "start": 1143.36,
+    "duration": 3.68
+  },
+  {
+    "text": "mathematical languages and connotations",
+    "start": 1145.12,
+    "duration": 4.88
+  },
+  {
+    "text": "and you really have to use those things.",
+    "start": 1147.04,
+    "duration": 7.6
+  },
+  {
+    "text": "So if I was exposed and has to continue",
+    "start": 1150.0,
+    "duration": 6.72
+  },
+  {
+    "text": "it wouldn't take me much time recalling",
+    "start": 1154.64,
+    "duration": 4.64
+  },
+  {
+    "text": "just few calc I did or few things I did",
+    "start": 1156.72,
+    "duration": 4.4
+  },
+  {
+    "text": "in further mathematics and then applying",
+    "start": 1159.28,
+    "duration": 4.32
+  },
+  {
+    "text": "it to running a program",
+    "start": 1161.12,
+    "duration": 6.88
+  },
+  {
+    "text": "um in Python. So but now at an advanced",
+    "start": 1163.6,
+    "duration": 6.96
+  },
+  {
+    "text": "stage I has I has to go back you know",
+    "start": 1168.0,
+    "duration": 4.4
+  },
+  {
+    "text": "trying to learn those things again be",
+    "start": 1170.56,
+    "duration": 4.56
+  },
+  {
+    "text": "able to apply them in writing codes and",
+    "start": 1172.4,
+    "duration": 5.84
+  },
+  {
+    "text": "writing and trying to develop models. So",
+    "start": 1175.12,
+    "duration": 6.56
+  },
+  {
+    "text": "and yeah so if I am to restructure or if",
+    "start": 1178.24,
+    "duration": 5.36
+  },
+  {
+    "text": "I am to go back I actually like to pick",
+    "start": 1181.68,
+    "duration": 4.96
+  },
+  {
+    "text": "those skills as I'm going up. So just as",
+    "start": 1183.6,
+    "duration": 6.08
+  },
+  {
+    "text": "little as even if it is Python the other",
+    "start": 1186.64,
+    "duration": 5.2
+  },
+  {
+    "text": "smaller ones you could just get that and",
+    "start": 1189.68,
+    "duration": 2.88
+  },
+  {
+    "text": "then",
+    "start": 1191.84,
+    "duration": 2.08
+  },
+  {
+    "text": ">> it's going to be helpful while you're",
+    "start": 1192.56,
+    "duration": 2.64
+  },
+  {
+    "text": "going on while you are then doing the",
+    "start": 1193.92,
+    "duration": 2.8
+  },
+  {
+    "text": "other major clinical works.",
+    "start": 1195.2,
+    "duration": 3.04
+  },
+  {
+    "text": ">> Yeah. Yeah. So so I mean it's it's a big",
+    "start": 1196.72,
+    "duration": 4.96
+  },
+  {
+    "text": "art skill. Python is is really good",
+    "start": 1198.24,
+    "duration": 5.36
+  },
+  {
+    "text": "because it can be used in analytics and",
+    "start": 1201.68,
+    "duration": 4.16
+  },
+  {
+    "text": "data science and a whole lot of things",
+    "start": 1203.6,
+    "duration": 4.16
+  },
+  {
+    "text": "but a lot of people find it very hard. A",
+    "start": 1205.84,
+    "duration": 3.84
+  },
+  {
+    "text": "lot of people have I know a lot of",
+    "start": 1207.76,
+    "duration": 4.0
+  },
+  {
+    "text": "people are trying to come into a tech",
+    "start": 1209.68,
+    "duration": 3.68
+  },
+  {
+    "text": "maybe even if it's one day they've tried",
+    "start": 1211.76,
+    "duration": 3.2
+  },
+  {
+    "text": "to maybe watch a YouTube video on Python",
+    "start": 1213.36,
+    "duration": 3.84
+  },
+  {
+    "text": "or something or maybe go for a cause on",
+    "start": 1214.96,
+    "duration": 4.88
+  },
+  {
+    "text": "Python. So, how do you think people",
+    "start": 1217.2,
+    "duration": 4.64
+  },
+  {
+    "text": "should approach it? Uh, you know, to to",
+    "start": 1219.84,
+    "duration": 4.08
+  },
+  {
+    "text": "get the best out of it and to not just",
+    "start": 1221.84,
+    "duration": 3.92
+  },
+  {
+    "text": "get tired and drop it and maybe pick",
+    "start": 1223.92,
+    "duration": 3.28
+  },
+  {
+    "text": "something else like what would you",
+    "start": 1225.76,
+    "duration": 2.96
+  },
+  {
+    "text": "recommend",
+    "start": 1227.2,
+    "duration": 5.28
+  },
+  {
+    "text": "uh, you know, for someone you",
+    "start": 1228.72,
+    "duration": 6.08
+  },
+  {
+    "text": ">> funny enough, I am I'm one of the",
+    "start": 1232.48,
+    "duration": 4.64
+  },
+  {
+    "text": "proponents of",
+    "start": 1234.8,
+    "duration": 5.12
+  },
+  {
+    "text": "people saying you don't need to write",
+    "start": 1237.12,
+    "duration": 4.64
+  },
+  {
+    "text": "any code to be in the digital health",
+    "start": 1239.92,
+    "duration": 3.52
+  },
+  {
+    "text": "space. Sincerely speaking, you don't",
+    "start": 1241.76,
+    "duration": 4.24
+  },
+  {
+    "text": "need to you don't need to know how to",
+    "start": 1243.44,
+    "duration": 4.16
+  },
+  {
+    "text": "write any code.",
+    "start": 1246.0,
+    "duration": 4.08
+  },
+  {
+    "text": "I'm not saying it. Yeah, I can boast",
+    "start": 1247.6,
+    "duration": 4.24
+  },
+  {
+    "text": "that I know how to write code. I know",
+    "start": 1250.08,
+    "duration": 4.64
+  },
+  {
+    "text": "how to use Python. But then I don't",
+    "start": 1251.84,
+    "duration": 4.72
+  },
+  {
+    "text": "advise anyone. I mean, if you really",
+    "start": 1254.72,
+    "duration": 3.28
+  },
+  {
+    "text": "cannot do that and you understand",
+    "start": 1256.56,
+    "duration": 3.36
+  },
+  {
+    "text": "because of that when we talk about",
+    "start": 1258.0,
+    "duration": 3.28
+  },
+  {
+    "text": "health tech or when we talk about",
+    "start": 1259.92,
+    "duration": 2.88
+  },
+  {
+    "text": "digital health, we're not talking about",
+    "start": 1261.28,
+    "duration": 3.92
+  },
+  {
+    "text": "coding sincerely speaking. So what we",
+    "start": 1262.8,
+    "duration": 4.72
+  },
+  {
+    "text": "are doing is",
+    "start": 1265.2,
+    "duration": 4.0
+  },
+  {
+    "text": "there are many other aspect there are",
+    "start": 1267.52,
+    "duration": 3.28
+  },
+  {
+    "text": "many things one actually need to know in",
+    "start": 1269.2,
+    "duration": 3.28
+  },
+  {
+    "text": "digital health. Have we talked about",
+    "start": 1270.8,
+    "duration": 3.84
+  },
+  {
+    "text": "electronic healthcare records? I'm from",
+    "start": 1272.48,
+    "duration": 6.24
+  },
+  {
+    "text": "Nigeria and have we start examining how",
+    "start": 1274.64,
+    "duration": 6.0
+  },
+  {
+    "text": "the adoption how do we adopt health care",
+    "start": 1278.72,
+    "duration": 3.6
+  },
+  {
+    "text": "record how many hospitals actually put",
+    "start": 1280.64,
+    "duration": 3.68
+  },
+  {
+    "text": "down the names of patients the age and",
+    "start": 1282.32,
+    "duration": 4.16
+  },
+  {
+    "text": "the BP they get to measure every day",
+    "start": 1284.32,
+    "duration": 4.24
+  },
+  {
+    "text": "such that one can at glance check the",
+    "start": 1286.48,
+    "duration": 4.0
+  },
+  {
+    "text": "how a BP of a patient has been over a",
+    "start": 1288.56,
+    "duration": 4.8
+  },
+  {
+    "text": "month you don't need to code to know all",
+    "start": 1290.48,
+    "duration": 8.32
+  },
+  {
+    "text": "these ones so it is about understanding",
+    "start": 1293.36,
+    "duration": 8.16
+  },
+  {
+    "text": "the rule what is digital health doing",
+    "start": 1298.8,
+    "duration": 4.96
+  },
+  {
+    "text": "what are we supposed to do how do We",
+    "start": 1301.52,
+    "duration": 3.76
+  },
+  {
+    "text": "leverage these tools to bring about",
+    "start": 1303.76,
+    "duration": 4.56
+  },
+  {
+    "text": "universal health coverage. So it's not",
+    "start": 1305.28,
+    "duration": 4.56
+  },
+  {
+    "text": "just about coding and I don't think",
+    "start": 1308.32,
+    "duration": 3.36
+  },
+  {
+    "text": "anyone who really don't have interest in",
+    "start": 1309.84,
+    "duration": 3.6
+  },
+  {
+    "text": "coding should bother himself doing that",
+    "start": 1311.68,
+    "duration": 3.52
+  },
+  {
+    "text": "to prevent the person from coming into",
+    "start": 1313.44,
+    "duration": 4.0
+  },
+  {
+    "text": "digital health space. You just have to",
+    "start": 1315.2,
+    "duration": 4.56
+  },
+  {
+    "text": "understand literacy is enough.",
+    "start": 1317.44,
+    "duration": 3.92
+  },
+  {
+    "text": "Understand what is happening in the",
+    "start": 1319.76,
+    "duration": 3.12
+  },
+  {
+    "text": "digital health space. What are the",
+    "start": 1321.36,
+    "duration": 3.76
+  },
+  {
+    "text": "things going on? What do we need to do",
+    "start": 1322.88,
+    "duration": 3.84
+  },
+  {
+    "text": "differently?",
+    "start": 1325.12,
+    "duration": 4.64
+  },
+  {
+    "text": "How how about data governance?",
+    "start": 1326.72,
+    "duration": 4.88
+  },
+  {
+    "text": "How do we apply this data? What are the",
+    "start": 1329.76,
+    "duration": 4.32
+  },
+  {
+    "text": "ethics surrounding the data usage? Is",
+    "start": 1331.6,
+    "duration": 4.4
+  },
+  {
+    "text": "the data being used well? How are",
+    "start": 1334.08,
+    "duration": 3.28
+  },
+  {
+    "text": "patients being protected? How are",
+    "start": 1336.0,
+    "duration": 3.04
+  },
+  {
+    "text": "patient data being protected? How are",
+    "start": 1337.36,
+    "duration": 4.48
+  },
+  {
+    "text": "these tools going to affect patients?",
+    "start": 1339.04,
+    "duration": 5.52
+  },
+  {
+    "text": "I mean anyone who has this understanding",
+    "start": 1341.84,
+    "duration": 4.24
+  },
+  {
+    "text": "and knowledge of how these tools impact",
+    "start": 1344.56,
+    "duration": 3.04
+  },
+  {
+    "text": "healthcare is actually is in digital",
+    "start": 1346.08,
+    "duration": 3.76
+  },
+  {
+    "text": "health space. You mustn't write a code",
+    "start": 1347.6,
+    "duration": 5.92
+  },
+  {
+    "text": "or you mustn't print in Python or any",
+    "start": 1349.84,
+    "duration": 5.84
+  },
+  {
+    "text": "other language this thing before you can",
+    "start": 1353.52,
+    "duration": 4.08
+  },
+  {
+    "text": "be in digital health space. is just",
+    "start": 1355.68,
+    "duration": 4.24
+  },
+  {
+    "text": "coming in to understand how these things",
+    "start": 1357.6,
+    "duration": 5.04
+  },
+  {
+    "text": "can help us in terms of digital in terms",
+    "start": 1359.92,
+    "duration": 4.88
+  },
+  {
+    "text": "of a universal health coverage. How do",
+    "start": 1362.64,
+    "duration": 4.48
+  },
+  {
+    "text": "we bring up this? And safe to say also",
+    "start": 1364.8,
+    "duration": 3.52
+  },
+  {
+    "text": "that when we talk about health",
+    "start": 1367.12,
+    "duration": 3.12
+  },
+  {
+    "text": "innovation, I've had opportunity to talk",
+    "start": 1368.32,
+    "duration": 5.04
+  },
+  {
+    "text": "about this. It's not just about",
+    "start": 1370.24,
+    "duration": 6.0
+  },
+  {
+    "text": "innovation is not just about building a",
+    "start": 1373.36,
+    "duration": 5.92
+  },
+  {
+    "text": "model that that can detect cancer in the",
+    "start": 1376.24,
+    "duration": 5.04
+  },
+  {
+    "text": "brain.",
+    "start": 1379.28,
+    "duration": 5.44
+  },
+  {
+    "text": "As fanciful as that is, as as as good as",
+    "start": 1381.28,
+    "duration": 5.92
+  },
+  {
+    "text": "that is, that is not innovation.",
+    "start": 1384.72,
+    "duration": 5.44
+  },
+  {
+    "text": "Innovation can be as simple as actually",
+    "start": 1387.2,
+    "duration": 4.8
+  },
+  {
+    "text": "just producing a platform that can",
+    "start": 1390.16,
+    "duration": 3.44
+  },
+  {
+    "text": "actually help tell the patient about how",
+    "start": 1392.0,
+    "duration": 3.84
+  },
+  {
+    "text": "they can use most of the digital health",
+    "start": 1393.6,
+    "duration": 5.76
+  },
+  {
+    "text": "tools for their own health especially",
+    "start": 1395.84,
+    "duration": 6.56
+  },
+  {
+    "text": "public health related. So I I still",
+    "start": 1399.36,
+    "duration": 5.04
+  },
+  {
+    "text": "believe that we have to look into those",
+    "start": 1402.4,
+    "duration": 6.56
+  },
+  {
+    "text": "um um um underprivileged areas, low",
+    "start": 1404.4,
+    "duration": 6.48
+  },
+  {
+    "text": "resource areas. How did that adopt",
+    "start": 1408.96,
+    "duration": 4.16
+  },
+  {
+    "text": "digital health? is my mother in the",
+    "start": 1410.88,
+    "duration": 3.6
+  },
+  {
+    "text": "village actually knows that there is a",
+    "start": 1413.12,
+    "duration": 3.6
+  },
+  {
+    "text": "tool we can use to check the BP while at",
+    "start": 1414.48,
+    "duration": 3.84
+  },
+  {
+    "text": "home without need to go to the hospital",
+    "start": 1416.72,
+    "duration": 5.04
+  },
+  {
+    "text": "and keep a record for one month. So if",
+    "start": 1418.32,
+    "duration": 5.52
+  },
+  {
+    "text": "we go into that going into advocacy and",
+    "start": 1421.76,
+    "duration": 4.24
+  },
+  {
+    "text": "then using these tools actually to come",
+    "start": 1423.84,
+    "duration": 3.6
+  },
+  {
+    "text": "to the primary level of disease",
+    "start": 1426.0,
+    "duration": 4.56
+  },
+  {
+    "text": "prevention we've done a lot.",
+    "start": 1427.44,
+    "duration": 5.28
+  },
+  {
+    "text": "So if we made them understand how to use",
+    "start": 1430.56,
+    "duration": 4.48
+  },
+  {
+    "text": "these BP tools how they used to check it",
+    "start": 1432.72,
+    "duration": 5.36
+  },
+  {
+    "text": "how they can actually just go further or",
+    "start": 1435.04,
+    "duration": 4.64
+  },
+  {
+    "text": "connect an app to their phone that can",
+    "start": 1438.08,
+    "duration": 4.32
+  },
+  {
+    "text": "tell them about their BP if they don't",
+    "start": 1439.68,
+    "duration": 4.4
+  },
+  {
+    "text": "have stroke. Do we actually have a need",
+    "start": 1442.4,
+    "duration": 3.2
+  },
+  {
+    "text": "to produce a model that can read the",
+    "start": 1444.08,
+    "duration": 3.04
+  },
+  {
+    "text": "brain image to know whether where the",
+    "start": 1445.6,
+    "duration": 4.08
+  },
+  {
+    "text": "stroke is? So we have to go at the level",
+    "start": 1447.12,
+    "duration": 4.64
+  },
+  {
+    "text": "of primary prevention.",
+    "start": 1449.68,
+    "duration": 5.04
+  },
+  {
+    "text": "So and this is what I advocate. Let's go",
+    "start": 1451.76,
+    "duration": 5.04
+  },
+  {
+    "text": "come down to or try to understand in",
+    "start": 1454.72,
+    "duration": 3.6
+  },
+  {
+    "text": "terms of digital tools we can actually",
+    "start": 1456.8,
+    "duration": 4.08
+  },
+  {
+    "text": "use for primary prevention.",
+    "start": 1458.32,
+    "duration": 4.56
+  },
+  {
+    "text": "Diabetes,",
+    "start": 1460.88,
+    "duration": 4.56
+  },
+  {
+    "text": "hypertension and all that. So we mustn't",
+    "start": 1462.88,
+    "duration": 4.08
+  },
+  {
+    "text": "just go about writing the tools or",
+    "start": 1465.44,
+    "duration": 3.36
+  },
+  {
+    "text": "building models that can do one big",
+    "start": 1466.96,
+    "duration": 3.6
+  },
+  {
+    "text": "thing or the other. Let's start at the",
+    "start": 1468.8,
+    "duration": 3.44
+  },
+  {
+    "text": "primary levels and that is going to help",
+    "start": 1470.56,
+    "duration": 3.68
+  },
+  {
+    "text": "us in terms of accelerating health care",
+    "start": 1472.24,
+    "duration": 4.48
+  },
+  {
+    "text": "for the betterment of the patients.",
+    "start": 1474.24,
+    "duration": 3.28
+  },
+  {
+    "text": "Thank you.",
+    "start": 1476.72,
+    "duration": 2.96
+  },
+  {
+    "text": ">> Okay. Okay. Um thank you. Thank you very",
+    "start": 1477.52,
+    "duration": 4.24
+  },
+  {
+    "text": "much. So I think uh this will be my last",
+    "start": 1479.68,
+    "duration": 4.4
+  },
+  {
+    "text": "question now. So um lots of people",
+    "start": 1481.76,
+    "duration": 4.88
+  },
+  {
+    "text": "listening are medical students um",
+    "start": 1484.08,
+    "duration": 5.28
+  },
+  {
+    "text": "clinical preclinicals",
+    "start": 1486.64,
+    "duration": 5.52
+  },
+  {
+    "text": "you know thinking about their life.",
+    "start": 1489.36,
+    "duration": 5.68
+  },
+  {
+    "text": "What are the options? What should I do?",
+    "start": 1492.16,
+    "duration": 5.44
+  },
+  {
+    "text": "So I mean what would be your advice in",
+    "start": 1495.04,
+    "duration": 5.04
+  },
+  {
+    "text": "terms of you know getting the best out",
+    "start": 1497.6,
+    "duration": 4.8
+  },
+  {
+    "text": "of medical school and still being well",
+    "start": 1500.08,
+    "duration": 4.32
+  },
+  {
+    "text": "positioned after school for a very good",
+    "start": 1502.4,
+    "duration": 3.12
+  },
+  {
+    "text": "life?",
+    "start": 1504.4,
+    "duration": 5.92
+  },
+  {
+    "text": ">> Okay. Um yeah like um I said earlier if",
+    "start": 1505.52,
+    "duration": 6.96
+  },
+  {
+    "text": "I had known what I know now I I would",
+    "start": 1510.32,
+    "duration": 4.4
+  },
+  {
+    "text": "have been a different medical student.",
+    "start": 1512.48,
+    "duration": 4.64
+  },
+  {
+    "text": "So and therefore um if I see every",
+    "start": 1514.72,
+    "duration": 4.08
+  },
+  {
+    "text": "opportunity to talk to the younger ones",
+    "start": 1517.12,
+    "duration": 3.68
+  },
+  {
+    "text": "or what they should do to be better",
+    "start": 1518.8,
+    "duration": 5.04
+  },
+  {
+    "text": "positioned um like this I'm happy to",
+    "start": 1520.8,
+    "duration": 5.76
+  },
+  {
+    "text": "engage with that and one of the things I",
+    "start": 1523.84,
+    "duration": 5.44
+  },
+  {
+    "text": "would say is um one of the things we",
+    "start": 1526.56,
+    "duration": 4.24
+  },
+  {
+    "text": "don't learn as medical students is",
+    "start": 1529.28,
+    "duration": 3.28
+  },
+  {
+    "text": "ability to network and interact with",
+    "start": 1530.8,
+    "duration": 3.92
+  },
+  {
+    "text": "other professionals in other fields",
+    "start": 1532.56,
+    "duration": 4.88
+  },
+  {
+    "text": "while we are coming up in as much as it",
+    "start": 1534.72,
+    "duration": 4.56
+  },
+  {
+    "text": "is necessary like I said earlier to pick",
+    "start": 1537.44,
+    "duration": 4.4
+  },
+  {
+    "text": "up the small skills in Python if we can",
+    "start": 1539.28,
+    "duration": 4.16
+  },
+  {
+    "text": "and if we have the opportunity to do",
+    "start": 1541.84,
+    "duration": 4.72
+  },
+  {
+    "text": "that Good. But then we should also seem",
+    "start": 1543.44,
+    "duration": 5.12
+  },
+  {
+    "text": "to be engaging these other people in",
+    "start": 1546.56,
+    "duration": 4.64
+  },
+  {
+    "text": "other faculties and computer science,",
+    "start": 1548.56,
+    "duration": 5.28
+  },
+  {
+    "text": "sociology and all that. They have a lot",
+    "start": 1551.2,
+    "duration": 6.0
+  },
+  {
+    "text": "to offer when it comes to health that if",
+    "start": 1553.84,
+    "duration": 6.16
+  },
+  {
+    "text": "we connect with them so well, if we",
+    "start": 1557.2,
+    "duration": 5.2
+  },
+  {
+    "text": "socialize, if we network, that is going",
+    "start": 1560.0,
+    "duration": 4.72
+  },
+  {
+    "text": "to help us. That is number one. Number",
+    "start": 1562.4,
+    "duration": 4.24
+  },
+  {
+    "text": "two is actually using all the available",
+    "start": 1564.72,
+    "duration": 4.0
+  },
+  {
+    "text": "platforms where you can actually learn",
+    "start": 1566.64,
+    "duration": 4.4
+  },
+  {
+    "text": "and understand what is going on. For",
+    "start": 1568.72,
+    "duration": 4.72
+  },
+  {
+    "text": "example, is LinkedIn. So you find out",
+    "start": 1571.04,
+    "duration": 4.16
+  },
+  {
+    "text": "that LinkedIn is built in such a way",
+    "start": 1573.44,
+    "duration": 3.76
+  },
+  {
+    "text": "that if you have interest in digital",
+    "start": 1575.2,
+    "duration": 3.76
+  },
+  {
+    "text": "health, LinkedIn will keep bringing",
+    "start": 1577.2,
+    "duration": 3.84
+  },
+  {
+    "text": "people that are in daily of digital",
+    "start": 1578.96,
+    "duration": 3.68
+  },
+  {
+    "text": "health, you can read their profiles, you",
+    "start": 1581.04,
+    "duration": 3.68
+  },
+  {
+    "text": "can it can encourage you those things",
+    "start": 1582.64,
+    "duration": 4.88
+  },
+  {
+    "text": "you think you cannot do, you can you can",
+    "start": 1584.72,
+    "duration": 5.52
+  },
+  {
+    "text": "do that. Okay.",
+    "start": 1587.52,
+    "duration": 6.0
+  },
+  {
+    "text": "So being able to network, being able to",
+    "start": 1590.24,
+    "duration": 6.64
+  },
+  {
+    "text": "use these tools. So we don't just end",
+    "start": 1593.52,
+    "duration": 5.12
+  },
+  {
+    "text": "with using the internet in terms of",
+    "start": 1596.88,
+    "duration": 4.08
+  },
+  {
+    "text": "being on Twitter for banters or being on",
+    "start": 1598.64,
+    "duration": 3.84
+  },
+  {
+    "text": "Facebook and all that. There are some",
+    "start": 1600.96,
+    "duration": 3.36
+  },
+  {
+    "text": "other academic platforms where you can",
+    "start": 1602.48,
+    "duration": 6.56
+  },
+  {
+    "text": "be engage leverage on um um podcasts.",
+    "start": 1604.32,
+    "duration": 6.32
+  },
+  {
+    "text": "Go on LinkedIn and see what people are",
+    "start": 1609.04,
+    "duration": 3.92
+  },
+  {
+    "text": "talking about and all that. And as much",
+    "start": 1610.64,
+    "duration": 4.0
+  },
+  {
+    "text": "as possible when you have time and",
+    "start": 1612.96,
+    "duration": 4.24
+  },
+  {
+    "text": "break, attend to events, digital health",
+    "start": 1614.64,
+    "duration": 5.44
+  },
+  {
+    "text": "events, social events, every other event",
+    "start": 1617.2,
+    "duration": 4.16
+  },
+  {
+    "text": "where they can talk about things and",
+    "start": 1620.08,
+    "duration": 3.36
+  },
+  {
+    "text": "they can be able to learn and leverage",
+    "start": 1621.36,
+    "duration": 5.12
+  },
+  {
+    "text": "you get to that. So don't just be in the",
+    "start": 1623.44,
+    "duration": 6.0
+  },
+  {
+    "text": "class being a triangular student from",
+    "start": 1626.48,
+    "duration": 4.56
+  },
+  {
+    "text": "class to the hospital from hospital back",
+    "start": 1629.44,
+    "duration": 4.08
+  },
+  {
+    "text": "to the hospital and you do that it will",
+    "start": 1631.04,
+    "duration": 4.08
+  },
+  {
+    "text": "just restitute you that everything you",
+    "start": 1633.52,
+    "duration": 2.96
+  },
+  {
+    "text": "know everything you do has to do with",
+    "start": 1635.12,
+    "duration": 3.36
+  },
+  {
+    "text": "the four walls of the hospital and we",
+    "start": 1636.48,
+    "duration": 3.6
+  },
+  {
+    "text": "don't want doctors of this generation to",
+    "start": 1638.48,
+    "duration": 4.08
+  },
+  {
+    "text": "be in that way. So we want people who",
+    "start": 1640.08,
+    "duration": 5.84
+  },
+  {
+    "text": "can actually be very diverse in terms of",
+    "start": 1642.56,
+    "duration": 4.88
+  },
+  {
+    "text": "their knowledge terms of that and this",
+    "start": 1645.92,
+    "duration": 4.16
+  },
+  {
+    "text": "comes by networking and interaction. So",
+    "start": 1647.44,
+    "duration": 5.36
+  },
+  {
+    "text": "please go out meet your engineer friends",
+    "start": 1650.08,
+    "duration": 4.8
+  },
+  {
+    "text": "meet your computer friends your social",
+    "start": 1652.8,
+    "duration": 3.36
+  },
+  {
+    "text": "friends and all that to understand what",
+    "start": 1654.88,
+    "duration": 3.92
+  },
+  {
+    "text": "they are doing attend events and then",
+    "start": 1656.16,
+    "duration": 4.56
+  },
+  {
+    "text": "leverage on academic platforms and",
+    "start": 1658.8,
+    "duration": 4.4
+  },
+  {
+    "text": "podcast to find out areas which you",
+    "start": 1660.72,
+    "duration": 4.32
+  },
+  {
+    "text": "might have interest and the earlier you",
+    "start": 1663.2,
+    "duration": 3.92
+  },
+  {
+    "text": "start building those interest then the",
+    "start": 1665.04,
+    "duration": 3.84
+  },
+  {
+    "text": "better you're going to become in the",
+    "start": 1667.12,
+    "duration": 2.96
+  },
+  {
+    "text": "society.",
+    "start": 1668.88,
+    "duration": 3.04
+  },
+  {
+    "text": ">> Yeah thank you so much uh for your time",
+    "start": 1670.08,
+    "duration": 3.36
+  },
+  {
+    "text": "and thank you for for your insight. I",
+    "start": 1671.92,
+    "duration": 2.8
+  },
+  {
+    "text": "think at this point we have to maybe",
+    "start": 1673.44,
+    "duration": 3.28
+  },
+  {
+    "text": "title this podcast how to be a different",
+    "start": 1674.72,
+    "duration": 4.56
+  },
+  {
+    "text": "medical student because it's I think",
+    "start": 1676.72,
+    "duration": 4.72
+  },
+  {
+    "text": "we've been really talking about your",
+    "start": 1679.28,
+    "duration": 4.48
+  },
+  {
+    "text": "experience really how you able to to get",
+    "start": 1681.44,
+    "duration": 3.92
+  },
+  {
+    "text": "the best out of your medical degree. I",
+    "start": 1683.76,
+    "duration": 2.88
+  },
+  {
+    "text": "think that's just the way to put it",
+    "start": 1685.36,
+    "duration": 3.2
+  },
+  {
+    "text": "because they are doctors and they are",
+    "start": 1686.64,
+    "duration": 3.92
+  },
+  {
+    "text": "doctors you know you know what I mean so",
+    "start": 1688.56,
+    "duration": 4.08
+  },
+  {
+    "text": "you want to make sure that yes I have a",
+    "start": 1690.56,
+    "duration": 4.72
+  },
+  {
+    "text": "degree but at the same time it's still",
+    "start": 1692.64,
+    "duration": 4.4
+  },
+  {
+    "text": "bachelor's degree how do you now how do",
+    "start": 1695.28,
+    "duration": 3.84
+  },
+  {
+    "text": "you now make sure that I get the best so",
+    "start": 1697.04,
+    "duration": 3.92
+  },
+  {
+    "text": "I think that's what we've been able to",
+    "start": 1699.12,
+    "duration": 3.36
+  },
+  {
+    "text": "address today and thank you so much for",
+    "start": 1700.96,
+    "duration": 3.44
+  },
+  {
+    "text": "your time and I like the fact that you",
+    "start": 1702.48,
+    "duration": 4.0
+  },
+  {
+    "text": "said a student should not just be a",
+    "start": 1704.4,
+    "duration": 5.12
+  },
+  {
+    "text": "triangle triangular student uh you know",
+    "start": 1706.48,
+    "duration": 5.68
+  },
+  {
+    "text": "just from years to year like you so yeah",
+    "start": 1709.52,
+    "duration": 4.16
+  },
+  {
+    "text": "it should be coordinated but not so",
+    "start": 1712.16,
+    "duration": 4.08
+  },
+  {
+    "text": "fixed to to to to to learning new things",
+    "start": 1713.68,
+    "duration": 5.04
+  },
+  {
+    "text": "you know exploring new things I used to",
+    "start": 1716.24,
+    "duration": 4.4
+  },
+  {
+    "text": "make a joke that if you",
+    "start": 1718.72,
+    "duration": 4.8
+  },
+  {
+    "text": ">> if you when if you enter coma maybe 3",
+    "start": 1720.64,
+    "duration": 4.88
+  },
+  {
+    "text": "years ago if you wake up today a lot of",
+    "start": 1723.52,
+    "duration": 4.96
+  },
+  {
+    "text": "things have changed like it's the rate",
+    "start": 1725.52,
+    "duration": 4.72
+  },
+  {
+    "text": "of transformation we having in",
+    "start": 1728.48,
+    "duration": 4.24
+  },
+  {
+    "text": "technology now it's so fast that if",
+    "start": 1730.24,
+    "duration": 5.28
+  },
+  {
+    "text": "you're not careful by just slacking you",
+    "start": 1732.72,
+    "duration": 4.88
+  },
+  {
+    "text": "know you just find find out that you're",
+    "start": 1735.52,
+    "duration": 5.28
+  },
+  {
+    "text": "just so bad like okay for example almost",
+    "start": 1737.6,
+    "duration": 5.92
+  },
+  {
+    "text": "every serious company now have an AI",
+    "start": 1740.8,
+    "duration": 4.72
+  },
+  {
+    "text": "integrate to their website that was not",
+    "start": 1743.52,
+    "duration": 4.08
+  },
+  {
+    "text": "like that 2 years ago you know what I",
+    "start": 1745.52,
+    "duration": 5.52
+  },
+  {
+    "text": "mean so things are changing so as a as a",
+    "start": 1747.6,
+    "duration": 5.84
+  },
+  {
+    "text": "healthare worker or as a doctor whatever",
+    "start": 1751.04,
+    "duration": 4.48
+  },
+  {
+    "text": "you're even doing even if even if you're",
+    "start": 1753.44,
+    "duration": 3.68
+  },
+  {
+    "text": "microbiologist whatever you're doing in",
+    "start": 1755.52,
+    "duration": 3.36
+  },
+  {
+    "text": "the health tech space or even in any",
+    "start": 1757.12,
+    "duration": 4.56
+  },
+  {
+    "text": "space if you're not able to upgrade and",
+    "start": 1758.88,
+    "duration": 5.52
+  },
+  {
+    "text": "update yourself now it's so risky",
+    "start": 1761.68,
+    "duration": 4.96
+  },
+  {
+    "text": "because one person can do their job and",
+    "start": 1764.4,
+    "duration": 4.16
+  },
+  {
+    "text": "your job with",
+    "start": 1766.64,
+    "duration": 4.72
+  },
+  {
+    "text": ">> yeah yeah I I quite agree with you I I",
+    "start": 1768.56,
+    "duration": 4.88
+  },
+  {
+    "text": "agree",
+    "start": 1771.36,
+    "duration": 4.96
+  },
+  {
+    "text": "Aside being a even aside from being a",
+    "start": 1773.44,
+    "duration": 4.72
+  },
+  {
+    "text": "medical student or being a student at",
+    "start": 1776.32,
+    "duration": 3.52
+  },
+  {
+    "text": "this time, I think this is also a",
+    "start": 1778.16,
+    "duration": 3.44
+  },
+  {
+    "text": "message to every one of us.",
+    "start": 1779.84,
+    "duration": 2.64
+  },
+  {
+    "text": ">> Yeah. Yeah.",
+    "start": 1781.6,
+    "duration": 3.2
+  },
+  {
+    "text": ">> Whichever level we are, we really need",
+    "start": 1782.48,
+    "duration": 4.0
+  },
+  {
+    "text": "to be updating.",
+    "start": 1784.8,
+    "duration": 4.24
+  },
+  {
+    "text": ">> So I saw that um we don't get left",
+    "start": 1786.48,
+    "duration": 3.12
+  },
+  {
+    "text": "behind.",
+    "start": 1789.04,
+    "duration": 3.28
+  },
+  {
+    "text": ">> Yeah. Yeah. It's it's",
+    "start": 1789.6,
+    "duration": 3.92
+  },
+  {
+    "text": "a good point.",
+    "start": 1792.32,
+    "duration": 2.56
+  },
+  {
+    "text": ">> Thank you so much for your time. I I had",
+    "start": 1793.52,
+    "duration": 3.04
+  },
+  {
+    "text": "a great time. Uh yeah,",
+    "start": 1794.88,
+    "duration": 3.44
+  },
+  {
+    "text": ">> you know, and you know, talk to you some",
+    "start": 1796.56,
+    "duration": 3.12
+  },
+  {
+    "text": "other time, you know, and you look good",
+    "start": 1798.32,
+    "duration": 2.96
+  },
+  {
+    "text": "as well. Well done. Like you're really",
+    "start": 1799.68,
+    "duration": 3.76
+  },
+  {
+    "text": "enjoying the UK.",
+    "start": 1801.28,
+    "duration": 4.64
+  },
+  {
+    "text": "Yeah. Yeah. Well done and bye for now.",
+    "start": 1803.44,
+    "duration": 3.92
+  },
+  {
+    "text": "Thank you so much and thank you everyone",
+    "start": 1805.92,
+    "duration": 3.76
+  },
+  {
+    "text": "for listening today. Until next time",
+    "start": 1807.36,
+    "duration": 3.6
+  },
+  {
+    "text": "Gabriel.",
+    "start": 1809.68,
+    "duration": 6.68
+  },
+  {
+    "text": ">> Yeah. Bye for now. Byebye. Yeah. Bye.",
+    "start": 1810.96,
+    "duration": 5.4
+  }
+]

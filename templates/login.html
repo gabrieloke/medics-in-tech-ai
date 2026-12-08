@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Medics in Tech AI</title>
+  <title>{{ brand.name }}</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -21,9 +21,9 @@
       background: #1a2027; border: 1px solid #2a333d; border-radius: 8px;
       color: #e6e6e6; font-size: 15px;
     }
-    input:focus { outline: none; border-color: #4a9eff; }
+    input:focus { outline: none; border-color: {{ brand.colour }}; }
     button {
-      width: 100%; padding: 12px; background: #4a9eff; border: none;
+      width: 100%; padding: 12px; background: {{ brand.colour }}; border: none;
       border-radius: 8px; color: #fff; font-size: 15px; font-weight: 600;
       cursor: pointer;
     }
@@ -33,11 +33,11 @@
       padding: 10px 14px; border-radius: 8px; font-size: 14px; margin-bottom: 18px;
     }
     .switch { text-align: center; margin-top: 20px; font-size: 14px; color: #8b96a3; }
-    .switch a { color: #4a9eff; text-decoration: none; }
+    .switch a { color: {{ brand.colour }}; text-decoration: none; }
     .divider { text-align: center; color: #5c6773; font-size: 13px; margin: 18px 0 12px; }
     .guest {
-      display: block; width: 100%; padding: 12px; border: 1px solid #4a9eff;
-      border-radius: 8px; color: #4a9eff; font-size: 15px; font-weight: 600;
+      display: block; width: 100%; padding: 12px; border: 1px solid {{ brand.colour }};
+      border-radius: 8px; color: {{ brand.colour }}; font-size: 15px; font-weight: 600;
       text-align: center; text-decoration: none;
     }
     .guest:hover { background: #16202b; }
@@ -45,8 +45,8 @@
 </head>
 <body>
   <div class="card">
-    <h1>Medics in Tech AI</h1>
-    <p class="sub">Ask questions across the podcast archive.</p>
+    <h1>{{ brand.name }}</h1>
+    <p class="sub">{{ brand.tagline }}</p>
 
     {% if error %}<div class="error">{{ error }}</div>{% endif %}
 
@@ -71,6 +71,7 @@
         No account yet? <a href="{{ url_for('signup') }}">Sign up</a>
       {% endif %}
     </p>
+    <p class="switch"><a href="/privacy">Privacy notice</a></p>
   </div>
 </body>
 </html>

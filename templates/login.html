@@ -34,6 +34,13 @@
     }
     .switch { text-align: center; margin-top: 20px; font-size: 14px; color: #8b96a3; }
     .switch a { color: #4a9eff; text-decoration: none; }
+    .divider { text-align: center; color: #5c6773; font-size: 13px; margin: 18px 0 12px; }
+    .guest {
+      display: block; width: 100%; padding: 12px; border: 1px solid #4a9eff;
+      border-radius: 8px; color: #4a9eff; font-size: 15px; font-weight: 600;
+      text-align: center; text-decoration: none;
+    }
+    .guest:hover { background: #16202b; }
   </style>
 </head>
 <body>
@@ -53,6 +60,9 @@
 
       <button type="submit">{{ "Create account" if mode == 'signup' else "Log in" }}</button>
     </form>
+
+    <div class="divider">or</div>
+    <a class="guest" href="{{ url_for('guest') }}">Try it without an account</a>
 
     <p class="switch">
       {% if mode == 'signup' %}

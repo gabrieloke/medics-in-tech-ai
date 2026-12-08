@@ -171,6 +171,23 @@ def save_exchange(question, answer, sources):
         return cursor.lastrowid
 
 
+LIST_ITEM = re.compile(r"^(\s*)([-*+]|\d+\.)\s")
+
+def fix_lists(text):
+    """Markdown needs a blank line before a list and 4-space nesting; Claude often gives neither."""
+    out = []
+    for line in text.split("\n"):
+        match = LIST_ITEM.match(line)
+        if match:
+            indent = len(match.group(1).expandtabs(4))
+            if 0 < indent < 4:
+                line = "    " + line.lstrip()
+            if out and out[-1].strip() and not LIST_ITEM.match(out[-1]):
+                out.append("")
+        out.append(line)
+    return "\n".join(out)
+
+
 def greeting_reply(question):
     """
     Exact whole-message matching, never substring. LabCast v1 used
@@ -362,7 +379,7 @@ def query():
 
         message_id = save_exchange(question, answer, sources)
 
-        return jsonify({"answer": markdown.markdown(answer, extensions=["sane_lists"]),
+        return jsonify({"answer": markdown.markdown(fix_lists(answer), extensions=["sane_lists"]),
                         "sources": sources, "message_id": message_id})
 
     except Exception as error:
@@ -412,7 +429,7 @@ def load_conversation(conversation_id):
     session["conversation_id"] = conversation_id
     return jsonify([
         {"id": row["id"], "rating": row["rating"], "question": row["question"],
-         "answer": markdown.markdown(row["answer"], extensions=["sane_lists"])}
+         "answer": markdown.markdown(fix_lists(row["answer"]), extensions=["sane_lists"])}
         for row in rows
     ])
 

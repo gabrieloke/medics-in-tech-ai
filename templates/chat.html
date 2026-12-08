@@ -71,6 +71,46 @@
     }
     #send:disabled { background: #2a3540; cursor: not-allowed; }
     .thinking { color: #8b96a3; font-style: italic; padding: 14px 0; }
+
+    .suggestions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 24px; }
+    .suggestion {
+      background: #1a2027; border: 1px solid #2a333d; color: #e6e6e6;
+      padding: 10px 14px; border-radius: 18px; font-size: 14px; cursor: pointer;
+    }
+    .suggestion:hover { border-color: #4a9eff; }
+    .feedback { margin-top: 6px; display: flex; gap: 6px; align-items: center; font-size: 12px; color: #8b96a3; }
+    .feedback button {
+      background: none; border: 1px solid #2a333d; border-radius: 6px;
+      padding: 2px 8px; font-size: 14px; cursor: pointer;
+    }
+    .feedback button.chosen { background: #4a9eff; border-color: #4a9eff; }
+    .retry {
+      margin-top: 6px; background: #4a9eff; border: none; border-radius: 6px;
+      color: #fff; padding: 6px 12px; font-size: 13px; cursor: pointer;
+    }
+    .guest-banner {
+      background: #2b2410; color: #f0d78c; font-size: 13px; text-align: center;
+      padding: 8px 14px; border-bottom: 1px solid #3d3317;
+    }
+    .guest-banner a { color: #4a9eff; }
+    .menu {
+      display: none; background: none; border: none; color: #e6e6e6;
+      font-size: 24px; padding: 10px 14px; cursor: pointer; text-align: left;
+    }
+    .overlay { display: none; }
+
+    @media (max-width: 768px) {
+      aside {
+        position: fixed; left: 0; top: 0; height: 100%; z-index: 20;
+        transform: translateX(-100%); transition: transform .25s ease;
+      }
+      aside.open { transform: translateX(0); }
+      .overlay.show { display: block; position: fixed; inset: 0; background: rgba(0,0,0,.5); z-index: 10; }
+      .menu { display: block; }
+      #chat { padding: 16px 14px; }
+      footer { padding: 12px; }
+      #input { font-size: 16px; }
+    }
   </style>
 </head>
 <body>
@@ -79,20 +119,23 @@
       <h2>Medics in Tech AI</h2>
       <span>23 episodes</span>
     </div>
-    <button class="new" onclick="newChat()">+ New chat</button>
+    <button class="new" onclick="newChat(); closeMenu();">+ New chat</button>
     <div id="history"></div>
     <div class="foot">
       {{ username }} &middot; <a href="/logout">Log out</a>
     </div>
   </aside>
 
+  <div class="overlay" id="overlay" onclick="closeMenu()"></div>
+
   <main>
+    <button class="menu" onclick="openMenu()" aria-label="Open chat history">☰</button>
+    {% if is_guest %}
+    <div class="guest-banner">You're trying Medics in Tech AI as a guest. <a href="/signup">Create an account</a> to keep your chats.</div>
+    {% endif %}
     <div id="chat">
       <div class="inner" id="inner">
-        <div class="welcome" id="welcome">
-          <h1>Ask about the episodes</h1>
-          <p>Digital health, health tech in Africa, moving from medicine into tech.</p>
-        </div>
+        
       </div>
     </div>
     <footer>
@@ -120,12 +163,97 @@ function clearWelcome() {
   if (welcome) welcome.remove();
 }
 
-async function send() {
+const SUGGESTIONS = [
+  'How can a doctor move into tech?',
+  'What tech skills should medical students learn?',
+  'What is the future of mobile health in Africa?',
+  'How do I find a mentor in health tech?'
+];
+
+function showWelcome() {
+  inner.innerHTML = `<div class="welcome" id="welcome">
+    <h1>Ask about the episodes</h1>
+    <p>Digital health, health tech in Africa, moving from medicine into tech.</p>
+    <div class="suggestions" id="suggestions"></div>
+  </div>`;
+  const box = document.getElementById('suggestions');
+  for (const q of SUGGESTIONS) {
+    const chip = document.createElement('button');
+    chip.className = 'suggestion';
+    chip.textContent = q;
+    chip.onclick = () => ask(q);
+    box.appendChild(chip);
+  }
+}
+
+function openMenu() {
+  document.querySelector('aside').classList.add('open');
+  document.getElementById('overlay').classList.add('show');
+}
+
+function closeMenu() {
+  document.querySelector('aside').classList.remove('open');
+  document.getElementById('overlay').classList.remove('show');
+}
+
+function send() {
   const question = input.value.trim();
   if (!question) return;
-
-  clearWelcome();
   input.value = '';
+  ask(question);
+}
+
+function sourcesHtml(sources) {
+  if (!sources || !sources.length) return '';
+  let html = '<div class="sources"><p>Watch these moments on YouTube:</p>';
+  for (const source of sources) {
+    const link = document.createElement('a');
+    link.href = source.link;
+    link.target = '_blank';
+    link.rel = 'noopener';
+    link.innerHTML = `${escapeHtml(source.title)} <span class="time">at ${escapeHtml(source.timestamp)}</span>`;
+    html += link.outerHTML;
+  }
+  return html + '</div>';
+}
+
+function addFeedback(block, messageId, rating) {
+  if (!messageId) return;
+  const fb = document.createElement('div');
+  fb.className = 'feedback';
+  fb.innerHTML = '<span>Was this helpful?</span>';
+  for (const [value, icon] of [[1, '👍'], [-1, '👎']]) {
+    const b = document.createElement('button');
+    b.textContent = icon;
+    if (rating === value) b.classList.add('chosen');
+    b.onclick = async () => {
+      const r = await fetch('/feedback', {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({message_id: messageId, rating: value})
+      });
+      if (r.ok) {
+        fb.querySelectorAll('button').forEach(x => x.classList.remove('chosen'));
+        b.classList.add('chosen');
+        fb.querySelector('span').textContent = 'Thanks for the feedback';
+      }
+    };
+    fb.appendChild(b);
+  }
+  block.appendChild(fb);
+}
+
+function addRetry(block, question) {
+  const retry = document.createElement('button');
+  retry.className = 'retry';
+  retry.textContent = 'Try again';
+  retry.onclick = () => { block.remove(); ask(question); };
+  block.appendChild(retry);
+}
+
+async function ask(question) {
+  if (sendBtn.disabled) return;
+  clearWelcome();
   sendBtn.disabled = true;
 
   const block = document.createElement('div');
@@ -141,26 +269,20 @@ async function send() {
       headers: {'Content-Type': 'application/json'},
       body: JSON.stringify({question})
     });
-    const data = await response.json();
-
-    let html = `<div class="a">${data.answer || 'Something went wrong.'}</div>`;
-
-    if (data.sources && data.sources.length) {
-      html += '<div class="sources"><p>Watch these moments on YouTube:</p>';
-      for (const source of data.sources) {
-        const link = document.createElement('a');
-        link.href = source.link;
-        link.target = '_blank';
-        link.rel = 'noopener';
-        link.innerHTML = `${escapeHtml(source.title)} <span class="time">at ${source.timestamp}</span>`;
-        html += link.outerHTML;
-      }
-      html += '</div>';
+    if (response.status === 401) {
+      block.querySelector('.thinking').outerHTML =
+        '<div class="a">Your session has ended. <a href="/" style="color:#4a9eff">Log in again</a> to continue.</div>';
+    } else {
+      let data = {};
+      try { data = await response.json(); } catch (e) {}
+      const answer = data.answer || "Sorry, I couldn't answer that just now. Please try again in a moment.";
+      block.querySelector('.thinking').outerHTML = `<div class="a">${answer}</div>` + sourcesHtml(data.sources);
+      if (data.retry || !data.answer) addRetry(block, question);
+      else addFeedback(block, data.message_id, null);
     }
-
-    block.querySelector('.thinking').outerHTML = html;
   } catch (error) {
-    block.querySelector('.thinking').outerHTML = '<div class="a">Connection failed.</div>';
+    block.querySelector('.thinking').outerHTML = '<div class="a">Connection problem. Please check your internet and try again.</div>';
+    addRetry(block, question);
   }
 
   sendBtn.disabled = false;
@@ -177,10 +299,7 @@ function escapeHtml(text) {
 
 async function newChat() {
   await fetch('/new_chat', {method: 'POST'});
-  inner.innerHTML = `<div class="welcome" id="welcome">
-    <h1>Ask about the episodes</h1>
-    <p>Digital health, health tech in Africa, moving from medicine into tech.</p>
-  </div>`;
+  showWelcome();
   input.focus();
 }
 
@@ -193,7 +312,7 @@ async function loadHistory() {
     const item = document.createElement('div');
     item.className = 'item';
     item.textContent = conversation.title;
-    item.onclick = () => loadConversation(conversation.id);
+    item.onclick = () => { loadConversation(conversation.id); closeMenu(); };
     box.appendChild(item);
   }
 }
@@ -207,11 +326,13 @@ async function loadConversation(id) {
     block.className = 'msg';
     block.innerHTML = `<div class="q"></div><div class="a">${message.answer}</div>`;
     block.querySelector('.q').textContent = message.question;
+    addFeedback(block, message.id, message.rating);
     inner.appendChild(block);
   }
   scroll();
 }
 
+showWelcome();
 loadHistory();
 </script>
 </body>

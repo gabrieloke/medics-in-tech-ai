@@ -7,13 +7,14 @@ with sources that link into the exact moment of each episode.
 
 import os
 import re
+import secrets
 import sqlite3
 from datetime import datetime
 
 import anthropic
 import markdown
 from dotenv import load_dotenv
-from flask import Flask, jsonify, redirect, render_template, request, session, url_for
+from flask import Flask, jsonify, redirect, render_template, render_template_string, request, session, url_for
 from openai import OpenAI
 from pinecone import Pinecone
 from werkzeug.security import check_password_hash, generate_password_hash
@@ -26,15 +27,30 @@ EMBED_MODEL = "text-embedding-3-small"
 CLAUDE_MODEL = "claude-haiku-4-5-20251001"
 SIMILARITY_THRESHOLD = 0.30
 TOP_K = 5
-DB_FILE = "conversations.db"
+HISTORY_TURNS = 3  # previous question/answer pairs sent with each new question
+
+# Put DB_PATH on a Railway volume (e.g. /data/conversations.db) so accounts survive redeploys
+DB_FILE = os.getenv("DB_PATH", "conversations.db")
+# Comma separated usernames allowed to open /insights
+ADMIN_USERNAMES = {u.strip().lower() for u in os.getenv("ADMIN_USERNAMES", "").split(",") if u.strip()}
 
 SYSTEM_PROMPT = """You answer questions using excerpts from the Medics in Tech
 podcast, which covers digital health, health technology and career transitions
 from clinical medicine into tech, with a strong focus on Africa.
 
-Answer only from the excerpts provided. If they do not contain the answer, say
-so plainly rather than drawing on outside knowledge. Keep answers concise and
-use markdown for structure. Do not list sources yourself, the interface adds them."""
+Base your answer on the excerpts provided. If they do not cover part of the
+question, you may add brief, widely accepted general knowledge, but label it
+clearly, for example: "This isn't covered in the episodes, but generally...".
+Never invent what a guest said.
+
+The excerpts come from automatic captions, so silently correct obvious misheard
+words, and if a name looks garbled say "one guest" instead of repeating it.
+
+Use the earlier conversation to understand follow-up questions such as "why"
+or "tell me more". Keep answers concise and use markdown for structure. Do not
+give personal medical advice. Do not list sources yourself, the interface adds them."""
+
+FRIENDLY_ERROR = "Sorry, I couldn't answer that just now. Please try again in a moment."
 
 FALLBACK = "I don't have information about that in the Medics in Tech episodes."
 
@@ -70,6 +86,9 @@ def db():
 
 
 def init_db():
+    folder = os.path.dirname(DB_FILE)
+    if folder:
+        os.makedirs(folder, exist_ok=True)
     with db() as connection:
         connection.executescript("""
             CREATE TABLE IF NOT EXISTS users (
@@ -94,6 +113,12 @@ def init_db():
                 created_at TEXT NOT NULL,
                 FOREIGN KEY (conversation_id) REFERENCES conversations (id)
             );
+            CREATE TABLE IF NOT EXISTS feedback (
+                message_id INTEGER PRIMARY KEY,
+                user_id INTEGER NOT NULL,
+                rating INTEGER NOT NULL,
+                created_at TEXT NOT NULL
+            );
         """)
 
 
@@ -107,6 +132,43 @@ GREETINGS = {
     "good afternoon", "good evening", "morning", "afternoon", "evening",
 }
 FAREWELLS = {"bye", "goodbye", "thanks", "thank you", "cheers", "see you", "ok thanks"}
+
+def now():
+    return datetime.now().strftime("%Y-%m-%d %H:%M")
+
+def recent_turns(conversation_id, limit=HISTORY_TURNS):
+    """Last few question/answer pairs, oldest first."""
+    if not conversation_id:
+        return []
+    with db() as connection:
+        rows = connection.execute(
+            "SELECT question, answer FROM messages WHERE conversation_id = ? ORDER BY id DESC LIMIT ?",
+            (conversation_id, limit),
+        ).fetchall()
+    return [(row["question"], row["answer"][:1500]) for row in reversed(rows)]
+
+def owns_conversation(conversation_id, user_id):
+    with db() as connection:
+        row = connection.execute("SELECT user_id FROM conversations WHERE id = ?", (conversation_id,)).fetchone()
+    return bool(row) and row["user_id"] == user_id
+
+def save_exchange(question, answer, sources):
+    """Store one question and answer in the current conversation and return the message id."""
+    with db() as connection:
+        conversation_id = session.get("conversation_id")
+        if not conversation_id or not owns_conversation(conversation_id, session["user_id"]):
+            cursor = connection.execute(
+                "INSERT INTO conversations (user_id, title, created_at) VALUES (?, ?, ?)",
+                (session["user_id"], question[:60], now()),
+            )
+            conversation_id = cursor.lastrowid
+            session["conversation_id"] = conversation_id
+        cursor = connection.execute(
+            "INSERT INTO messages (conversation_id, question, answer, sources, created_at)"
+            " VALUES (?, ?, ?, ?, ?)",
+            (conversation_id, question, answer, str(sources), now()),
+        )
+        return cursor.lastrowid
 
 
 def greeting_reply(question):
@@ -138,6 +200,8 @@ def signup():
 
         if not username or not password:
             return render_template("login.html", mode="signup", error="Both fields are required.")
+        if username.lower().startswith("guest-"):
+            return render_template("login.html", mode="signup", error="Please choose a different username.")
 
         try:
             with db() as connection:
@@ -146,6 +210,7 @@ def signup():
                     (username, generate_password_hash(password),
                      datetime.now().strftime("%Y-%m-%d %H:%M")),
                 )
+                session.clear()
                 session["user_id"] = cursor.lastrowid
                 session["username"] = username
             return redirect(url_for("chat"))
@@ -167,6 +232,7 @@ def login():
             ).fetchone()
 
         if user and check_password_hash(user["password_hash"], password):
+            session.clear()
             session["user_id"] = user["id"]
             session["username"] = user["username"]
             return redirect(url_for("chat"))
@@ -178,6 +244,21 @@ def login():
     return render_template("login.html", mode="login")
 
 
+@app.route("/guest")
+def guest():
+    """Try the app without an account. A throwaway user is created for this browser."""
+    username = "guest-" + secrets.token_hex(4)
+    with db() as connection:
+        cursor = connection.execute(
+            "INSERT INTO users (username, password_hash, created_at) VALUES (?, ?, ?)",
+            (username, generate_password_hash(secrets.token_urlsafe(24)), now()),
+        )
+    session.clear()
+    session["user_id"] = cursor.lastrowid
+    session["username"] = username
+    session["guest"] = True
+    return redirect(url_for("chat"))
+
 @app.route("/logout")
 def logout():
     session.clear()
@@ -188,10 +269,22 @@ def logout():
 def chat():
     if not session.get("user_id"):
         return redirect(url_for("login"))
-    return render_template("chat.html", username=session["username"])
+    with db() as connection:
+        exists = connection.execute("SELECT 1 FROM users WHERE id = ?", (session["user_id"],)).fetchone()
+    if not exists:
+        session.clear()
+        return redirect(url_for("login"))
+    return render_template("chat.html", username=session["username"], is_guest=session.get("guest", False))
 
 
 # ---------- query ----------
+
+def history_messages(turns):
+    messages = []
+    for previous_question, previous_answer in turns:
+        messages.append({"role": "user", "content": previous_question})
+        messages.append({"role": "assistant", "content": previous_answer})
+    return messages
 
 @app.route("/api/query", methods=["POST"])
 def query():
@@ -205,14 +298,23 @@ def query():
     # Greetings never touch the vector search
     reply = greeting_reply(question)
     if reply:
-        return jsonify({"answer": markdown.markdown(reply), "sources": []})
+        return jsonify({"answer": markdown.markdown(reply), "sources": [],
+                        "message_id": save_exchange(question, reply, [])})
 
     if not init_clients():
-        return jsonify({"error": "Service unavailable"}), 500
+        return jsonify({"answer": FRIENDLY_ERROR, "sources": [], "retry": True}), 500
+
+    conversation_id = session.get("conversation_id")
+    turns = recent_turns(conversation_id) if conversation_id and owns_conversation(conversation_id, session["user_id"]) else []
 
     try:
+        # Short follow-ups ("why?", "tell me more") are searched together with the previous question
+        search_text = question
+        if turns and len(question.split()) <= 8:
+            search_text = turns[-1][0] + " " + question
+
         embedding = clients["openai"].embeddings.create(
-            model=EMBED_MODEL, input=question
+            model=EMBED_MODEL, input=search_text
         ).data[0].embedding
 
         results = clients["index"].query(
@@ -225,7 +327,8 @@ def query():
         matches = [m for m in results["matches"] if m["score"] >= SIMILARITY_THRESHOLD]
 
         if not matches:
-            return jsonify({"answer": markdown.markdown(FALLBACK), "sources": []})
+            return jsonify({"answer": markdown.markdown(FALLBACK), "sources": [],
+                            "message_id": save_exchange(question, FALLBACK, [])})
 
         context = "\n\n".join(
             f"From \"{m['metadata']['episode_title']}\":\n{m['metadata']['text']}"
@@ -236,7 +339,7 @@ def query():
             model=CLAUDE_MODEL,
             max_tokens=1000,
             system=SYSTEM_PROMPT,
-            messages=[{
+            messages=history_messages(turns) + [{
                 "role": "user",
                 "content": f"Excerpts:\n\n{context}\n\nQuestion: {question}",
             }],
@@ -257,27 +360,14 @@ def query():
 
         sources = list(sources.values())
 
-        with db() as connection:
-            if not session.get("conversation_id"):
-                cursor = connection.execute(
-                    "INSERT INTO conversations (user_id, title, created_at) VALUES (?, ?, ?)",
-                    (session["user_id"], question[:60],
-                     datetime.now().strftime("%Y-%m-%d %H:%M")),
-                )
-                session["conversation_id"] = cursor.lastrowid
+        message_id = save_exchange(question, answer, sources)
 
-            connection.execute(
-                "INSERT INTO messages (conversation_id, question, answer, sources, created_at)"
-                " VALUES (?, ?, ?, ?, ?)",
-                (session["conversation_id"], question, answer, str(sources),
-                 datetime.now().strftime("%Y-%m-%d %H:%M")),
-            )
-
-        return jsonify({"answer": markdown.markdown(answer), "sources": sources})
+        return jsonify({"answer": markdown.markdown(answer, extensions=["sane_lists"]),
+                        "sources": sources, "message_id": message_id})
 
     except Exception as error:
         print(f"Query failed: {error}")
-        return jsonify({"error": "Something went wrong"}), 500
+        return jsonify({"answer": FRIENDLY_ERROR, "sources": [], "retry": True}), 500
 
 
 @app.route("/new_chat", methods=["POST"])
@@ -313,16 +403,74 @@ def load_conversation(conversation_id):
             return jsonify({"error": "Not found"}), 404
 
         rows = connection.execute(
-            "SELECT question, answer FROM messages WHERE conversation_id = ? ORDER BY id",
+            "SELECT m.id, m.question, m.answer, f.rating FROM messages m"
+            " LEFT JOIN feedback f ON f.message_id = m.id"
+            " WHERE m.conversation_id = ? ORDER BY m.id",
             (conversation_id,),
         ).fetchall()
 
     session["conversation_id"] = conversation_id
     return jsonify([
-        {"question": row["question"], "answer": markdown.markdown(row["answer"])}
+        {"id": row["id"], "rating": row["rating"], "question": row["question"],
+         "answer": markdown.markdown(row["answer"], extensions=["sane_lists"])}
         for row in rows
     ])
 
+
+# ---------- feedback and insights ----------
+
+@app.route("/feedback", methods=["POST"])
+def feedback():
+    if not session.get("user_id"):
+        return jsonify({"error": "Not logged in"}), 401
+    data = request.json or {}
+    message_id = data.get("message_id")
+    rating = data.get("rating")
+    if rating not in (1, -1) or not isinstance(message_id, int):
+        return jsonify({"error": "Bad request"}), 400
+    with db() as connection:
+        owner = connection.execute(
+            "SELECT c.user_id FROM messages m JOIN conversations c ON c.id = m.conversation_id WHERE m.id = ?",
+            (message_id,),
+        ).fetchone()
+        if not owner or owner["user_id"] != session["user_id"]:
+            return jsonify({"error": "Not found"}), 404
+        connection.execute(
+            "INSERT OR REPLACE INTO feedback (message_id, user_id, rating, created_at) VALUES (?, ?, ?, ?)",
+            (message_id, session["user_id"], rating, now()),
+        )
+    return jsonify({"status": "ok"})
+
+INSIGHTS_PAGE = """<!DOCTYPE html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Medics in Tech AI insights</title>
+<style>body{font-family:-apple-system,sans-serif;margin:24px;background:#0f1419;color:#e6e6e6}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #232c36;padding:8px;text-align:left;
+font-size:14px;vertical-align:top}a{color:#4a9eff}.stats span{display:inline-block;margin-right:24px}</style></head><body>
+<h1>Medics in Tech AI insights</h1>
+<p class="stats"><span>Users: <b>{{ users }}</b></span><span>Guests: <b>{{ guests }}</b></span>
+<span>Questions: <b>{{ questions }}</b></span><span>👍 <b>{{ ups }}</b></span><span>👎 <b>{{ downs }}</b></span></p>
+<p><a href="/chat">Back to chat</a></p>
+<table><tr><th>When</th><th>User</th><th>Question</th><th>Rating</th></tr>
+{% for r in rows %}<tr><td>{{ r.created_at }}</td><td>{{ r.username }}</td><td>{{ r.question }}</td>
+<td>{{ "👍" if r.rating == 1 else ("👎" if r.rating == -1 else "") }}</td></tr>{% endfor %}</table></body></html>"""
+
+@app.route("/insights")
+def insights():
+    if (session.get("username") or "").lower() not in ADMIN_USERNAMES:
+        return redirect(url_for("login"))
+    with db() as connection:
+        rows = connection.execute(
+            "SELECT m.created_at, u.username, m.question, f.rating FROM messages m"
+            " JOIN conversations c ON c.id = m.conversation_id JOIN users u ON u.id = c.user_id"
+            " LEFT JOIN feedback f ON f.message_id = m.id ORDER BY m.id DESC LIMIT 300"
+        ).fetchall()
+        users = connection.execute("SELECT COUNT(*) FROM users WHERE username NOT LIKE 'guest-%'").fetchone()[0]
+        guests = connection.execute("SELECT COUNT(*) FROM users WHERE username LIKE 'guest-%'").fetchone()[0]
+        questions = connection.execute("SELECT COUNT(*) FROM messages").fetchone()[0]
+        ups = connection.execute("SELECT COUNT(*) FROM feedback WHERE rating = 1").fetchone()[0]
+        downs = connection.execute("SELECT COUNT(*) FROM feedback WHERE rating = -1").fetchone()[0]
+    return render_template_string(INSIGHTS_PAGE, rows=rows, users=users, guests=guests,
+                                  questions=questions, ups=ups, downs=downs)
 
 @app.route("/health")
 def health():

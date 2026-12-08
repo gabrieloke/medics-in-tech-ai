@@ -9,7 +9,7 @@ import os
 import re
 import secrets
 import sqlite3
-from datetime import datetime
+from datetime import datetime, timedelta
 
 import anthropic
 import markdown
@@ -21,10 +21,42 @@ from werkzeug.security import check_password_hash, generate_password_hash
 
 load_dotenv()
 
-INDEX_NAME = "medics-in-tech"
-NAMESPACE = "medics-in-tech"
+def env_int(name, default):
+    try:
+        return int(os.getenv(name, default))
+    except ValueError:
+        return default
+
+# Everything a new client might change is a Railway variable, so a new deployment needs no code changes.
+# See CLIENT_SETUP.md for the full list.
+APP_NAME = os.getenv("APP_NAME", "Medics in Tech AI")
+APP_TAGLINE = os.getenv("APP_TAGLINE", "Ask questions across the podcast archive.")
+APP_SUBTITLE = os.getenv("APP_SUBTITLE", "23 episodes")
+BRAND_COLOUR = os.getenv("BRAND_COLOUR", "#4a9eff")
+WELCOME_TITLE = os.getenv("WELCOME_TITLE", "Ask about the episodes")
+WELCOME_TEXT = os.getenv("WELCOME_TEXT", "Digital health, health tech in Africa, moving from medicine into tech.")
+SUGGESTED_QUESTIONS = [q.strip() for q in os.getenv(
+    "SUGGESTED_QUESTIONS",
+    "How can a doctor move into tech?|"
+    "What tech skills should medical students learn?|"
+    "What is the future of mobile health in Africa?|"
+    "How do I find a mentor in health tech?").split("|") if q.strip()]
+DATA_CONTROLLER = os.getenv("DATA_CONTROLLER", "Trivesfere CIC")
+CONTACT_EMAIL = os.getenv("CONTACT_EMAIL", "")
+
+# Spending protection: messages per day (greetings are always answered but still count)
+DAILY_LIMIT_USER = env_int("DAILY_LIMIT_USER", 30)
+DAILY_LIMIT_GUEST = env_int("DAILY_LIMIT_GUEST", 10)
+DAILY_LIMIT_TOTAL = env_int("DAILY_LIMIT_TOTAL", 300)
+
+# Data retention: chats older than this are deleted automatically; idle guest accounts sooner
+RETENTION_DAYS = env_int("RETENTION_DAYS", 365)
+GUEST_RETENTION_DAYS = env_int("GUEST_RETENTION_DAYS", 30)
+
+INDEX_NAME = os.getenv("PINECONE_INDEX", "medics-in-tech")
+NAMESPACE = os.getenv("PINECONE_NAMESPACE", "medics-in-tech")
 EMBED_MODEL = "text-embedding-3-small"
-CLAUDE_MODEL = "claude-haiku-4-5-20251001"
+CLAUDE_MODEL = os.getenv("CLAUDE_MODEL", "claude-haiku-4-5-20251001")
 SIMILARITY_THRESHOLD = 0.30
 TOP_K = 5
 HISTORY_TURNS = 3  # previous question/answer pairs sent with each new question
@@ -34,7 +66,7 @@ DB_FILE = os.getenv("DB_PATH", "conversations.db")
 # Comma separated usernames allowed to open /insights
 ADMIN_USERNAMES = {u.strip().lower() for u in os.getenv("ADMIN_USERNAMES", "").split(",") if u.strip()}
 
-SYSTEM_PROMPT = """You answer questions using excerpts from the Medics in Tech
+DEFAULT_SYSTEM_PROMPT = """You answer questions using excerpts from the Medics in Tech
 podcast, which covers digital health, health technology and career transitions
 from clinical medicine into tech, with a strong focus on Africa.
 
@@ -49,10 +81,14 @@ words, and if a name looks garbled say "one guest" instead of repeating it.
 Use the earlier conversation to understand follow-up questions such as "why"
 or "tell me more". Keep answers concise and use markdown for structure. Do not
 give personal medical advice. Do not list sources yourself, the interface adds them."""
+SYSTEM_PROMPT = os.getenv("SYSTEM_PROMPT", DEFAULT_SYSTEM_PROMPT)
+
+GREETING_MESSAGE = os.getenv("GREETING_MESSAGE", "Ask me anything about the Medics in Tech episodes, "
+                             "digital health, health tech in Africa, or moving from medicine into tech.")
 
 FRIENDLY_ERROR = "Sorry, I couldn't answer that just now. Please try again in a moment."
 
-FALLBACK = "I don't have information about that in the Medics in Tech episodes."
+FALLBACK = os.getenv("FALLBACK_MESSAGE", "I don't have information about that in the Medics in Tech episodes.")
 
 app = Flask(__name__)
 app.secret_key = os.getenv("FLASK_SECRET_KEY")
@@ -123,6 +159,104 @@ def init_db():
 
 
 init_db()
+
+
+def is_guest_name(username):
+    return (username or "").lower().startswith("guest-")
+
+
+def delete_user_data(connection, user_id, delete_account):
+    """Remove a user's chats, messages and ratings, and optionally the account itself."""
+    connection.execute(
+        "DELETE FROM feedback WHERE user_id = ? OR message_id IN ("
+        " SELECT m.id FROM messages m JOIN conversations c ON c.id = m.conversation_id WHERE c.user_id = ?)",
+        (user_id, user_id),
+    )
+    connection.execute(
+        "DELETE FROM messages WHERE conversation_id IN (SELECT id FROM conversations WHERE user_id = ?)", (user_id,)
+    )
+    connection.execute("DELETE FROM conversations WHERE user_id = ?", (user_id,))
+    if delete_account:
+        connection.execute("DELETE FROM users WHERE id = ?", (user_id,))
+
+
+def purge_old_data():
+    """Apply the retention policy: old chats go, and idle guest accounts go with all their data."""
+    chat_cutoff = (datetime.now() - timedelta(days=RETENTION_DAYS)).strftime("%Y-%m-%d %H:%M")
+    guest_cutoff = (datetime.now() - timedelta(days=GUEST_RETENTION_DAYS)).strftime("%Y-%m-%d %H:%M")
+    with db() as connection:
+        old = [r["id"] for r in connection.execute("SELECT id FROM conversations WHERE created_at < ?", (chat_cutoff,))]
+        for conversation_id in old:
+            connection.execute(
+                "DELETE FROM feedback WHERE message_id IN (SELECT id FROM messages WHERE conversation_id = ?)",
+                (conversation_id,),
+            )
+            connection.execute("DELETE FROM messages WHERE conversation_id = ?", (conversation_id,))
+            connection.execute("DELETE FROM conversations WHERE id = ?", (conversation_id,))
+        guests = connection.execute(
+            "SELECT u.id FROM users u WHERE u.username LIKE 'guest-%' AND u.created_at < ?"
+            " AND NOT EXISTS (SELECT 1 FROM conversations c WHERE c.user_id = u.id AND c.created_at >= ?)",
+            (guest_cutoff, guest_cutoff),
+        ).fetchall()
+        for row in guests:
+            delete_user_data(connection, row["id"], delete_account=True)
+
+
+last_purge = {"at": None}
+
+
+def purge_if_due():
+    if not last_purge["at"] or datetime.now() - last_purge["at"] > timedelta(hours=6):
+        last_purge["at"] = datetime.now()
+        try:
+            purge_old_data()
+        except Exception as error:
+            print(f"Purge failed: {error}")
+
+
+def questions_today(user_id=None):
+    start = datetime.now().strftime("%Y-%m-%d") + " 00:00"
+    with db() as connection:
+        if user_id is None:
+            return connection.execute("SELECT COUNT(*) FROM messages WHERE created_at >= ?", (start,)).fetchone()[0]
+        return connection.execute(
+            "SELECT COUNT(*) FROM messages m JOIN conversations c ON c.id = m.conversation_id"
+            " WHERE c.user_id = ? AND m.created_at >= ?",
+            (user_id, start),
+        ).fetchone()[0]
+
+
+def limit_message(user_id, username):
+    """Return a message if this question would go over a daily limit, otherwise None."""
+    if questions_today() >= DAILY_LIMIT_TOTAL:
+        return (f"Lots of people are using {APP_NAME} today and it has reached its daily limit. "
+                "Please come back tomorrow.")
+    if is_guest_name(username):
+        if questions_today(user_id) >= DAILY_LIMIT_GUEST:
+            return (f"You've reached the guest limit of {DAILY_LIMIT_GUEST} questions today. "
+                    '<a href="/signup">Create a free account</a> for more, or come back tomorrow.')
+    elif questions_today(user_id) >= DAILY_LIMIT_USER:
+        return f"You've reached today's limit of {DAILY_LIMIT_USER} questions. Please come back tomorrow."
+    return None
+
+
+purge_if_due()
+
+
+@app.before_request
+def scheduled_purge():
+    purge_if_due()
+
+
+@app.context_processor
+def inject_brand():
+    return {"brand": {
+        "name": APP_NAME, "tagline": APP_TAGLINE, "subtitle": APP_SUBTITLE, "colour": BRAND_COLOUR,
+        "welcome_title": WELCOME_TITLE, "welcome_text": WELCOME_TEXT,
+        "suggestions": SUGGESTED_QUESTIONS, "controller": DATA_CONTROLLER,
+        "contact": CONTACT_EMAIL, "retention_days": RETENTION_DAYS,
+        "guest_retention_days": GUEST_RETENTION_DAYS,
+    }}
 
 
 # ---------- greetings ----------
@@ -198,8 +332,7 @@ def greeting_reply(question):
     if normalised in GREETINGS:
         hour = datetime.now().hour
         part = "morning" if hour < 12 else "afternoon" if hour < 18 else "evening"
-        return (f"Good {part}. Ask me anything about the Medics in Tech episodes, "
-                "digital health, health tech in Africa, or moving from medicine into tech.")
+        return f"Good {part}. " + GREETING_MESSAGE
 
     if normalised in FAREWELLS:
         return "Thanks for stopping by. Come back any time."
@@ -217,7 +350,7 @@ def signup():
 
         if not username or not password:
             return render_template("login.html", mode="signup", error="Both fields are required.")
-        if username.lower().startswith("guest-"):
+        if is_guest_name(username):
             return render_template("login.html", mode="signup", error="Please choose a different username.")
 
         try:
@@ -294,6 +427,59 @@ def chat():
     return render_template("chat.html", username=session["username"], is_guest=session.get("guest", False))
 
 
+# ---------- account and privacy ----------
+
+def current_user_exists():
+    if not session.get("user_id"):
+        return False
+    with db() as connection:
+        return connection.execute("SELECT 1 FROM users WHERE id = ?", (session["user_id"],)).fetchone() is not None
+
+
+@app.route("/privacy")
+def privacy():
+    return render_template("privacy.html", logged_in=bool(session.get("user_id")),
+                           deleted=request.args.get("deleted") == "1")
+
+
+@app.route("/account")
+def account():
+    if not current_user_exists():
+        return redirect(url_for("login"))
+    return render_template("account.html", username=session["username"],
+                           is_guest=is_guest_name(session["username"]),
+                           message=request.args.get("message", ""), error=request.args.get("error", ""))
+
+
+@app.route("/account/password", methods=["POST"])
+def change_password():
+    if not current_user_exists() or is_guest_name(session["username"]):
+        return redirect(url_for("login"))
+    current = request.form.get("current_password", "")
+    new = request.form.get("new_password", "")
+    confirm = request.form.get("confirm_password", "")
+    with db() as connection:
+        user = connection.execute("SELECT password_hash FROM users WHERE id = ?", (session["user_id"],)).fetchone()
+        if not check_password_hash(user["password_hash"], current):
+            return redirect("/account?error=Your+current+password+is+not+right")
+        if len(new) < 6:
+            return redirect("/account?error=New+password+must+be+at+least+6+characters")
+        if new != confirm:
+            return redirect("/account?error=New+passwords+do+not+match")
+        connection.execute("UPDATE users SET password_hash = ? WHERE id = ?",
+                           (generate_password_hash(new), session["user_id"]))
+    return redirect("/account?message=Password+changed")
+
+
+@app.route("/account/delete", methods=["POST"])
+def delete_account():
+    if session.get("user_id"):
+        with db() as connection:
+            delete_user_data(connection, session["user_id"], delete_account=True)
+    session.clear()
+    return redirect("/privacy?deleted=1")
+
+
 # ---------- query ----------
 
 def history_messages(turns):
@@ -320,6 +506,10 @@ def query():
 
     if not init_clients():
         return jsonify({"answer": FRIENDLY_ERROR, "sources": [], "retry": True}), 500
+
+    over_limit = limit_message(session["user_id"], session.get("username"))
+    if over_limit:
+        return jsonify({"answer": over_limit, "sources": [], "limit": True}), 429
 
     conversation_id = session.get("conversation_id")
     turns = recent_turns(conversation_id) if conversation_id and owns_conversation(conversation_id, session["user_id"]) else []
@@ -459,21 +649,46 @@ def feedback():
     return jsonify({"status": "ok"})
 
 INSIGHTS_PAGE = """<!DOCTYPE html><html><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1"><title>Medics in Tech AI insights</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>{{ brand.name }} insights</title>
 <style>body{font-family:-apple-system,sans-serif;margin:24px;background:#0f1419;color:#e6e6e6}
 table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid #232c36;padding:8px;text-align:left;
 font-size:14px;vertical-align:top}a{color:#4a9eff}.stats span{display:inline-block;margin-right:24px}</style></head><body>
-<h1>Medics in Tech AI insights</h1>
+<h1>{{ brand.name }} insights</h1>
 <p class="stats"><span>Users: <b>{{ users }}</b></span><span>Guests: <b>{{ guests }}</b></span>
-<span>Questions: <b>{{ questions }}</b></span><span>👍 <b>{{ ups }}</b></span><span>👎 <b>{{ downs }}</b></span></p>
+<span>Questions: <b>{{ questions }}</b></span><span>Today: <b>{{ today }}</b></span><span>👍 <b>{{ ups }}</b></span><span>👎 <b>{{ downs }}</b></span></p>
 <p><a href="/chat">Back to chat</a></p>
+<form method="POST" action="/insights/reset" style="margin:16px 0">
+<label>Reset a user's password: <input name="username" placeholder="username" required></label>
+<button type="submit">Reset</button></form>
+{% if reset_user %}<p style="background:#2b2410;padding:10px">Temporary password for <b>{{ reset_user }}</b>:
+<code>{{ reset_password }}</code>. Send it to them privately; they can change it under Account.</p>{% endif %}
+{% if reset_error %}<p style="color:#ff9b9b">{{ reset_error }}</p>{% endif %}
 <table><tr><th>When</th><th>User</th><th>Question</th><th>Rating</th></tr>
 {% for r in rows %}<tr><td>{{ r.created_at }}</td><td>{{ r.username }}</td><td>{{ r.question }}</td>
 <td>{{ "👍" if r.rating == 1 else ("👎" if r.rating == -1 else "") }}</td></tr>{% endfor %}</table></body></html>"""
 
+def is_admin():
+    return (session.get("username") or "").lower() in ADMIN_USERNAMES
+
+
+@app.route("/insights/reset", methods=["POST"])
+def insights_reset():
+    if not is_admin():
+        return redirect(url_for("login"))
+    username = request.form.get("username", "").strip()
+    with db() as connection:
+        user = connection.execute("SELECT id FROM users WHERE username = ?", (username,)).fetchone()
+        if not user or is_guest_name(username):
+            return insights(reset_error="No account called " + username)
+        temporary = secrets.token_urlsafe(8)
+        connection.execute("UPDATE users SET password_hash = ? WHERE id = ?",
+                           (generate_password_hash(temporary), user["id"]))
+    return insights(reset_user=username, reset_password=temporary)
+
+
 @app.route("/insights")
-def insights():
-    if (session.get("username") or "").lower() not in ADMIN_USERNAMES:
+def insights(reset_user=None, reset_password=None, reset_error=None):
+    if not is_admin():
         return redirect(url_for("login"))
     with db() as connection:
         rows = connection.execute(
@@ -487,7 +702,8 @@ def insights():
         ups = connection.execute("SELECT COUNT(*) FROM feedback WHERE rating = 1").fetchone()[0]
         downs = connection.execute("SELECT COUNT(*) FROM feedback WHERE rating = -1").fetchone()[0]
     return render_template_string(INSIGHTS_PAGE, rows=rows, users=users, guests=guests,
-                                  questions=questions, ups=ups, downs=downs)
+                                  questions=questions, today=questions_today(), ups=ups, downs=downs,
+                                  reset_user=reset_user, reset_password=reset_password, reset_error=reset_error)
 
 @app.route("/health")
 def health():

@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Medics in Tech AI</title>
+  <title>{{ brand.name }}</title>
   <style>
+    :root { --accent: {{ brand.colour }}; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -18,7 +19,7 @@
     .brand h2 { font-size: 15px; }
     .brand span { font-size: 12px; color: #8b96a3; }
     .new {
-      margin: 14px; padding: 10px; background: #4a9eff; border: none;
+      margin: 14px; padding: 10px; background: var(--accent); border: none;
       border-radius: 8px; color: #fff; font-size: 14px; cursor: pointer;
     }
     #history { flex: 1; overflow-y: auto; padding: 0 10px; }
@@ -47,12 +48,13 @@
     .a p { margin-bottom: 10px; }
     .a ul, .a ol { margin: 0 0 10px 22px; }
     .a li { margin-bottom: 5px; }
+    .a a { color: var(--accent); }
     .a code { background: #1e2630; padding: 2px 6px; border-radius: 4px; font-size: 13px; }
 
     .sources { margin-top: 14px; padding-top: 14px; border-top: 1px solid #232c36; }
     .sources p { font-size: 13px; color: #8b96a3; margin-bottom: 8px; }
     .sources a {
-      display: block; font-size: 13px; color: #4a9eff;
+      display: block; font-size: 13px; color: var(--accent);
       text-decoration: none; padding: 4px 0;
     }
     .sources a:hover { text-decoration: underline; }
@@ -64,9 +66,9 @@
       flex: 1; padding: 12px 16px; background: #1a2027;
       border: 1px solid #2a333d; border-radius: 10px; color: #e6e6e6; font-size: 15px;
     }
-    #input:focus { outline: none; border-color: #4a9eff; }
+    #input:focus { outline: none; border-color: var(--accent); }
     #send {
-      padding: 12px 22px; background: #4a9eff; border: none;
+      padding: 12px 22px; background: var(--accent); border: none;
       border-radius: 10px; color: #fff; font-size: 15px; cursor: pointer;
     }
     #send:disabled { background: #2a3540; cursor: not-allowed; }
@@ -77,22 +79,22 @@
       background: #1a2027; border: 1px solid #2a333d; color: #e6e6e6;
       padding: 10px 14px; border-radius: 18px; font-size: 14px; cursor: pointer;
     }
-    .suggestion:hover { border-color: #4a9eff; }
+    .suggestion:hover { border-color: var(--accent); }
     .feedback { margin-top: 6px; display: flex; gap: 6px; align-items: center; font-size: 12px; color: #8b96a3; }
     .feedback button {
       background: none; border: 1px solid #2a333d; border-radius: 6px;
       padding: 2px 8px; font-size: 14px; cursor: pointer;
     }
-    .feedback button.chosen { background: #4a9eff; border-color: #4a9eff; }
+    .feedback button.chosen { background: var(--accent); border-color: var(--accent); }
     .retry {
-      margin-top: 6px; background: #4a9eff; border: none; border-radius: 6px;
+      margin-top: 6px; background: var(--accent); border: none; border-radius: 6px;
       color: #fff; padding: 6px 12px; font-size: 13px; cursor: pointer;
     }
     .guest-banner {
       background: #2b2410; color: #f0d78c; font-size: 13px; text-align: center;
       padding: 8px 14px; border-bottom: 1px solid #3d3317;
     }
-    .guest-banner a { color: #4a9eff; }
+    .guest-banner a { color: var(--accent); }
     .menu {
       display: none; background: none; border: none; color: #e6e6e6;
       font-size: 24px; padding: 10px 14px; cursor: pointer; text-align: left;
@@ -116,13 +118,13 @@
 <body>
   <aside>
     <div class="brand">
-      <h2>Medics in Tech AI</h2>
-      <span>23 episodes</span>
+      <h2>{{ brand.name }}</h2>
+      <span>{{ brand.subtitle }}</span>
     </div>
     <button class="new" onclick="newChat(); closeMenu();">+ New chat</button>
     <div id="history"></div>
     <div class="foot">
-      {{ username }} &middot; <a href="/logout">Log out</a>
+      {{ username }} &middot; <a href="/account">Account</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="/logout">Log out</a>
     </div>
   </aside>
 
@@ -131,7 +133,7 @@
   <main>
     <button class="menu" onclick="openMenu()" aria-label="Open chat history">☰</button>
     {% if is_guest %}
-    <div class="guest-banner">You're trying Medics in Tech AI as a guest. <a href="/signup">Create an account</a> to keep your chats.</div>
+    <div class="guest-banner">You're trying {{ brand.name }} as a guest. <a href="/signup">Create an account</a> to keep your chats.</div>
     {% endif %}
     <div id="chat">
       <div class="inner" id="inner">
@@ -163,19 +165,18 @@ function clearWelcome() {
   if (welcome) welcome.remove();
 }
 
-const SUGGESTIONS = [
-  'How can a doctor move into tech?',
-  'What tech skills should medical students learn?',
-  'What is the future of mobile health in Africa?',
-  'How do I find a mentor in health tech?'
-];
+const SUGGESTIONS = {{ brand.suggestions | tojson }};
+const WELCOME_TITLE = {{ brand.welcome_title | tojson }};
+const WELCOME_TEXT = {{ brand.welcome_text | tojson }};
 
 function showWelcome() {
   inner.innerHTML = `<div class="welcome" id="welcome">
-    <h1>Ask about the episodes</h1>
-    <p>Digital health, health tech in Africa, moving from medicine into tech.</p>
+    <h1></h1>
+    <p></p>
     <div class="suggestions" id="suggestions"></div>
   </div>`;
+  inner.querySelector('.welcome h1').textContent = WELCOME_TITLE;
+  inner.querySelector('.welcome p').textContent = WELCOME_TEXT;
   const box = document.getElementById('suggestions');
   for (const q of SUGGESTIONS) {
     const chip = document.createElement('button');
@@ -271,7 +272,7 @@ async function ask(question) {
     });
     if (response.status === 401) {
       block.querySelector('.thinking').outerHTML =
-        '<div class="a">Your session has ended. <a href="/" style="color:#4a9eff">Log in again</a> to continue.</div>';
+        '<div class="a">Your session has ended. <a href="/" style="color:var(--accent)">Log in again</a> to continue.</div>';
     } else {
       let data = {};
       try { data = await response.json(); } catch (e) {}
